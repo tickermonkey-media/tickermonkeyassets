@@ -1,0 +1,1015 @@
+1
+00:00:01,820 --> 00:00:07,261
+In 2025, Maserati lost about €25,000 on every car it shipped.
+
+2
+00:00:07,521 --> 00:00:12,277
+In the same year, Ferrari earned about €155,000 for every car.
+
+3
+00:00:12,277 --> 00:00:18,413
+Same country. Same valley. And for eight years, they were even the same company.
+
+4
+00:00:18,673 --> 00:00:23,010
+Now look at the parent. Stellantis owns fourteen car brands, including
+
+5
+00:00:23,010 --> 00:00:25,054
+Jeep, Fiat, Peugeot and Maserati.
+
+6
+00:00:25,054 --> 00:00:26,355
+Ferrari stands alone.
+
+7
+00:00:26,615 --> 00:00:31,791
+In the middle of December 2026, the stock market valued all fourteen
+
+8
+00:00:31,791 --> 00:00:34,150
+together at about €7.4 billion.
+
+9
+00:00:34,150 --> 00:00:37,423
+Ferrari alone was worth around €60 billion.
+
+10
+00:00:37,683 --> 00:00:41,649
+So here is a tempting idea. What if Stellantis already owns the
+
+11
+00:00:41,649 --> 00:00:45,110
+next Ferrari, and simply forgot about it in the garage?
+
+12
+00:00:45,686 --> 00:00:48,586
+On January 1, a new boss arrives at Maserati.
+
+13
+00:00:48,586 --> 00:00:50,777
+He spent sixteen years at Ferrari.
+
+14
+00:00:50,777 --> 00:00:54,965
+So the headline writes itself: Maserati becomes the next Ferrari,
+
+15
+00:00:54,965 --> 00:00:56,318
+and saves Stellantis.
+
+16
+00:00:56,578 --> 00:00:58,962
+It sounds great. But there is a catch.
+
+17
+00:00:58,962 --> 00:01:02,162
+Somebody already tried the first half of that plan.
+
+18
+00:01:02,162 --> 00:01:03,103
+It was Ferrari.
+
+19
+00:01:03,363 --> 00:01:05,811
+In this video, we will follow the money.
+
+20
+00:01:05,811 --> 00:01:09,729
+How Maserati boomed, how it crashed, why the next one will share
+
+21
+00:01:09,729 --> 00:01:12,483
+technology with Huawei, and what still works.
+
+22
+00:01:12,743 --> 00:01:16,294
+And at the end, I will show you the one number that tells you if
+
+23
+00:01:16,294 --> 00:01:18,402
+Maserati is really becoming a Ferrari.
+
+24
+00:01:18,662 --> 00:01:23,521
+One quick note. This video is education, and nothing in it is financial advice.
+
+25
+00:01:24,316 --> 00:01:25,899
+Chapter one. Two neighbors.
+
+26
+00:01:26,720 --> 00:01:31,037
+Maserati is the older one. It was founded in Bologna in 1914 by
+
+27
+00:01:31,037 --> 00:01:35,697
+a family of brothers. Its trident comes from this statue of Neptune,
+
+28
+00:01:35,697 --> 00:01:37,479
+in the center of the city.
+
+29
+00:01:37,739 --> 00:01:43,223
+And Maserati could race. It won the Indianapolis 500 twice in a
+
+30
+00:01:43,223 --> 00:01:45,139
+row, in 1939 and 1940.
+
+31
+00:01:45,399 --> 00:01:50,528
+In 1957, Juan Manuel Fangio became Formula One world champion in
+
+32
+00:01:50,528 --> 00:01:52,050
+this car, the 250F.
+
+33
+00:01:52,310 --> 00:01:54,552
+Then the factory team stopped racing.
+
+34
+00:01:54,552 --> 00:01:57,642
+Down the road, in Maranello, Ferrari never stopped.
+
+35
+00:01:57,902 --> 00:02:02,057
+For the next decades, Maserati was passed around, like a beautiful
+
+36
+00:02:02,057 --> 00:02:04,889
+old house that nobody could afford to repair.
+
+37
+00:02:04,889 --> 00:02:08,289
+Citroën owned it. Then Alejandro de Tomaso. Then Fiat.
+
+38
+00:02:08,853 --> 00:02:12,850
+In 1997, Fiat had an idea. It already controlled Ferrari.
+
+39
+00:02:12,850 --> 00:02:15,585
+So it sold half of Maserati to Ferrari.
+
+40
+00:02:15,585 --> 00:02:18,391
+Two years later, Ferrari took all of it.
+
+41
+00:02:18,651 --> 00:02:21,369
+Imagine two restaurants on the same street.
+
+42
+00:02:21,369 --> 00:02:23,456
+One has a line around the corner.
+
+43
+00:02:23,456 --> 00:02:27,439
+The other has empty tables. And now, the famous chef walks into
+
+44
+00:02:27,439 --> 00:02:28,577
+the empty kitchen.
+
+45
+00:02:28,837 --> 00:02:32,928
+The chef worked hard. There was a new factory, a new coupe, and
+
+46
+00:02:32,928 --> 00:02:34,875
+soon a V8 engine from Ferrari.
+
+47
+00:02:35,135 --> 00:02:39,926
+In 2003 came the Quattroporte, a big sedan drawn by Pininfarina.
+
+48
+00:02:39,926 --> 00:02:43,144
+People still turn their heads for it today.
+
+49
+00:02:43,404 --> 00:02:47,504
+There was even the MC12, a racing car built on the bones of the
+
+50
+00:02:47,504 --> 00:02:51,668
+Ferrari Enzo. It went on to win six international championships.
+
+51
+00:02:52,253 --> 00:02:57,859
+And sales grew. In 2004, Maserati sold more than 4,500 cars, its
+
+52
+00:02:57,859 --> 00:03:00,575
+best result since the eighties.
+
+53
+00:03:00,835 --> 00:03:03,549
+But here is the detail that most people forget.
+
+54
+00:03:03,549 --> 00:03:07,188
+In all those years under Ferrari, Maserati never made a profit.
+
+55
+00:03:07,448 --> 00:03:13,303
+In 2005, Fiat took it back. The first profitable year came in 2007,
+
+56
+00:03:13,303 --> 00:03:18,197
+two years after the divorce. The profit was €24 million.
+
+57
+00:03:18,457 --> 00:03:22,371
+So Ferrari gave Maserati an engine, a factory and a great car.
+
+58
+00:03:22,371 --> 00:03:26,096
+It could not give it the one thing that makes Ferrari rich.
+
+59
+00:03:26,096 --> 00:03:27,359
+We will get to that.
+
+60
+00:03:28,183 --> 00:03:29,474
+Chapter two. The boom.
+
+61
+00:03:30,286 --> 00:03:33,424
+In 2012, Maserati sold about 6,300 cars.
+
+62
+00:03:33,424 --> 00:03:38,131
+The head of Fiat, Sergio Marchionne, set a target of 50,000.
+
+63
+00:03:38,131 --> 00:03:41,818
+To almost everyone else, it sounded impossible.
+
+64
+00:03:42,078 --> 00:03:45,902
+His plan was simple. Stop selling a rare car to a few people.
+
+65
+00:03:45,902 --> 00:03:48,410
+Start selling a nice car to many people.
+
+66
+00:03:48,670 --> 00:03:52,229
+First came the Ghibli, a smaller sedan at a lower price.
+
+67
+00:03:52,229 --> 00:03:55,088
+You could even order it with a diesel engine.
+
+68
+00:03:55,088 --> 00:03:56,740
+A Maserati, with a diesel.
+
+69
+00:03:57,000 --> 00:04:01,152
+Then, in 2016, came the Levante, the first Maserati SUV.
+
+70
+00:04:01,720 --> 00:04:06,241
+And it worked. In 2017, Maserati shipped 51,500 cars.
+
+71
+00:04:06,241 --> 00:04:10,422
+That is eight times more than five years earlier.
+
+72
+00:04:10,682 --> 00:04:14,582
+It made an operating profit of €560 million.
+
+73
+00:04:14,582 --> 00:04:19,192
+That is almost 14 euros on every 100 euros of sales.
+
+74
+00:04:19,452 --> 00:04:23,025
+The plan on the wall even said 75,000 cars a year.
+
+75
+00:04:23,025 --> 00:04:26,598
+On paper, the family had found its second Ferrari.
+
+76
+00:04:26,858 --> 00:04:30,169
+But look closer. A Ferrari is something you wait for.
+
+77
+00:04:30,169 --> 00:04:34,167
+In some American showrooms, a Ghibli was something you could get
+
+78
+00:04:34,167 --> 00:04:35,417
+with a big discount.
+
+79
+00:04:35,677 --> 00:04:39,988
+Luxury has a strange rule. The easier it is to get, the less people want it.
+
+80
+00:04:40,783 --> 00:04:42,251
+Chapter three. The crash.
+
+81
+00:04:43,086 --> 00:04:45,421
+The fall began almost at once.
+
+82
+00:04:45,421 --> 00:04:49,546
+In the third quarter of 2018, profit was down by 87%.
+
+83
+00:04:49,806 --> 00:04:53,883
+The new head of the group, Mike Manley, admitted that mistakes were
+
+84
+00:04:53,883 --> 00:04:57,839
+made. For a while, he said, Maserati had been treated almost like
+
+85
+00:04:57,839 --> 00:04:59,056
+a mass market brand.
+
+86
+00:04:59,316 --> 00:05:02,936
+Think about that. It took a hundred years to build the name, and
+
+87
+00:05:02,936 --> 00:05:05,313
+about five years to make it feel ordinary.
+
+88
+00:05:05,886 --> 00:05:12,492
+Now watch the numbers. 26,600 cars in 2023.
+
+89
+00:05:12,492 --> 00:05:17,716
+11,300 in 2024. And 7,900 in 2025.
+
+90
+00:05:17,976 --> 00:05:20,510
+From the top, that is a fall of 85%.
+
+91
+00:05:20,510 --> 00:05:24,031
+Porsche sells that many cars in about eleven days.
+
+92
+00:05:24,291 --> 00:05:27,049
+And here is the painful part.
+
+93
+00:05:27,049 --> 00:05:32,851
+In 2025, Ferrari shipped 13,640 cars, and Lamborghini 10,747.
+
+94
+00:05:32,851 --> 00:05:39,794
+Their cars cost far more, and they still sold more of them than Maserati.
+
+95
+00:05:40,386 --> 00:05:43,392
+So what happened? Three things, all at the same time.
+
+96
+00:05:43,652 --> 00:05:45,766
+First, the shop window went empty.
+
+97
+00:05:45,766 --> 00:05:49,745
+The Ghibli, the Quattroporte and the Levante all came to an end,
+
+98
+00:05:49,745 --> 00:05:53,165
+and nothing replaced them. That left three core models.
+
+99
+00:05:53,425 --> 00:05:58,379
+Second, the electric bet. The plan was to make every Maserati electric
+
+100
+00:05:58,379 --> 00:06:01,351
+by 2030. But rich buyers were in no hurry.
+
+101
+00:06:01,351 --> 00:06:05,950
+Stellantis wrote off €1.5 billion of Maserati investment, and the
+
+102
+00:06:05,950 --> 00:06:08,215
+electric supercar was cancelled.
+
+103
+00:06:08,475 --> 00:06:10,453
+And third, the world got harder.
+
+104
+00:06:10,453 --> 00:06:14,039
+Tariffs in America, and weaker demand for luxury in China.
+
+105
+00:06:14,620 --> 00:06:22,310
+The result was a loss of €260 million in 2024, and another €198
+
+106
+00:06:22,310 --> 00:06:24,263
+million in 2025.
+
+107
+00:06:24,523 --> 00:06:28,323
+Picture a restaurant that loses money on every single dinner.
+
+108
+00:06:28,323 --> 00:06:31,064
+It cannot save itself by adding more tables.
+
+109
+00:06:31,324 --> 00:06:35,962
+And since 2026, Stellantis no longer reports Maserati as a separate
+
+110
+00:06:35,962 --> 00:06:38,592
+business. The loss may still be there.
+
+111
+00:06:38,592 --> 00:06:40,669
+We just cannot see it anymore.
+
+112
+00:06:41,483 --> 00:06:43,878
+Chapter four. The Ferrari money machine.
+
+113
+00:06:44,686 --> 00:06:48,400
+To understand how far away the dream is, we need to look under the
+
+114
+00:06:48,400 --> 00:06:49,300
+hood of Ferrari.
+
+115
+00:06:49,560 --> 00:06:53,636
+The first rule is famous. Always sell one car less than the market
+
+116
+00:06:53,636 --> 00:06:56,847
+wants. The line is credited to Enzo Ferrari himself.
+
+117
+00:06:57,107 --> 00:07:02,380
+In 2025, Ferrari shipped slightly fewer cars than the year before.
+
+118
+00:07:02,380 --> 00:07:07,813
+And yet, its revenue went up by about 7%, to more than €7.1 billion.
+
+119
+00:07:08,073 --> 00:07:12,699
+Out of every 100 euros of sales, Ferrari kept almost 30 as operating
+
+120
+00:07:12,699 --> 00:07:16,577
+profit. In the same year, Stellantis kept nothing at all.
+
+121
+00:07:16,577 --> 00:07:17,938
+It lost half a euro.
+
+122
+00:07:18,520 --> 00:07:22,654
+How does Ferrari do it? Part one is the waiting list.
+
+123
+00:07:22,654 --> 00:07:27,490
+In the summer of 2026, its orders already covered all of 2027.
+
+124
+00:07:27,750 --> 00:07:32,001
+Part two is the menu. A special color, special leather, special
+
+125
+00:07:32,001 --> 00:07:36,387
+stitching. These personal touches bring in about 20% of the money
+
+126
+00:07:36,387 --> 00:07:37,736
+from cars and parts.
+
+127
+00:07:37,996 --> 00:07:41,430
+Part three is the very top. The F80 costs millions.
+
+128
+00:07:41,430 --> 00:07:45,672
+Only about one Ferrari in a hundred is an F80, and it is one of
+
+129
+00:07:45,672 --> 00:07:48,500
+the main reasons why profits keep growing.
+
+130
+00:07:49,086 --> 00:07:51,726
+Now put the two side by side.
+
+131
+00:07:51,726 --> 00:07:56,824
+Ferrari brings in about €520,000 for every car it ships.
+
+132
+00:07:56,824 --> 00:07:59,009
+Maserati, about €92,000.
+
+133
+00:07:59,269 --> 00:08:03,672
+These are rough numbers, because Ferrari also earns money from Formula
+
+134
+00:08:03,672 --> 00:08:06,692
+One and from its brand. But the gap is enormous.
+
+135
+00:08:06,952 --> 00:08:09,032
+A better engine will not close it.
+
+136
+00:08:09,032 --> 00:08:13,316
+You close it with patience, with trust, and by saying no to customers.
+
+137
+00:08:13,316 --> 00:08:14,479
+That takes decades.
+
+138
+00:08:15,283 --> 00:08:17,454
+Chapter five. From pasta to Ferrari.
+
+139
+00:08:18,286 --> 00:08:21,640
+And that brings us to the man who starts on January 1.
+
+140
+00:08:21,640 --> 00:08:23,379
+His name is Enrico Galliera.
+
+141
+00:08:23,639 --> 00:08:28,341
+His story begins with food. He spent two decades at Barilla, the pasta company.
+
+142
+00:08:28,601 --> 00:08:30,854
+Then, in 2010, he moved to Ferrari.
+
+143
+00:08:30,854 --> 00:08:34,653
+For sixteen years, he was in charge of marketing and sales.
+
+144
+00:08:34,653 --> 00:08:38,130
+In simple words, he looked after the door of the club.
+
+145
+00:08:38,390 --> 00:08:42,482
+Think about those two jobs. Barilla sells something to everybody,
+
+146
+00:08:42,482 --> 00:08:46,826
+every day. Ferrari sells something to almost nobody, once in a while.
+
+147
+00:08:46,826 --> 00:08:49,281
+Maserati got lost somewhere in between.
+
+148
+00:08:49,853 --> 00:08:51,874
+He will also have just this one job.
+
+149
+00:08:51,874 --> 00:08:55,129
+The man before him had to run Alfa Romeo at the same time.
+
+150
+00:08:55,389 --> 00:08:59,604
+And there is a twist. The same family stands behind both companies.
+
+151
+00:08:59,604 --> 00:09:03,567
+Exor, the holding company of the Agnelli family, is the largest
+
+152
+00:09:03,567 --> 00:09:06,523
+shareholder of Ferrari, and also of Stellantis.
+
+153
+00:09:06,523 --> 00:09:09,040
+And John Elkann is the chairman of both.
+
+154
+00:09:09,300 --> 00:09:12,234
+So this family already knows the Ferrari recipe.
+
+155
+00:09:12,234 --> 00:09:15,229
+The question is who will pay for the ingredients.
+
+156
+00:09:16,050 --> 00:09:18,280
+Chapter six. The Chinese engine room.
+
+157
+00:09:19,086 --> 00:09:23,574
+On December 10, 2026, in Modena, Stellantis presented a new plan
+
+158
+00:09:23,574 --> 00:09:26,869
+for Maserati. And it surprised a lot of people.
+
+159
+00:09:27,129 --> 00:09:30,703
+The good news first. There will be real new cars.
+
+160
+00:09:30,703 --> 00:09:35,736
+A new Levante in 2028. A big crossover, inspired by the Quattroporte,
+
+161
+00:09:35,736 --> 00:09:40,841
+in 2030. And a special car with a new V8, with fewer than fifty built.
+
+162
+00:09:41,101 --> 00:09:46,415
+Today, Maserati only sells cars in about 35% of the luxury market.
+
+163
+00:09:46,415 --> 00:09:49,877
+With the new models, it wants to reach 75%.
+
+164
+00:09:50,137 --> 00:09:53,644
+And now, the bill. Stellantis wants to do all of this with half
+
+165
+00:09:53,644 --> 00:09:55,592
+of the money it had planned before.
+
+166
+00:09:56,186 --> 00:09:58,223
+How do you build more with less?
+
+167
+00:09:58,223 --> 00:10:02,232
+You share. Maserati will work with JAC, a Chinese carmaker, and
+
+168
+00:10:02,232 --> 00:10:04,396
+with two partners close to Huawei.
+
+169
+00:10:04,396 --> 00:10:05,860
+Yes, the phone company.
+
+170
+00:10:06,120 --> 00:10:09,956
+They bring electric technology, software and smart components.
+
+171
+00:10:09,956 --> 00:10:14,039
+Maserati keeps the design, the engines and the way the car drives.
+
+172
+00:10:14,039 --> 00:10:17,070
+And Italy should stay at the heart of production.
+
+173
+00:10:17,330 --> 00:10:19,319
+In China, it goes even further.
+
+174
+00:10:19,319 --> 00:10:23,042
+There, the electric versions will carry a different badge.
+
+175
+00:10:23,042 --> 00:10:26,956
+It is called Maextro, the luxury car brand of Huawei and JAC.
+
+176
+00:10:27,553 --> 00:10:31,524
+But America is a problem. Just one day before the presentation,
+
+177
+00:10:31,524 --> 00:10:36,315
+the House of Representatives passed a bill against Chinese software in cars.
+
+178
+00:10:36,575 --> 00:10:39,042
+So the next Levante needs two versions.
+
+179
+00:10:39,042 --> 00:10:42,206
+One with the Chinese electronics, and one without.
+
+180
+00:10:42,206 --> 00:10:47,078
+The chief engineer calls it the same car, built on two different foundations.
+
+181
+00:10:47,338 --> 00:10:50,317
+And the final contracts with the partners are not signed yet.
+
+182
+00:10:50,886 --> 00:10:53,569
+Does shared technology kill a luxury brand?
+
+183
+00:10:53,569 --> 00:10:55,565
+Not always. Look at Lamborghini.
+
+184
+00:10:55,825 --> 00:10:59,829
+Its biggest seller, the Urus, shares its platform with the Audi
+
+185
+00:10:59,829 --> 00:11:03,070
+Q8 and the Porsche Cayenne. The purists complained.
+
+186
+00:11:03,070 --> 00:11:05,040
+The customers bought it anyway.
+
+187
+00:11:05,300 --> 00:11:11,888
+In 2025, Lamborghini made an operating profit of €768 million, with
+
+188
+00:11:11,888 --> 00:11:14,150
+fewer than 11,000 cars.
+
+189
+00:11:14,410 --> 00:11:18,360
+But there is one difference. Lamborghini borrowed from Audi and
+
+190
+00:11:18,360 --> 00:11:21,621
+Porsche, two names that luxury buyers already trust.
+
+191
+00:11:21,621 --> 00:11:26,136
+Maserati has to prove that its new partners belong in the same sentence.
+
+192
+00:11:26,950 --> 00:11:28,861
+Chapter seven. What still works.
+
+193
+00:11:29,686 --> 00:11:32,596
+Now let's be fair, because Maserati is far from empty.
+
+194
+00:11:32,856 --> 00:11:37,855
+It has its own engine, the Nettuno, a V6 with technology from Formula
+
+195
+00:11:37,855 --> 00:11:42,782
+One. In its strongest version for the road, it makes 640 horsepower.
+
+196
+00:11:43,042 --> 00:11:47,262
+It has a home. In late 2025, production of the GranTurismo moved
+
+197
+00:11:47,262 --> 00:11:51,482
+back to Modena, to a factory where Maserati has been at work for
+
+198
+00:11:51,482 --> 00:11:52,998
+more than eighty years.
+
+199
+00:11:53,258 --> 00:11:57,653
+It has a famous name, and a trident that turned one hundred in 2026.
+
+200
+00:11:57,913 --> 00:12:00,440
+And the loss did get smaller in 2025.
+
+201
+00:12:00,440 --> 00:12:04,059
+But part of that came from spending less on new cars.
+
+202
+00:12:04,059 --> 00:12:07,541
+That is a bit like saving money by skipping dinner.
+
+203
+00:12:08,350 --> 00:12:10,330
+Chapter eight. Can it save Stellantis?
+
+204
+00:12:11,153 --> 00:12:15,524
+First, how bad is it? In 2026, Stellantis lost about three quarters
+
+205
+00:12:15,524 --> 00:12:17,678
+of its value on the stock market.
+
+206
+00:12:17,938 --> 00:12:21,743
+In December, the share price fell to its lowest level since the
+
+207
+00:12:21,743 --> 00:12:25,549
+company was created. Stellantis even had to deny in public that
+
+208
+00:12:25,549 --> 00:12:27,241
+it needs to raise new money.
+
+209
+00:12:27,820 --> 00:12:29,759
+So let's do the math, in three steps.
+
+210
+00:12:30,019 --> 00:12:34,780
+Step one. Maserati goes back to its best year ever, 2017.
+
+211
+00:12:34,780 --> 00:12:38,790
+That would be €560 million of profit. Wonderful.
+
+212
+00:12:39,050 --> 00:12:45,102
+Step two. Look at the hole. In 2025, Stellantis lost €22.3 billion.
+
+213
+00:12:45,102 --> 00:12:50,251
+The best Maserati in history would fill about 2.5% of it.
+
+214
+00:12:50,511 --> 00:12:54,910
+Step three. Let's dream. Maserati turns into Ferrari, all of it,
+
+215
+00:12:54,910 --> 00:12:57,453
+with a profit of €2.1 billion a year.
+
+216
+00:12:57,453 --> 00:12:59,859
+That still fills less than a tenth.
+
+217
+00:13:00,119 --> 00:13:03,895
+To be fair, most of that loss came from one time charges.
+
+218
+00:13:03,895 --> 00:13:05,816
+But the point stays the same.
+
+219
+00:13:05,816 --> 00:13:10,055
+Out of every 100 euros that Stellantis sells, Maserati brings in
+
+220
+00:13:10,055 --> 00:13:11,513
+less than half a euro.
+
+221
+00:13:11,773 --> 00:13:15,996
+Stellantis will be saved by Jeep, Ram, Peugeot and Fiat, or by nobody.
+
+222
+00:13:16,586 --> 00:13:20,394
+But there is a second way to look at it, and it is the reason why
+
+223
+00:13:20,394 --> 00:13:21,682
+this dream never dies.
+
+224
+00:13:21,942 --> 00:13:25,682
+Ferrari is worth about eight times as much as Stellantis.
+
+225
+00:13:25,682 --> 00:13:30,340
+So imagine that investors valued Maserati at just one tenth of Ferrari.
+
+226
+00:13:30,340 --> 00:13:35,260
+That would be around €6 billion, almost as much as all of Stellantis today.
+
+227
+00:13:35,520 --> 00:13:37,665
+This is only a thought experiment.
+
+228
+00:13:37,665 --> 00:13:41,260
+A brand that loses money does not get that kind of price.
+
+229
+00:13:41,260 --> 00:13:46,369
+But it shows you why Stellantis keeps calling Maserati a core part of its future.
+
+230
+00:13:46,953 --> 00:13:50,696
+So here is the number I promised you. €92,000.
+
+231
+00:13:50,956 --> 00:13:55,336
+That is how much money Maserati brought in for each car it shipped
+
+232
+00:13:55,336 --> 00:13:57,659
+in 2025. Forget the number of cars.
+
+233
+00:13:57,659 --> 00:14:00,778
+The boom years showed how much it can fool you.
+
+234
+00:14:01,038 --> 00:14:05,482
+If this number climbs, year after year, while Maserati stays small,
+
+235
+00:14:05,482 --> 00:14:09,063
+then the man from Ferrari is really changing the club.
+
+236
+00:14:09,063 --> 00:14:14,235
+If it falls, and the discounts come back, we are watching 2017 all over again.
+
+237
+00:14:14,495 --> 00:14:18,304
+And yes, Stellantis stopped publishing the figures behind it.
+
+238
+00:14:18,304 --> 00:14:21,051
+So the first good sign would be very simple.
+
+239
+00:14:21,051 --> 00:14:22,612
+Show us the number again.
+
+240
+00:14:23,186 --> 00:14:25,485
+So, can Maserati be the next Ferrari?
+
+241
+00:14:25,485 --> 00:14:28,157
+Not soon, and maybe it should not even try.
+
+242
+00:14:28,157 --> 00:14:30,829
+Can it save Stellantis? The numbers say no.
+
+243
+00:14:31,089 --> 00:14:34,377
+But it can do something smaller, and still beautiful.
+
+244
+00:14:34,377 --> 00:14:38,098
+It can stop losing money, and become a great Maserati again.
+
+245
+00:14:38,358 --> 00:14:40,541
+And the lesson is bigger than cars.
+
+246
+00:14:40,541 --> 00:14:42,848
+You can build a factory in two years.
+
+247
+00:14:42,848 --> 00:14:44,843
+You can borrow an engine in one.
+
+248
+00:14:44,843 --> 00:14:49,146
+But desire takes decades to build, and you can burn it in five years.
+
+249
+00:14:49,406 --> 00:14:53,381
+Now I want to hear from you. If you had the money, would you buy
+
+250
+00:14:53,381 --> 00:14:55,803
+a Maserati with technology from Huawei?
+
+251
+00:14:55,803 --> 00:14:57,791
+Write yes or no in the comments.
+
+252
+00:14:58,051 --> 00:15:01,553
+And if you want to know how Stellantis got into this hole, that
+
+253
+00:15:01,553 --> 00:15:03,554
+video is waiting for you right here.
+
+254
+00:15:03,554 --> 00:15:04,555
+See you next time.
