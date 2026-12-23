@@ -1,0 +1,903 @@
+1
+00:00:01,820 --> 00:00:08,116
+On the Space Shuttle, sending one kilo to orbit cost about $54,500.
+
+2
+00:00:08,376 --> 00:00:11,761
+SpaceX wants to bring that below $200.
+
+3
+00:00:12,021 --> 00:00:15,845
+That is like turning the price of a luxury car into the price of
+
+4
+00:00:15,845 --> 00:00:17,279
+a pair of running shoes.
+
+5
+00:00:17,539 --> 00:00:20,302
+And this week, that suddenly looks possible.
+
+6
+00:00:20,302 --> 00:00:24,636
+In less than two days, SpaceX caught both halves of its giant rocket,
+
+7
+00:00:24,636 --> 00:00:27,463
+straight out of the sky, with two steel arms.
+
+8
+00:00:27,722 --> 00:00:31,677
+More than five hundred years ago, one small ship helped to open
+
+9
+00:00:31,677 --> 00:00:34,063
+the oceans. It was called the caravel.
+
+10
+00:00:34,063 --> 00:00:36,322
+So, is this the caravel of our time?
+
+11
+00:00:36,886 --> 00:00:40,844
+The easy answer is yes. The rocket works, the company is famous,
+
+12
+00:00:40,844 --> 00:00:42,204
+so just buy the stock.
+
+13
+00:00:42,464 --> 00:00:46,428
+But a great ship and a great investment are two different things,
+
+14
+00:00:46,428 --> 00:00:48,685
+and history is very clear about that.
+
+15
+00:00:48,945 --> 00:00:53,122
+In this video, we will look at what was really caught, what a kilo
+
+16
+00:00:53,122 --> 00:00:56,603
+to orbit costs today, and where SpaceX makes its money.
+
+17
+00:00:56,603 --> 00:00:57,932
+You may be surprised.
+
+18
+00:00:58,192 --> 00:01:02,603
+And at the end, I will show you the one number that decides everything.
+
+19
+00:01:02,603 --> 00:01:04,777
+And right now, that number is zero.
+
+20
+00:01:05,037 --> 00:01:09,069
+Two quick notes. The creator of this channel owns SpaceX shares.
+
+21
+00:01:09,069 --> 00:01:12,219
+And this video is education, not financial advice.
+
+22
+00:01:13,016 --> 00:01:15,247
+Chapter one. The ship that came back.
+
+23
+00:01:16,053 --> 00:01:19,313
+Let's go back to Portugal, in the fifteenth century.
+
+24
+00:01:19,313 --> 00:01:22,574
+Sailors could follow the African coast to the south.
+
+25
+00:01:22,574 --> 00:01:24,517
+The hard part was getting home.
+
+26
+00:01:24,777 --> 00:01:28,776
+The wind blew against them. And a ship that cannot come back is
+
+27
+00:01:28,776 --> 00:01:30,807
+a very expensive way to explore.
+
+28
+00:01:31,067 --> 00:01:35,314
+The caravel changed that. It was small and light, and its triangular
+
+29
+00:01:35,314 --> 00:01:38,874
+sails allowed it to travel against the wind, in a zigzag.
+
+30
+00:01:39,134 --> 00:01:43,531
+In 1488, Portuguese caravels sailed around the Cape of Good Hope.
+
+31
+00:01:43,531 --> 00:01:48,809
+Four years later, two caravels crossed the Atlantic with Christopher Columbus.
+
+32
+00:01:49,386 --> 00:01:51,812
+Here is a detail that most people miss.
+
+33
+00:01:51,812 --> 00:01:55,792
+His largest ship, the Santa Maria, belonged to a different type.
+
+34
+00:01:55,792 --> 00:01:58,031
+It was a bigger, heavier cargo ship.
+
+35
+00:01:58,291 --> 00:02:02,739
+At Christmas in 1492, it ran aground, and it never came home.
+
+36
+00:02:02,739 --> 00:02:04,708
+The two small caravels did.
+
+37
+00:02:04,968 --> 00:02:07,767
+So the real breakthrough was the return trip.
+
+38
+00:02:07,767 --> 00:02:11,873
+Once a ship comes back, you can send it out again, and exploration
+
+39
+00:02:11,873 --> 00:02:13,241
+can become a business.
+
+40
+00:02:13,501 --> 00:02:17,735
+Keep that in mind, because rockets had the same problem for decades.
+
+41
+00:02:18,319 --> 00:02:20,623
+And that business was enormous.
+
+42
+00:02:20,623 --> 00:02:25,379
+In 1498, Vasco da Gama followed this route all the way to India.
+
+43
+00:02:25,639 --> 00:02:28,698
+He lost half of his ships, and most of his men.
+
+44
+00:02:28,698 --> 00:02:32,993
+But the spices that came home were reportedly worth about 60 times
+
+45
+00:02:32,993 --> 00:02:34,881
+the cost of the whole voyage.
+
+46
+00:02:35,141 --> 00:02:38,194
+That is the dream that investors see in Starship.
+
+47
+00:02:38,194 --> 00:02:42,182
+High risk, and an enormous prize, if the ship keeps coming back.
+
+48
+00:02:42,983 --> 00:02:44,348
+Chapter two. The catch.
+
+49
+00:02:45,153 --> 00:02:49,289
+For most of the space age, rockets were thrown away after a single
+
+50
+00:02:49,289 --> 00:02:54,115
+flight. Imagine flying from New York to London, and then scrapping the plane.
+
+51
+00:02:54,375 --> 00:02:57,795
+SpaceX fixed half of this problem with the Falcon 9.
+
+52
+00:02:57,795 --> 00:03:00,294
+The bottom part lands and flies again.
+
+53
+00:03:00,294 --> 00:03:02,794
+The top part is still lost every time.
+
+54
+00:03:03,054 --> 00:03:06,410
+Now, Starship is designed to save both halves.
+
+55
+00:03:06,410 --> 00:03:11,590
+It is about 124 meters tall. That is taller than the Statue of Liberty,
+
+56
+00:03:11,590 --> 00:03:12,976
+including its base.
+
+57
+00:03:13,236 --> 00:03:17,751
+The lower half is the booster, called Super Heavy, with 33 engines.
+
+58
+00:03:17,751 --> 00:03:21,255
+The upper half is the ship, which carries the cargo.
+
+59
+00:03:21,819 --> 00:03:23,709
+Neither half has landing legs.
+
+60
+00:03:23,709 --> 00:03:28,495
+They fly back to the launch tower, and two giant arms catch them in the air.
+
+61
+00:03:28,755 --> 00:03:31,020
+It sounds crazy, but legs are heavy.
+
+62
+00:03:31,020 --> 00:03:34,983
+And every kilo of legs is a kilo of cargo that you cannot sell.
+
+63
+00:03:35,243 --> 00:03:39,919
+On November 14, the tower caught the upper half for the first time,
+
+64
+00:03:39,919 --> 00:03:42,012
+after about 22 hours in orbit.
+
+65
+00:03:42,012 --> 00:03:45,362
+But on that flight, the booster was lost at sea.
+
+66
+00:03:45,622 --> 00:03:48,903
+Then, on December 21, the booster came back too.
+
+67
+00:03:48,903 --> 00:03:53,005
+It was the first catch for the newest version of this giant.
+
+68
+00:03:53,586 --> 00:03:57,238
+And then came the moment that everybody was waiting for.
+
+69
+00:03:57,238 --> 00:04:01,412
+On December 22, the upper half of the same rocket came home from
+
+70
+00:04:01,412 --> 00:04:03,695
+orbit, and the tower caught it too.
+
+71
+00:04:03,955 --> 00:04:08,692
+Both halves, from the same flight, back at the same launch site, in one piece.
+
+72
+00:04:08,952 --> 00:04:13,250
+It is the first time in history that anyone has recovered a complete
+
+73
+00:04:13,250 --> 00:04:16,789
+orbital rocket. Until this week, a part was always lost.
+
+74
+00:04:17,353 --> 00:04:20,344
+Catching the upper half is the hard part.
+
+75
+00:04:20,344 --> 00:04:24,795
+It comes back from orbit at about 28,000 kilometers per hour.
+
+76
+00:04:25,055 --> 00:04:30,351
+The air in front of it turns into glowing plasma, hotter than 1,300
+
+77
+00:04:30,351 --> 00:04:35,174
+degrees Celsius. About 18,000 ceramic tiles protect the ship.
+
+78
+00:04:35,434 --> 00:04:37,843
+It falls on its belly, like a skydiver.
+
+79
+00:04:37,843 --> 00:04:41,736
+Then, at the last moment, it flips upright, lights its engines,
+
+80
+00:04:41,736 --> 00:04:43,775
+and stops between two steel arms.
+
+81
+00:04:44,583 --> 00:04:46,702
+Chapter three. The price of a kilo.
+
+82
+00:04:47,520 --> 00:04:49,724
+Why does this matter for investors?
+
+83
+00:04:49,724 --> 00:04:53,944
+Because of one price. How much it costs to put one kilo into orbit.
+
+84
+00:04:54,204 --> 00:04:59,641
+A NASA study puts the Space Shuttle at about $54,500.
+
+85
+00:04:59,901 --> 00:05:03,451
+The Falcon 9 is at about $2,700.
+
+86
+00:05:03,451 --> 00:05:08,444
+And the larger Falcon Heavy, at about $1,400.
+
+87
+00:05:08,704 --> 00:05:13,851
+So even before Starship, the price had already fallen by around 95%.
+
+88
+00:05:14,420 --> 00:05:16,953
+You can see the effect in the market share.
+
+89
+00:05:17,213 --> 00:05:22,562
+In 2025, SpaceX carried more than 80% of all the cargo that humanity
+
+90
+00:05:22,562 --> 00:05:25,394
+sent into orbit, measured by weight.
+
+91
+00:05:25,654 --> 00:05:29,855
+Now, picture a harbor. Eight out of every ten crates leave on ships
+
+92
+00:05:29,855 --> 00:05:31,234
+from the same company.
+
+93
+00:05:31,819 --> 00:05:36,639
+Now, let's look at Starship. Analysts at Deutsche Bank estimate
+
+94
+00:05:36,639 --> 00:05:41,306
+about $4,900 per kilo, if you throw it away after one flight.
+
+95
+00:05:41,566 --> 00:05:46,642
+If part of it is reused, about $400, by around 2029.
+
+96
+00:05:46,642 --> 00:05:53,181
+And if both halves fly again and again, about $170, by around 2032.
+
+97
+00:05:53,441 --> 00:05:55,331
+Look at that first number again.
+
+98
+00:05:55,331 --> 00:05:59,110
+Without reuse, the biggest rocket ever built costs more per kilo
+
+99
+00:05:59,110 --> 00:06:00,173
+than the Falcon 9.
+
+100
+00:06:00,433 --> 00:06:02,825
+That is why the catch matters so much.
+
+101
+00:06:02,825 --> 00:06:05,343
+Flying again is the whole business case.
+
+102
+00:06:05,343 --> 00:06:10,127
+And remember, these are estimates, and nobody has paid those low prices yet.
+
+103
+00:06:10,719 --> 00:06:13,345
+What happens when a price falls that much?
+
+104
+00:06:13,345 --> 00:06:15,345
+Suddenly, new things make sense.
+
+105
+00:06:15,605 --> 00:06:20,204
+The International Space Station weighs about 420 tons, and it took
+
+106
+00:06:20,204 --> 00:06:22,295
+more than 40 flights to build.
+
+107
+00:06:22,555 --> 00:06:26,251
+Starship is designed to carry about 100 tons at a time.
+
+108
+00:06:26,251 --> 00:06:29,880
+So, on paper, five flights could lift the same weight.
+
+109
+00:06:30,140 --> 00:06:34,828
+NASA has also chosen a version of Starship to land astronauts on the Moon.
+
+110
+00:06:35,649 --> 00:06:37,837
+Chapter four. Who pays for the ship?
+
+111
+00:06:38,653 --> 00:06:41,856
+Columbus had a plan, but he did not have the money.
+
+112
+00:06:41,856 --> 00:06:44,997
+He spent years looking for somebody who would pay.
+
+113
+00:06:45,257 --> 00:06:49,365
+Portugal said no. In the end, the king and queen of Spain said yes.
+
+114
+00:06:49,625 --> 00:06:52,200
+SpaceX has built its own royal sponsor.
+
+115
+00:06:52,200 --> 00:06:53,652
+It is called Starlink.
+
+116
+00:06:54,219 --> 00:06:57,219
+Starlink sells internet from satellites.
+
+117
+00:06:57,219 --> 00:07:01,493
+At the end of September, it had 13.6 million subscribers.
+
+118
+00:07:01,493 --> 00:07:04,267
+One year earlier, it had 7.2 million.
+
+119
+00:07:04,527 --> 00:07:10,561
+In the third quarter of 2026, this business brought in $5.2 billion
+
+120
+00:07:10,561 --> 00:07:14,974
+of revenue, and $2.4 billion of operating profit.
+
+121
+00:07:15,234 --> 00:07:18,387
+The rocket business, on its own, roughly broke even.
+
+122
+00:07:18,647 --> 00:07:22,845
+So millions of people who just want to watch a movie in the countryside
+
+123
+00:07:22,845 --> 00:07:25,979
+are helping to pay for the biggest rocket in history.
+
+124
+00:07:26,239 --> 00:07:28,534
+And Starship gives something back.
+
+125
+00:07:28,534 --> 00:07:32,247
+It can launch the new, much larger Starlink satellites.
+
+126
+00:07:32,247 --> 00:07:35,149
+There were 24 of them on the latest flight.
+
+127
+00:07:35,949 --> 00:07:38,398
+Chapter five. The surprise in the cargo.
+
+128
+00:07:39,219 --> 00:07:43,585
+Now, here is the surprise. The biggest business at SpaceX today
+
+129
+00:07:43,585 --> 00:07:45,456
+is artificial intelligence.
+
+130
+00:07:45,716 --> 00:07:50,257
+Early in 2026, SpaceX bought another company of Elon Musk, called
+
+131
+00:07:50,257 --> 00:07:55,147
+xAI. And now, it also rents out computing power to other AI companies.
+
+132
+00:07:55,407 --> 00:08:00,638
+Look at the third quarter. $1.8 billion came from space.
+
+133
+00:08:00,638 --> 00:08:03,627
+$5.2 billion came from Starlink.
+
+134
+00:08:03,627 --> 00:08:06,429
+And $7.6 billion came from AI.
+
+135
+00:08:06,689 --> 00:08:10,744
+One year earlier, that AI part was less than $1 billion.
+
+136
+00:08:11,004 --> 00:08:15,451
+So if you buy this stock because of the rocket on the poster, you
+
+137
+00:08:15,451 --> 00:08:19,487
+should know that rockets are only about 12% of the revenue.
+
+138
+00:08:19,487 --> 00:08:21,334
+More than half of it is AI.
+
+139
+00:08:21,919 --> 00:08:27,215
+And AI is hungry. In that same quarter, SpaceX invested $19.6 billion.
+
+140
+00:08:27,215 --> 00:08:30,014
+That is more than its entire revenue.
+
+141
+00:08:30,274 --> 00:08:33,975
+Most of it, $16.4 billion, went into AI.
+
+142
+00:08:34,235 --> 00:08:39,179
+For the fourth quarter, the company plans to invest even more, between
+
+143
+00:08:39,179 --> 00:08:41,016
+35 and 40 billion dollars.
+
+144
+00:08:41,276 --> 00:08:45,843
+It can afford this for now. At the end of September, it had about
+
+145
+00:08:45,843 --> 00:08:48,302
+$90 billion in cash and securities.
+
+146
+00:08:48,302 --> 00:08:52,800
+And in October, Elon Musk said it had closed another $40 billion
+
+147
+00:08:52,800 --> 00:08:54,556
+of debt, to buy AI chips.
+
+148
+00:08:54,816 --> 00:08:59,179
+So this ship is very fast, but it is also eating through its supplies
+
+149
+00:08:59,179 --> 00:09:00,190
+at record speed.
+
+150
+00:09:01,016 --> 00:09:03,245
+Chapter six. Data centers in space.
+
+151
+00:09:04,053 --> 00:09:06,490
+What do rockets and AI have in common?
+
+152
+00:09:06,490 --> 00:09:09,183
+SpaceX wants to put data centers in orbit.
+
+153
+00:09:09,443 --> 00:09:13,629
+On Earth, a data center needs land, water, and a lot of electricity.
+
+154
+00:09:13,629 --> 00:09:17,015
+In the right orbit, the sun shines almost all the time.
+
+155
+00:09:17,275 --> 00:09:21,888
+In November, the American regulator approved up to one million of
+
+156
+00:09:21,888 --> 00:09:25,792
+these satellites. The first launch is planned for 2027.
+
+157
+00:09:26,386 --> 00:09:30,123
+But there is a problem. Space is cold, but it is also empty.
+
+158
+00:09:30,123 --> 00:09:32,551
+There is no air to carry the heat away.
+
+159
+00:09:32,811 --> 00:09:37,185
+It works like a thermos. The heat stays inside, unless you build
+
+160
+00:09:37,185 --> 00:09:41,968
+huge radiators. The first design needs one of about 160 square meters.
+
+161
+00:09:41,968 --> 00:09:44,428
+That is larger than many apartments.
+
+162
+00:09:44,688 --> 00:09:47,566
+And so far, none of these satellites has flown.
+
+163
+00:09:48,153 --> 00:09:50,371
+This is where the two stories meet.
+
+164
+00:09:50,371 --> 00:09:55,251
+One million satellites only make sense if a kilo to orbit becomes very cheap.
+
+165
+00:09:55,511 --> 00:09:58,009
+No cheap kilo, no data centers in space.
+
+166
+00:09:58,009 --> 00:10:00,819
+Everything leads back to that tower in Texas.
+
+167
+00:10:01,616 --> 00:10:03,609
+Chapter seven. Is it time to buy?
+
+168
+00:10:04,419 --> 00:10:09,027
+SpaceX went public in June, at $135 per share.
+
+169
+00:10:09,287 --> 00:10:16,141
+Since then, it has been as high as $225, and as low as $105.
+
+170
+00:10:16,141 --> 00:10:20,711
+On December 21, it closed at about $152.
+
+171
+00:10:20,971 --> 00:10:25,889
+At that price, the whole company is worth about $2.1 trillion.
+
+172
+00:10:26,149 --> 00:10:30,465
+Take the revenue of the last quarter, and multiply it by four.
+
+173
+00:10:30,465 --> 00:10:33,598
+The company costs about 35 times that number.
+
+174
+00:10:33,598 --> 00:10:37,496
+So for every dollar of yearly sales, you pay 35 dollars.
+
+175
+00:10:38,086 --> 00:10:42,830
+Here is the case for buying. SpaceX has no rival at this scale.
+
+176
+00:10:42,830 --> 00:10:48,100
+Starlink makes real money. And total revenue grew by 161% in one year.
+
+177
+00:10:48,360 --> 00:10:53,346
+The company expects between 33 and 37 billion dollars of revenue
+
+178
+00:10:53,346 --> 00:10:56,072
+in the first quarter of 2027 alone.
+
+179
+00:10:56,072 --> 00:11:00,201
+If that happens, today's price looks much less crazy.
+
+180
+00:11:00,461 --> 00:11:03,743
+And the stock is still about one third below its peak.
+
+181
+00:11:03,743 --> 00:11:07,693
+If you believe in the caravel story, this could be your chance to
+
+182
+00:11:07,693 --> 00:11:09,091
+board before the crowd.
+
+183
+00:11:09,686 --> 00:11:11,780
+And here is the case for waiting.
+
+184
+00:11:11,780 --> 00:11:14,382
+A lot of success is already in the price.
+
+185
+00:11:14,642 --> 00:11:18,783
+The spending is enormous. If demand for AI slows down, the biggest
+
+186
+00:11:18,783 --> 00:11:21,229
+part of the company slows down with it.
+
+187
+00:11:21,489 --> 00:11:26,149
+The rivals are waking up. Blue Origin has already reused a booster,
+
+188
+00:11:26,149 --> 00:11:30,392
+and in 2026, two Chinese rockets brought their boosters back.
+
+189
+00:11:30,652 --> 00:11:33,337
+And more shares can reach the market.
+
+190
+00:11:33,337 --> 00:11:37,911
+Many insiders have been free to sell since December 8, and Elon
+
+191
+00:11:37,911 --> 00:11:40,959
+Musk will be free to sell after June 2027.
+
+192
+00:11:41,553 --> 00:11:43,943
+What do the professionals say?
+
+193
+00:11:43,943 --> 00:11:47,847
+On average, analysts see the stock at about $250.
+
+194
+00:11:48,107 --> 00:11:52,380
+But the lowest target is $70, and the highest is $800.
+
+195
+00:11:52,380 --> 00:11:56,890
+When the experts are that far apart, nobody really knows.
+
+196
+00:11:57,716 --> 00:11:59,497
+Chapter eight. The one number.
+
+197
+00:12:00,319 --> 00:12:02,515
+Remember the number I promised you?
+
+198
+00:12:02,515 --> 00:12:06,654
+It is the number of times that the upper half of Starship has been
+
+199
+00:12:06,654 --> 00:12:08,473
+caught, and then flown again.
+
+200
+00:12:08,733 --> 00:12:10,583
+Right now, that number is zero.
+
+201
+00:12:10,843 --> 00:12:12,772
+Boosters have already done it.
+
+202
+00:12:12,772 --> 00:12:14,767
+Two of them flew twice in 2025.
+
+203
+00:12:14,767 --> 00:12:19,012
+But the ship has the harder job, because it comes back from orbit,
+
+204
+00:12:19,012 --> 00:12:20,363
+through extreme heat.
+
+205
+00:12:20,623 --> 00:12:25,125
+After the first catch in November, Elon Musk said that this ship
+
+206
+00:12:25,125 --> 00:12:28,712
+could probably fly again after a few weeks of work.
+
+207
+00:12:28,712 --> 00:12:32,159
+SpaceX is aiming for a first reuse in early 2027.
+
+208
+00:12:32,753 --> 00:12:34,859
+To catch a rocket is a great show.
+
+209
+00:12:34,859 --> 00:12:38,080
+To fly it again, quickly and cheaply, is a business.
+
+210
+00:12:38,340 --> 00:12:42,073
+If that number goes from zero to one, and then to ten, the kilo
+
+211
+00:12:42,073 --> 00:12:44,859
+gets cheap, and the caravel story becomes real.
+
+212
+00:12:45,119 --> 00:12:49,113
+If it stays at zero, investors are paying a caravel price for a
+
+213
+00:12:49,113 --> 00:12:50,761
+ship that sails only once.
+
+214
+00:12:51,353 --> 00:12:54,231
+So, is Elon Musk the new Christopher Columbus?
+
+215
+00:12:54,231 --> 00:12:56,046
+Here is the interesting part.
+
+216
+00:12:56,306 --> 00:13:00,595
+Columbus was right about the voyage, and wrong about the destination.
+
+217
+00:13:00,595 --> 00:13:04,449
+He was looking for Asia, and he believed that he had found it.
+
+218
+00:13:04,709 --> 00:13:08,841
+And for the people who already lived in the Americas, his arrival
+
+219
+00:13:08,841 --> 00:13:11,066
+was the beginning of a catastrophe.
+
+220
+00:13:11,066 --> 00:13:13,163
+Big discoveries are never simple.
+
+221
+00:13:13,423 --> 00:13:15,448
+The lesson for investors is this.
+
+222
+00:13:15,448 --> 00:13:19,682
+You can be right about the technology, and still pay the wrong price.
+
+223
+00:13:19,942 --> 00:13:24,020
+So tell me in the comments. Would you get on board today, or wait
+
+224
+00:13:24,020 --> 00:13:26,593
+on the dock until a Starship flies twice?
+
+225
+00:13:26,853 --> 00:13:30,408
+And if you like investing explained with data, subscribe.
+
+226
+00:13:30,408 --> 00:13:31,905
+See you in the next one.
