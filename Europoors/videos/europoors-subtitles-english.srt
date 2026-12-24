@@ -1,0 +1,643 @@
+1
+00:00:00,150 --> 00:00:01,065
+Europe! Great food!
+
+2
+00:00:01,165 --> 00:00:01,802
+Great weather!
+
+3
+00:00:01,902 --> 00:00:02,622
+Free healthcare!
+
+4
+00:00:03,372 --> 00:00:05,813
+And absolutely nobody under forty has any money.
+
+5
+00:00:06,400 --> 00:00:07,720
+Scientists call this species...
+
+6
+00:00:07,820 --> 00:00:08,432
+the Europoor.
+
+7
+00:00:10,533 --> 00:00:11,644
+There are five main types.
+
+8
+00:00:11,744 --> 00:00:13,403
+You definitely know at least three of them.
+
+9
+00:00:13,753 --> 00:00:15,529
+And if you don't... it's you. You're one of them.
+
+10
+00:00:16,633 --> 00:00:17,491
+First stop, Milan!
+
+11
+00:00:18,600 --> 00:00:19,400
+This is Mario.
+
+12
+00:00:19,500 --> 00:00:21,130
+Mario is a web developer in Milan.
+
+13
+00:00:21,380 --> 00:00:23,534
+Ciao! I do front end, back end, and weekend.
+
+14
+00:00:23,884 --> 00:00:26,019
+Mario makes 28,000 euros a year.
+
+15
+00:00:26,319 --> 00:00:27,165
+And his rent is...
+
+16
+00:00:27,265 --> 00:00:28,869
+29,000 euros a year.
+
+17
+00:00:29,319 --> 00:00:30,271
+It has a window.
+
+18
+00:00:31,167 --> 00:00:32,705
+Now, I'm no mathematician, but, uh...
+
+19
+00:00:33,205 --> 00:00:37,188
+Mario is paying a thousand euros a year for the privilege of having a job.
+
+20
+00:00:37,488 --> 00:00:40,402
+So at this point it's not really a career, it's more of a hobby.
+
+21
+00:00:40,502 --> 00:00:41,172
+Like golf!
+
+22
+00:00:41,272 --> 00:00:42,803
+Except golfers get to go outside.
+
+23
+00:00:43,550 --> 00:00:45,501
+Mario! Fantastic work this year!
+
+24
+00:00:45,601 --> 00:00:48,791
+We cannot give you a raise. But look! We got a ping pong table!
+
+25
+00:00:49,391 --> 00:00:49,965
+Wow...
+
+26
+00:00:50,065 --> 00:00:51,746
+Does anybody live in it?
+
+27
+00:00:52,246 --> 00:00:52,823
+What?
+
+28
+00:00:53,073 --> 00:00:53,492
+What?
+
+29
+00:00:54,400 --> 00:00:55,551
+So how does Mario eat?
+
+30
+00:00:55,651 --> 00:00:58,521
+Easy! Every month, his parents send him a thousand euros.
+
+31
+00:00:59,321 --> 00:01:01,320
+Mario! Are you eating? You look so thin!
+
+32
+00:01:01,670 --> 00:01:03,277
+Mamma, this is a voice call.
+
+33
+00:01:03,527 --> 00:01:04,464
+I can hear it!
+
+34
+00:01:05,367 --> 00:01:07,306
+But his dad? His dad could not be happier.
+
+35
+00:01:07,556 --> 00:01:09,555
+My son! He works with the computers!
+
+36
+00:01:09,755 --> 00:01:10,367
+Doing what?
+
+37
+00:01:10,567 --> 00:01:11,653
+Nobody knows!
+
+38
+00:01:12,567 --> 00:01:17,698
+And if Dad stays happy, then one day, maybe, Mario inherits the family villa in Positano.
+
+39
+00:01:18,698 --> 00:01:21,135
+Which is a beautiful home, full of childhood memories.
+
+40
+00:01:21,235 --> 00:01:23,233
+It is also his only way out of poverty.
+
+41
+00:01:24,033 --> 00:01:25,756
+So, Papà... how are you feeling?
+
+42
+00:01:26,106 --> 00:01:29,306
+Fantastic! The doctor says I will live to a hundred and five!
+
+43
+00:01:30,406 --> 00:01:32,062
+That's... that's great, Papà.
+
+44
+00:01:34,867 --> 00:01:35,621
+Good luck, Mario.
+
+45
+00:01:36,933 --> 00:01:37,856
+Next stop, Paris!
+
+46
+00:01:37,956 --> 00:01:39,038
+Well... Paris... ish.
+
+47
+00:01:40,033 --> 00:01:42,997
+This is Remi. Remi is a management consultant in Paris.
+
+48
+00:01:43,097 --> 00:01:45,968
+He gets paid to tell companies how to stop wasting time.
+
+49
+00:01:46,218 --> 00:01:49,375
+As you can see, we must eliminate all the wasted time.
+
+50
+00:01:49,775 --> 00:01:50,741
+And then, he goes home.
+
+51
+00:01:51,433 --> 00:01:52,836
+His commute is an hour and a half.
+
+52
+00:01:52,936 --> 00:01:53,481
+Each way.
+
+53
+00:01:53,581 --> 00:01:54,511
+Every single day.
+
+54
+00:01:55,211 --> 00:01:57,033
+That's almost a month per year, on a train.
+
+55
+00:01:57,133 --> 00:02:00,461
+Remi has spent more time with seat forty two than with his own mother.
+
+56
+00:02:00,911 --> 00:02:02,331
+She does not recline.
+
+57
+00:02:03,233 --> 00:02:08,243
+But it is all worth it! Because Remi and his girlfriend Camille can afford a nice, spacious apartment!
+
+58
+00:02:08,443 --> 00:02:12,328
+Look at that! High ceilings! Wooden floors! A second bathroom, just to show off!
+
+59
+00:02:12,628 --> 00:02:14,666
+And on a clear day, you can see Paris!
+
+60
+00:02:15,767 --> 00:02:17,221
+There. Behind the cows.
+
+61
+00:02:18,233 --> 00:02:20,853
+There's just one little detail about this Paris apartment.
+
+62
+00:02:21,753 --> 00:02:23,648
+It's closer to Lyon than it is to Paris.
+
+63
+00:02:24,148 --> 00:02:25,666
+It is Greater Paris.
+
+64
+00:02:25,966 --> 00:02:28,491
+Remi, the bakery has a Lyon phone number.
+
+65
+00:02:28,891 --> 00:02:30,665
+Very. Greater. Paris.
+
+66
+00:02:31,667 --> 00:02:34,457
+They've invited their Paris friends for dinner eleven times.
+
+67
+00:02:34,557 --> 00:02:35,404
+One of them made it.
+
+68
+00:02:36,404 --> 00:02:37,970
+I left on Tuesday.
+
+69
+00:02:39,167 --> 00:02:45,093
+So Remi gets home at nine thirty, enjoys his spacious apartment for a full forty five minutes, and goes to bed.
+
+70
+00:02:45,493 --> 00:02:47,177
+Because the train leaves at five fifty.
+
+71
+00:02:48,177 --> 00:02:49,327
+I love it here.
+
+72
+00:02:52,933 --> 00:02:53,646
+Down to Madrid!
+
+73
+00:02:53,746 --> 00:02:55,283
+Where, finally, things are looking good.
+
+74
+00:02:55,383 --> 00:02:56,130
+Like, really good.
+
+75
+00:02:56,933 --> 00:03:01,139
+This is Pablo. Pablo is thirty five, and he needs three hours a day to get ready.
+
+76
+00:03:01,439 --> 00:03:02,396
+One hour for the hair.
+
+77
+00:03:02,746 --> 00:03:03,722
+One hour for the beard.
+
+78
+00:03:04,072 --> 00:03:05,804
+And one hour to look like he didn't try.
+
+79
+00:03:06,204 --> 00:03:07,815
+Perfection has no schedule.
+
+80
+00:03:08,800 --> 00:03:09,716
+And look at the result!
+
+81
+00:03:09,816 --> 00:03:12,070
+Elegant! Stylish! The man irons his socks!
+
+82
+00:03:12,570 --> 00:03:13,889
+Women notice. Men notice.
+
+83
+00:03:13,989 --> 00:03:14,791
+That dog noticed.
+
+84
+00:03:15,900 --> 00:03:18,244
+Tell me... is it hot in here, or is it my linen?
+
+85
+00:03:18,594 --> 00:03:20,782
+Ha! Okay, that was terrible. So, what do you do?
+
+86
+00:03:21,132 --> 00:03:22,222
+I'm in marketing.
+
+87
+00:03:22,772 --> 00:03:23,847
+He's a marketing intern.
+
+88
+00:03:24,247 --> 00:03:25,319
+Oh, like a director?
+
+89
+00:03:25,919 --> 00:03:26,985
+Like... a journey.
+
+90
+00:03:27,485 --> 00:03:28,994
+He makes five hundred euros a month.
+
+91
+00:03:29,094 --> 00:03:31,852
+He's been an intern for so long, he trained the CEO.
+
+92
+00:03:32,867 --> 00:03:33,800
+So... your place?
+
+93
+00:03:34,700 --> 00:03:36,576
+My place is... very traditional.
+
+94
+00:03:38,067 --> 00:03:39,905
+Pablito! You brought a friend! Did you eat?
+
+95
+00:03:40,205 --> 00:03:42,791
+Three hours! Three hours, he left the bathroom light on!
+
+96
+00:03:43,241 --> 00:03:44,834
+Yep. Pablo lives with his parents.
+
+97
+00:03:45,933 --> 00:03:47,351
+Is that... a race car bed?
+
+98
+00:03:47,951 --> 00:03:48,788
+It's vintage.
+
+99
+00:03:49,800 --> 00:03:51,660
+Lucia never went out with Pablo again.
+
+100
+00:03:52,160 --> 00:03:54,286
+But she has lunch with his mother every Sunday.
+
+101
+00:03:54,886 --> 00:03:56,342
+Is there more croquetas?
+
+102
+00:03:59,933 --> 00:04:01,904
+Which brings us to Frankfurt. And to João.
+
+103
+00:04:02,800 --> 00:04:06,618
+João grew up in Portugal. Sun, sea, grilled sardines. Life was good.
+
+104
+00:04:06,918 --> 00:04:11,236
+Then came the crisis. And with the crisis, came some very helpful people in suits.
+
+105
+00:04:11,836 --> 00:04:14,078
+Nice economy. Are you still using it?
+
+106
+00:04:15,567 --> 00:04:19,858
+And by the time the German banks and the IMF were done helping, there was no more work.
+
+107
+00:04:20,158 --> 00:04:22,137
+So João did the only logical thing.
+
+108
+00:04:22,237 --> 00:04:23,836
+He packed a suitcase, and moved to...
+
+109
+00:04:24,233 --> 00:04:24,806
+Frankfurt!
+
+110
+00:04:24,906 --> 00:04:25,747
+Where the banks live.
+
+111
+00:04:26,097 --> 00:04:28,574
+That's like getting mugged, and then moving in with the mugger.
+
+112
+00:04:29,024 --> 00:04:30,016
+He had a spare room.
+
+113
+00:04:30,900 --> 00:04:34,749
+He worked hard. He learned German. He even learned the recycling, which is harder.
+
+114
+00:04:35,149 --> 00:04:36,242
+João! Wrong bin!
+
+115
+00:04:36,442 --> 00:04:37,352
+It's a yogurt!
+
+116
+00:04:37,552 --> 00:04:39,018
+The lid is a different bin!
+
+117
+00:04:40,133 --> 00:04:42,726
+And now, at only forty years old, João has made it!
+
+118
+00:04:42,826 --> 00:04:44,706
+He can afford an apartment. In the center.
+
+119
+00:04:45,406 --> 00:04:46,807
+All forty square meters of it.
+
+120
+00:04:47,207 --> 00:04:49,640
+That's one square meter for every year he's been alive.
+
+121
+00:04:49,990 --> 00:04:51,637
+Next year, I get a wardrobe!
+
+122
+00:04:52,433 --> 00:04:54,106
+And is he bitter? No! Not even a little.
+
+123
+00:04:54,706 --> 00:04:56,175
+I am a proud European!
+
+124
+00:04:56,675 --> 00:04:59,817
+He really is. He's got the flag, he's got the mug, he's got the socks.
+
+125
+00:05:00,417 --> 00:05:02,323
+João! It is after ten o'clock!
+
+126
+00:05:03,023 --> 00:05:04,097
+Proud European.
+
+127
+00:05:08,000 --> 00:05:09,056
+And finally, Rotterdam.
+
+128
+00:05:09,156 --> 00:05:10,982
+Ladies and gentlemen... the champion.
+
+129
+00:05:11,967 --> 00:05:16,816
+This is Ahmed. Born in Rotterdam, raised in Rotterdam, and currently lying down in Rotterdam.
+
+130
+00:05:17,166 --> 00:05:17,630
+Hoi.
+
+131
+00:05:17,980 --> 00:05:19,110
+These are his five kids.
+
+132
+00:05:19,210 --> 00:05:22,057
+And this is the park, where Ahmed spends his days. Chilling.
+
+133
+00:05:22,457 --> 00:05:23,734
+So what do you do on Mondays?
+
+134
+00:05:23,984 --> 00:05:24,786
+I sit here.
+
+135
+00:05:25,036 --> 00:05:25,722
+And Tuesdays?
+
+136
+00:05:26,172 --> 00:05:26,941
+That bench.
+
+137
+00:05:27,341 --> 00:05:28,414
+Okay, but when do you work?
+
+138
+00:05:28,814 --> 00:05:29,483
+Wednesday.
+
+139
+00:05:29,583 --> 00:05:30,409
+In the morning.
+
+140
+00:05:31,400 --> 00:05:36,075
+Because Ahmed has a gorgeous apartment, right in the center, and it costs him almost nothing.
+
+141
+00:05:36,425 --> 00:05:39,419
+His rent is so low, he thought it was a streaming subscription.
+
+142
+00:05:39,819 --> 00:05:41,038
+I almost cancelled it.
+
+143
+00:05:41,933 --> 00:05:46,250
+Now, normally, you can't just get a place like that. There's a waiting list, and it takes years.
+
+144
+00:05:46,650 --> 00:05:48,686
+But Ahmed got his in 2007.
+
+145
+00:05:48,786 --> 00:05:49,589
+So, all is good!
+
+146
+00:05:49,989 --> 00:05:51,885
+Congratulations, sir. Next!
+
+147
+00:05:52,585 --> 00:05:53,672
+One form. One time.
+
+148
+00:05:53,772 --> 00:05:56,205
+The greatest career move in modern European history.
+
+149
+00:05:56,605 --> 00:05:58,773
+And yes, all five kids are already on the list.
+
+150
+00:05:59,967 --> 00:06:01,599
+So one day, the others came to see him.
+
+151
+00:06:02,099 --> 00:06:03,218
+Please. Teach us.
+
+152
+00:06:03,468 --> 00:06:04,934
+What is the strategy?
+
+153
+00:06:05,434 --> 00:06:08,677
+Easy. You get the apartment in 2007.
+
+154
+00:06:09,377 --> 00:06:11,672
+In 2007, I was sixteen!
+
+155
+00:06:12,272 --> 00:06:13,289
+So you had time.
+
+156
+00:06:14,389 --> 00:06:15,968
+Can we at least sit on the bench?
+
+157
+00:06:16,668 --> 00:06:17,784
+There's a waiting list.
+
+158
+00:06:19,900 --> 00:06:21,489
+And that's Europe. Come for the food...
+
+159
+00:06:21,589 --> 00:06:23,174
+stay, because you can't afford to leave.
+
+160
+00:06:24,374 --> 00:06:25,935
+Papà! Ciao! How are you feeling?
+
+161
+00:06:26,335 --> 00:06:29,159
+Mario! Great news! I sold the villa! I bought a boat!

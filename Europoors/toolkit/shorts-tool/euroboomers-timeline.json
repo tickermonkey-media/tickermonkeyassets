@@ -1,0 +1,2077 @@
+[
+ {
+  "name": "title",
+  "t0": 0,
+  "t1": 4.5,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 0.15,
+    "e": 1.2880833333333332,
+    "segs": [
+     {
+      "s": 0.15,
+      "e": 1.2880833333333332,
+      "cap": "Ahh... the Euroboomers.",
+      "wav": "vox/e69e57c11807.wav",
+      "sounds": 14,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 1.6380833333333333,
+    "e": 3.0019166666666663,
+    "segs": [
+     {
+      "s": 1.6380833333333333,
+      "e": 3.0019166666666663,
+      "cap": "They BUILT Europe with HARD WORK.",
+      "wav": "vox/6826771c82b4.wav",
+      "sounds": 23,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 3.3519166666666664,
+    "e": 4.0620416666666666,
+    "segs": [
+     {
+      "s": 3.3519166666666664,
+      "e": 4.0620416666666666,
+      "cap": "Let's meet them.",
+      "wav": "vox/4d1d6b95bd86.wav",
+      "sounds": 10,
+      "words": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "map1",
+  "t0": 4.5,
+  "t1": 6.6,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 4.9,
+    "e": 5.885041666666667,
+    "segs": [
+     {
+      "s": 4.9,
+      "e": 5.885041666666667,
+      "cap": "We start in Stuttgart!",
+      "wav": "vox/a4ba603b9612.wav",
+      "sounds": 17,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ju_drive",
+  "t0": 6.6,
+  "t1": 17.033333333333335,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 6.8,
+    "e": 9.8025,
+    "segs": [
+     {
+      "s": 6.8,
+      "e": 7.6025,
+      "cap": "This is Juergen.",
+      "wav": "vox/53fb8163292a.wav",
+      "sounds": 11,
+      "words": 3
+     },
+     {
+      "s": 7.7025,
+      "e": 9.8025,
+      "cap": "Juergen is driving his Porsche to the bakery.",
+      "wav": "vox/9ceec01279df.wav",
+      "sounds": 33,
+      "words": 8
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 10.3025,
+    "e": 11.482041666666667,
+    "segs": [
+     {
+      "s": 10.3025,
+      "e": 11.482041666666667,
+      "cap": "The bakery is next door.",
+      "wav": "vox/d2ebbebba721.wav",
+      "sounds": 19,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 11.832041666666667,
+    "e": 14.249666666666666,
+    "segs": [
+     {
+      "s": 11.832041666666667,
+      "e": 14.249666666666666,
+      "cap": "Rolex! Hermes shoes! Sunglasses, indoors!",
+      "wav": "vox/190bd969516a.wav",
+      "sounds": 30,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "SU",
+    "s": 14.699666666666666,
+    "e": 16.3435,
+    "segs": [
+     {
+      "s": 14.699666666666666,
+      "e": 16.3435,
+      "cap": "I also sleep in them.",
+      "wav": "vox/7e7702b4c7fc.wav",
+      "sounds": 16,
+      "words": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ju_start",
+  "t0": 17.033333333333335,
+  "t1": 34.8,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 17.233333333333334,
+    "e": 22.120625,
+    "segs": [
+     {
+      "s": 17.233333333333334,
+      "e": 20.139958333333333,
+      "cap": "In the seventies, Juergen finished university on a Friday.",
+      "wav": "vox/cad8b7912caa.wav",
+      "sounds": 44,
+      "words": 9
+     },
+     {
+      "s": 20.239958333333334,
+      "e": 22.120625,
+      "cap": "On Monday, he owned a car parts company.",
+      "wav": "vox/a057950f3317.wav",
+      "sounds": 30,
+      "words": 8
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 22.470625000000002,
+    "e": 25.465125,
+    "segs": [
+     {
+      "s": 22.470625000000002,
+      "e": 23.75779166666667,
+      "cap": "There was one tiny problem.",
+      "wav": "vox/e3bdc3f09570.wav",
+      "sounds": 21,
+      "words": 5
+     },
+     {
+      "s": 23.857791666666667,
+      "e": 25.465125,
+      "cap": "He had no idea how a car works.",
+      "wav": "vox/86b2cf7edd06.wav",
+      "sounds": 24,
+      "words": 8
+     }
+    ]
+   },
+   {
+    "sp": "BO",
+    "s": 25.965125,
+    "e": 27.412916666666668,
+    "segs": [
+     {
+      "s": 25.965125,
+      "e": 27.412916666666668,
+      "cap": "What does this part do?",
+      "wav": "vox/325b56c5c5d6.wav",
+      "sounds": 15,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "SU",
+    "s": 27.862916666666667,
+    "e": 29.178375,
+    "segs": [
+     {
+      "s": 27.862916666666667,
+      "e": 29.178375,
+      "cap": "Nobody knows.",
+      "wav": "vox/6950c2efd9cf.wav",
+      "sounds": 11,
+      "words": 2
+     }
+    ]
+   },
+   {
+    "sp": "BO",
+    "s": 29.578374999999998,
+    "e": 31.097291666666663,
+    "segs": [
+     {
+      "s": 29.578374999999998,
+      "e": 31.097291666666663,
+      "cap": "I'll take ten thousand!",
+      "wav": "vox/3cf10b961427.wav",
+      "sounds": 17,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 31.597291666666663,
+    "e": 33.98345833333333,
+    "segs": [
+     {
+      "s": 31.597291666666663,
+      "e": 32.40875,
+      "cap": "That was the meeting.",
+      "wav": "vox/c5692eace8f8.wav",
+      "sounds": 13,
+      "words": 4
+     },
+     {
+      "s": 32.50875,
+      "e": 33.98345833333333,
+      "cap": "And this beer mat was the paperwork.",
+      "wav": "vox/15026289c462.wav",
+      "sounds": 25,
+      "words": 7
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ju_today",
+  "t0": 34.8,
+  "t1": 44.666666666666664,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 35.0,
+    "e": 38.18366666666667,
+    "segs": [
+     {
+      "s": 35.0,
+      "e": 36.07533333333333,
+      "cap": "Today, it's a bit harder.",
+      "wav": "vox/ac9a7539836c.wav",
+      "sounds": 17,
+      "words": 5
+     },
+     {
+      "s": 36.175333333333334,
+      "e": 38.18366666666667,
+      "cap": "Today you need a permit, to ask for the permit.",
+      "wav": "vox/8552e10a6e74.wav",
+      "sounds": 30,
+      "words": 10
+     }
+    ]
+   },
+   {
+    "sp": "SU",
+    "s": 38.583666666666666,
+    "e": 39.397875,
+    "segs": [
+     {
+      "s": 38.583666666666666,
+      "e": 39.397875,
+      "cap": "Brussels",
+      "wav": "vox/912c7ef13e5a.wav",
+      "sounds": 7,
+      "words": 1
+     }
+    ]
+   },
+   {
+    "sp": "SU",
+    "s": 40.147875,
+    "e": 41.685916666666664,
+    "segs": [
+     {
+      "s": 40.147875,
+      "e": 41.685916666666664,
+      "cap": "the car industry!",
+      "wav": "vox/2f4321830d42.wav",
+      "sounds": 13,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "SU",
+    "s": 42.035916666666665,
+    "e": 44.08029166666667,
+    "segs": [
+     {
+      "s": 42.035916666666665,
+      "e": 44.08029166666667,
+      "cap": "And China is eating what is left!",
+      "wav": "vox/de739efc9c22.wav",
+      "sounds": 24,
+      "words": 7
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ju_calm",
+  "t0": 44.666666666666664,
+  "t1": 54.96666666666667,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 44.96666666666666,
+    "e": 45.948249999999994,
+    "segs": [
+     {
+      "s": 44.96666666666666,
+      "e": 45.948249999999994,
+      "cap": "So, is Juergen worried?",
+      "wav": "vox/52c925b33a35.wav",
+      "sounds": 16,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "SU",
+    "s": 46.74824999999999,
+    "e": 47.45312499999999,
+    "segs": [
+     {
+      "s": 46.74824999999999,
+      "e": 47.45312499999999,
+      "cap": "No.",
+      "wav": "vox/6d6c05ee6834.wav",
+      "sounds": 3,
+      "words": 1
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 47.85312499999999,
+    "e": 52.08487499999999,
+    "segs": [
+     {
+      "s": 47.85312499999999,
+      "e": 50.760791666666655,
+      "cap": "Juergen has five houses. One of them, he has never seen.",
+      "wav": "vox/fc01e027efce.wav",
+      "sounds": 39,
+      "words": 11
+     },
+     {
+      "s": 50.86079166666666,
+      "e": 52.08487499999999,
+      "cap": "And next year, he retires.",
+      "wav": "vox/307149d3fb46.wav",
+      "sounds": 20,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "SU",
+    "s": 52.58487499999999,
+    "e": 54.16049999999999,
+    "segs": [
+     {
+      "s": 52.58487499999999,
+      "e": 54.16049999999999,
+      "cap": "What car industry?",
+      "wav": "vox/03ff7847fe2a.wav",
+      "sounds": 14,
+      "words": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "card1",
+  "t0": 54.96666666666667,
+  "t1": 58.63333333333333,
+  "lines": [
+   {
+    "sp": "SU",
+    "s": 56.766666666666666,
+    "e": 57.83604166666667,
+    "segs": [
+     {
+      "s": 56.766666666666666,
+      "e": 57.83604166666667,
+      "cap": "Hard work.",
+      "wav": "vox/6b7854906fda.wav",
+      "sounds": 7,
+      "words": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "map2",
+  "t0": 58.63333333333333,
+  "t1": 61.333333333333336,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 59.03333333333333,
+    "e": 60.63308333333333,
+    "segs": [
+     {
+      "s": 59.03333333333333,
+      "e": 60.63308333333333,
+      "cap": "Down to Ostia, the beach of Rome!",
+      "wav": "vox/fd295c5e9569.wav",
+      "sounds": 24,
+      "words": 7
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "lu_lunch",
+  "t0": 61.333333333333336,
+  "t1": 73.63333333333334,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 61.53333333333334,
+    "e": 64.96029166666668,
+    "segs": [
+     {
+      "s": 61.53333333333334,
+      "e": 62.884375000000006,
+      "cap": "This is Luigi's grandfather.",
+      "wav": "vox/05db69cd9873.wav",
+      "sounds": 21,
+      "words": 4
+     },
+     {
+      "s": 62.98437500000001,
+      "e": 64.96029166666668,
+      "cap": "After the war, he was an aide to De Gasperi.",
+      "wav": "vox/a10b8a910f4b.wav",
+      "sounds": 30,
+      "words": 10
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 65.31029166666667,
+    "e": 67.09275000000001,
+    "segs": [
+     {
+      "s": 65.31029166666667,
+      "e": 67.09275000000001,
+      "cap": "And one day, he was very nice at lunch.",
+      "wav": "vox/ff56ba11c10d.wav",
+      "sounds": 29,
+      "words": 9
+     }
+    ]
+   },
+   {
+    "sp": "BO",
+    "s": 67.49275000000002,
+    "e": 69.26591666666668,
+    "segs": [
+     {
+      "s": 67.49275000000002,
+      "e": 69.26591666666668,
+      "cap": "You are so nice! Do you want a beach?",
+      "wav": "vox/0618091485cd.wav",
+      "sounds": 24,
+      "words": 9
+     }
+    ]
+   },
+   {
+    "sp": "PA",
+    "s": 69.86591666666668,
+    "e": 70.68750000000001,
+    "segs": [
+     {
+      "s": 69.86591666666668,
+      "e": 70.68750000000001,
+      "cap": "Is it far?",
+      "wav": "vox/6024be245630.wav",
+      "sounds": 7,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 71.18750000000001,
+    "e": 72.82829166666669,
+    "segs": [
+     {
+      "s": 71.18750000000001,
+      "e": 72.82829166666669,
+      "cap": "One lunch. One beach. Forever.",
+      "wav": "vox/812e0626b644.wav",
+      "sounds": 21,
+      "words": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "lu_beach",
+  "t0": 73.63333333333334,
+  "t1": 83.3,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 73.83333333333334,
+    "e": 76.34700000000001,
+    "segs": [
+     {
+      "s": 73.83333333333334,
+      "e": 76.34700000000001,
+      "cap": "The family has been renting out chairs on it ever since.",
+      "wav": "vox/8282bb964771.wav",
+      "sounds": 39,
+      "words": 11
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 76.59700000000001,
+    "e": 79.38720833333335,
+    "segs": [
+     {
+      "s": 76.59700000000001,
+      "e": 77.97666666666667,
+      "cap": "Chairs! Umbrellas! A restaurant!",
+      "wav": "vox/bca4e90e5940.wav",
+      "sounds": 22,
+      "words": 4
+     },
+     {
+      "s": 78.07666666666668,
+      "e": 79.38720833333335,
+      "cap": "Another restaurant! Millions!",
+      "wav": "vox/6bdcf838bdc9.wav",
+      "sounds": 20,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "PA",
+    "s": 79.78720833333335,
+    "e": 81.08500000000002,
+    "segs": [
+     {
+      "s": 79.78720833333335,
+      "e": 81.08500000000002,
+      "cap": "I work like an animal!",
+      "wav": "vox/11eec32d5daf.wav",
+      "sounds": 17,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 81.58500000000002,
+    "e": 82.49641666666669,
+    "segs": [
+     {
+      "s": 81.58500000000002,
+      "e": 82.49641666666669,
+      "cap": "The animal is a cat.",
+      "wav": "vox/4bcb2b463700.wav",
+      "sounds": 14,
+      "words": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "lu_invest",
+  "t0": 83.3,
+  "t1": 93.26666666666667,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 83.5,
+    "e": 85.5175,
+    "segs": [
+     {
+      "s": 83.5,
+      "e": 85.5175,
+      "cap": "And please, don't tell Luigi he was lucky.",
+      "wav": "vox/abda64b8f705.wav",
+      "sounds": 30,
+      "words": 8
+     }
+    ]
+   },
+   {
+    "sp": "PA",
+    "s": 85.9175,
+    "e": 88.0295,
+    "segs": [
+     {
+      "s": 85.9175,
+      "e": 88.0295,
+      "cap": "Lucky? I invest! Every day, I invest!",
+      "wav": "vox/7ec835858845.wav",
+      "sounds": 27,
+      "words": 7
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 88.4295,
+    "e": 90.61570833333334,
+    "segs": [
+     {
+      "s": 88.4295,
+      "e": 90.61570833333334,
+      "cap": "In fifteen years, Luigi bought two new chairs.",
+      "wav": "vox/1b3f306d0c01.wav",
+      "sounds": 30,
+      "words": 8
+     }
+    ]
+   },
+   {
+    "sp": "PA",
+    "s": 91.21570833333334,
+    "e": 92.46016666666667,
+    "segs": [
+     {
+      "s": 91.21570833333334,
+      "e": 92.46016666666667,
+      "cap": "This one reclines.",
+      "wav": "vox/c459819e2561.wav",
+      "sounds": 14,
+      "words": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "lu_auction",
+  "t0": 93.26666666666667,
+  "t1": 102.06666666666666,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 93.46666666666667,
+    "e": 96.97358333333334,
+    "segs": [
+     {
+      "s": 93.46666666666667,
+      "e": 95.665875,
+      "cap": "Now they want to give the beach to a public auction.",
+      "wav": "vox/001c05cbec65.wav",
+      "sounds": 35,
+      "words": 11
+     },
+     {
+      "s": 95.76587500000001,
+      "e": 96.97358333333334,
+      "cap": "Where anybody could win it!",
+      "wav": "vox/b8d1276a0900.wav",
+      "sounds": 18,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "PA",
+    "s": 97.37358333333334,
+    "e": 100.11525,
+    "segs": [
+     {
+      "s": 97.37358333333334,
+      "e": 98.83050000000001,
+      "cap": "Anybody? That is not fair!",
+      "wav": "vox/169836ba918a.wav",
+      "sounds": 18,
+      "words": 5
+     },
+     {
+      "s": 98.93050000000001,
+      "e": 100.11525,
+      "cap": "We got it honestly!",
+      "wav": "vox/eff9d567c604.wav",
+      "sounds": 14,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 100.71525,
+    "e": 101.26729166666667,
+    "segs": [
+     {
+      "s": 100.71525,
+      "e": 101.26729166666667,
+      "cap": "At lunch.",
+      "wav": "vox/30e28b9867dd.wav",
+      "sounds": 7,
+      "words": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "card2",
+  "t0": 102.06666666666666,
+  "t1": 105.93333333333334,
+  "lines": [
+   {
+    "sp": "PA",
+    "s": 103.86666666666666,
+    "e": 105.13004166666666,
+    "segs": [
+     {
+      "s": 103.86666666666666,
+      "e": 105.13004166666666,
+      "cap": "Hard work! Very hard!",
+      "wav": "vox/f28f734a67e3.wav",
+      "sounds": 15,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "map3",
+  "t0": 105.93333333333334,
+  "t1": 109.6,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 106.33333333333334,
+    "e": 108.91266666666668,
+    "segs": [
+     {
+      "s": 106.33333333333334,
+      "e": 107.07254166666668,
+      "cap": "Up to Paris!",
+      "wav": "vox/c43f019eea60.wav",
+      "sounds": 9,
+      "words": 3
+     },
+     {
+      "s": 107.17254166666667,
+      "e": 108.91266666666668,
+      "cap": "The expensive part. So, Paris.",
+      "wav": "vox/05a492aa901a.wav",
+      "sounds": 23,
+      "words": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fr_buy",
+  "t0": 109.6,
+  "t1": 120.5,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 109.8,
+    "e": 113.511,
+    "segs": [
+     {
+      "s": 109.8,
+      "e": 110.78770833333333,
+      "cap": "This is Francine.",
+      "wav": "vox/1dae7470dca4.wav",
+      "sounds": 12,
+      "words": 3
+     },
+     {
+      "s": 110.88770833333334,
+      "e": 113.511,
+      "cap": "In the early seventies, Francine worked as a cashier.",
+      "wav": "vox/396409b76339.wav",
+      "sounds": 34,
+      "words": 9
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 113.86099999999999,
+    "e": 118.20129166666665,
+    "segs": [
+     {
+      "s": 113.86099999999999,
+      "e": 117.15579166666666,
+      "cap": "So, naturally, she bought an apartment, right in the center of Paris.",
+      "wav": "vox/f3beb74eb69a.wav",
+      "sounds": 49,
+      "words": 12
+     },
+     {
+      "s": 117.25579166666665,
+      "e": 118.20129166666665,
+      "cap": "As cashiers do.",
+      "wav": "vox/3d3a57518424.wav",
+      "sounds": 10,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "CA",
+    "s": 118.70129166666665,
+    "e": 119.80799999999998,
+    "segs": [
+     {
+      "s": 118.70129166666665,
+      "e": 119.80799999999998,
+      "cap": "I had some change.",
+      "wav": "vox/8ca12f63e4c7.wav",
+      "sounds": 15,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fr_worth",
+  "t0": 120.5,
+  "t1": 128.1,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 120.7,
+    "e": 125.10375,
+    "segs": [
+     {
+      "s": 120.7,
+      "e": 122.48175,
+      "cap": "She paid about 20,000 euros.",
+      "wav": "vox/23e5ff9dac9f.wav",
+      "sounds": 31,
+      "words": 6
+     },
+     {
+      "s": 122.58175,
+      "e": 123.76175,
+      "cap": "Then she painted one wall.",
+      "wav": "vox/2696d5ae48cd.wav",
+      "sounds": 18,
+      "words": 5
+     },
+     {
+      "s": 123.86175,
+      "e": 125.10375,
+      "cap": "Today, it's worth two million.",
+      "wav": "vox/f03531afc503.wav",
+      "sounds": 19,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "CA",
+    "s": 125.60375,
+    "e": 127.40116666666667,
+    "segs": [
+     {
+      "s": 125.60375,
+      "e": 127.40116666666667,
+      "cap": "Two million? The kitchen is tiny!",
+      "wav": "vox/62a38d1fefe9.wav",
+      "sounds": 23,
+      "words": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fr_daughter",
+  "t0": 128.1,
+  "t1": 139.1,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 128.29999999999998,
+    "e": 133.97812499999998,
+    "segs": [
+     {
+      "s": 128.29999999999998,
+      "e": 131.46499999999997,
+      "cap": "Francine gets 2,750 a month, for being retired.",
+      "wav": "vox/c37ae4ed5998.wav",
+      "sounds": 46,
+      "words": 10
+     },
+     {
+      "s": 131.56499999999997,
+      "e": 133.97812499999998,
+      "cap": "Her daughter gets 2,200, for going to work.",
+      "wav": "vox/577875b4c039.wav",
+      "sounds": 38,
+      "words": 10
+     }
+    ]
+   },
+   {
+    "sp": "LU",
+    "s": 134.47812499999998,
+    "e": 136.08004166666663,
+    "segs": [
+     {
+      "s": 134.47812499999998,
+      "e": 136.08004166666663,
+      "cap": "Maman, can I borrow some money?",
+      "wav": "vox/898d4b48093a.wav",
+      "sounds": 22,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "CA",
+    "s": 136.48004166666664,
+    "e": 138.29662499999998,
+    "segs": [
+     {
+      "s": 136.48004166666664,
+      "e": 138.29662499999998,
+      "cap": "At your age, I had an apartment!",
+      "wav": "vox/632767cc1df5.wav",
+      "sounds": 25,
+      "words": 7
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fr_vote",
+  "t0": 139.1,
+  "t1": 149.1,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 139.29999999999998,
+    "e": 141.44516666666664,
+    "segs": [
+     {
+      "s": 139.29999999999998,
+      "e": 141.44516666666664,
+      "cap": "But Francine has a big heart. So she votes.",
+      "wav": "vox/f737512d599c.wav",
+      "sounds": 31,
+      "words": 9
+     }
+    ]
+   },
+   {
+    "sp": "CA",
+    "s": 141.84516666666664,
+    "e": 143.75608333333332,
+    "segs": [
+     {
+      "s": 141.84516666666664,
+      "e": 142.72441666666666,
+      "cap": "Tax the rich!",
+      "wav": "vox/101940d4b744.wav",
+      "sounds": 10,
+      "words": 3
+     },
+     {
+      "s": 142.82441666666665,
+      "e": 143.75608333333332,
+      "cap": "Those people...",
+      "wav": "vox/9f79b902783f.wav",
+      "sounds": 9,
+      "words": 2
+     }
+    ]
+   },
+   {
+    "sp": "LU",
+    "s": 144.2060833333333,
+    "e": 144.71987499999997,
+    "segs": [
+     {
+      "s": 144.2060833333333,
+      "e": 144.71987499999997,
+      "cap": "Maman...",
+      "wav": "vox/493386b97342.wav",
+      "sounds": 5,
+      "words": 1
+     }
+    ]
+   },
+   {
+    "sp": "CA",
+    "s": 145.06987499999997,
+    "e": 146.7187083333333,
+    "segs": [
+     {
+      "s": 145.06987499999997,
+      "e": 146.7187083333333,
+      "cap": "Who are they? Where do they live?",
+      "wav": "vox/66c639f5a3cc.wav",
+      "sounds": 18,
+      "words": 7
+     }
+    ]
+   },
+   {
+    "sp": "LU",
+    "s": 147.41870833333329,
+    "e": 148.09004166666662,
+    "segs": [
+     {
+      "s": 147.41870833333329,
+      "e": 148.09004166666662,
+      "cap": "Third floor.",
+      "wav": "vox/a0cd21b16b91.wav",
+      "sounds": 7,
+      "words": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "card3",
+  "t0": 149.1,
+  "t1": 153.0,
+  "lines": [
+   {
+    "sp": "CA",
+    "s": 150.9,
+    "e": 152.21312500000002,
+    "segs": [
+     {
+      "s": 150.9,
+      "e": 152.21312500000002,
+      "cap": "Hard work. On my feet!",
+      "wav": "vox/f84d4fc076f0.wav",
+      "sounds": 15,
+      "words": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "map4",
+  "t0": 153.0,
+  "t1": 155.2,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 153.4,
+    "e": 154.50916666666666,
+    "segs": [
+     {
+      "s": 153.4,
+      "e": 154.50916666666666,
+      "cap": "Next door, to Belgium!",
+      "wav": "vox/77fb37f3ec44.wav",
+      "sounds": 17,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ma_family",
+  "t0": 155.2,
+  "t1": 170.53333333333333,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 155.39999999999998,
+    "e": 158.11599999999996,
+    "segs": [
+     {
+      "s": 155.39999999999998,
+      "e": 156.2267083333333,
+      "cap": "This is Maaike.",
+      "wav": "vox/1034f7e73cf6.wav",
+      "sounds": 10,
+      "words": 3
+     },
+     {
+      "s": 156.3267083333333,
+      "e": 158.11599999999996,
+      "cap": "Maaike comes from a very old family.",
+      "wav": "vox/329c39d71d68.wav",
+      "sounds": 28,
+      "words": 7
+     }
+    ]
+   },
+   {
+    "sp": "CL",
+    "s": 158.51599999999996,
+    "e": 160.30587499999996,
+    "segs": [
+     {
+      "s": 158.51599999999996,
+      "e": 160.30587499999996,
+      "cap": "My grandparents loved to travel!",
+      "wav": "vox/41c1db3964a4.wav",
+      "sounds": 27,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 160.65587499999995,
+    "e": 161.63383333333329,
+    "segs": [
+     {
+      "s": 160.65587499999995,
+      "e": 161.63383333333329,
+      "cap": "Oh, nice! Where to?",
+      "wav": "vox/f9fc93b082dd.wav",
+      "sounds": 11,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "CL",
+    "s": 162.13383333333329,
+    "e": 162.8777916666666,
+    "segs": [
+     {
+      "s": 162.13383333333329,
+      "e": 162.8777916666666,
+      "cap": "Africa.",
+      "wav": "vox/559bac7edb56.wav",
+      "sounds": 6,
+      "words": 1
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 163.2277916666666,
+    "e": 164.04308333333327,
+    "segs": [
+     {
+      "s": 163.2277916666666,
+      "e": 164.04308333333327,
+      "cap": "Where in Africa?",
+      "wav": "vox/36c2ac9f1b52.wav",
+      "sounds": 11,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "CL",
+    "s": 164.74308333333326,
+    "e": 165.86358333333325,
+    "segs": [
+     {
+      "s": 164.74308333333326,
+      "e": 165.86358333333325,
+      "cap": "The warm part.",
+      "wav": "vox/01dc52eb0b33.wav",
+      "sounds": 10,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 166.31358333333324,
+    "e": 167.44620833333323,
+    "segs": [
+     {
+      "s": 166.31358333333324,
+      "e": 167.44620833333323,
+      "cap": "It was the Congo, wasn't it?",
+      "wav": "vox/21174beedef7.wav",
+      "sounds": 20,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "CL",
+    "s": 168.24620833333324,
+    "e": 169.64637499999992,
+    "segs": [
+     {
+      "s": 168.24620833333324,
+      "e": 169.64637499999992,
+      "cap": "Would you like a waffle?",
+      "wav": "vox/ae18b1ef60f1.wav",
+      "sounds": 15,
+      "words": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ma_job",
+  "t0": 170.53333333333333,
+  "t1": 180.03333333333333,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 170.73333333333332,
+    "e": 174.67795833333332,
+    "segs": [
+     {
+      "s": 170.73333333333332,
+      "e": 173.527625,
+      "cap": "In 1988, Maaike got a big corporate job.",
+      "wav": "vox/d68e41fbfcff.wav",
+      "sounds": 40,
+      "words": 10
+     },
+     {
+      "s": 173.627625,
+      "e": 174.67795833333332,
+      "cap": "The interview was brutal.",
+      "wav": "vox/3efdb332d62c.wav",
+      "sounds": 18,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "BO",
+    "s": 175.1279583333333,
+    "e": 176.50062499999999,
+    "segs": [
+     {
+      "s": 175.1279583333333,
+      "e": 176.50062499999999,
+      "cap": "Can you spell your name?",
+      "wav": "vox/351114fc2dbc.wav",
+      "sounds": 16,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "CL",
+    "s": 176.900625,
+    "e": 177.86991666666665,
+    "segs": [
+     {
+      "s": 176.900625,
+      "e": 177.86991666666665,
+      "cap": "M. A. A.",
+      "wav": "vox/a6e37dc0f9a8.wav",
+      "sounds": 6,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "BO",
+    "s": 178.06991666666664,
+    "e": 179.3443333333333,
+    "segs": [
+     {
+      "s": 178.06991666666664,
+      "e": 179.3443333333333,
+      "cap": "Stop! You're hired!",
+      "wav": "vox/d2d2dda9d698.wav",
+      "sounds": 12,
+      "words": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ma_work",
+  "t0": 180.03333333333333,
+  "t1": 194.6,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 180.23333333333332,
+    "e": 185.15591666666663,
+    "segs": [
+     {
+      "s": 180.23333333333332,
+      "e": 182.12716666666665,
+      "cap": "Her job is to read a number on this screen,",
+      "wav": "vox/176870f0442b.wav",
+      "sounds": 30,
+      "words": 10
+     },
+     {
+      "s": 182.22716666666665,
+      "e": 183.46249999999998,
+      "cap": "and type it into that screen.",
+      "wav": "vox/79ba7bde28c9.wav",
+      "sounds": 21,
+      "words": 6
+     },
+     {
+      "s": 183.56249999999997,
+      "e": 185.15591666666663,
+      "cap": "Every day. For thirty eight years.",
+      "wav": "vox/b87e70e75671.wav",
+      "sounds": 21,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 185.60591666666662,
+    "e": 188.44087499999995,
+    "segs": [
+     {
+      "s": 185.60591666666662,
+      "e": 188.44087499999995,
+      "cap": "One day, an intern did her whole year with one formula.",
+      "wav": "vox/e2661957ae83.wav",
+      "sounds": 39,
+      "words": 11
+     }
+    ]
+   },
+   {
+    "sp": "CL",
+    "s": 188.94087499999995,
+    "e": 190.8236666666666,
+    "segs": [
+     {
+      "s": 188.94087499999995,
+      "e": 190.8236666666666,
+      "cap": "Very nice. Now do it by hand.",
+      "wav": "vox/a8d15305ab1b.wav",
+      "sounds": 22,
+      "words": 7
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 191.2736666666666,
+    "e": 193.90408333333326,
+    "segs": [
+     {
+      "s": 191.2736666666666,
+      "e": 192.2999166666666,
+      "cap": "Can they fire her? No!",
+      "wav": "vox/499bbad9979c.wav",
+      "sounds": 15,
+      "words": 5
+     },
+     {
+      "s": 192.3999166666666,
+      "e": 193.90408333333326,
+      "cap": "It would be easier to move the building.",
+      "wav": "vox/9792f644115e.wav",
+      "sounds": 24,
+      "words": 8
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ma_beach",
+  "t0": 194.6,
+  "t1": 204.1,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 194.79999999999998,
+    "e": 197.68304166666664,
+    "segs": [
+     {
+      "s": 194.79999999999998,
+      "e": 197.68304166666664,
+      "cap": "And because all this is exhausting, she gets fifty days off.",
+      "wav": "vox/4fddf839d749.wav",
+      "sounds": 40,
+      "words": 11
+     }
+    ]
+   },
+   {
+    "sp": "CL",
+    "s": 198.08304166666665,
+    "e": 199.80166666666665,
+    "segs": [
+     {
+      "s": 198.08304166666665,
+      "e": 199.80166666666665,
+      "cap": "Zanzibar! I love Africa!",
+      "wav": "vox/022b63d6c5a6.wav",
+      "sounds": 19,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 200.40166666666664,
+    "e": 201.42216666666664,
+    "segs": [
+     {
+      "s": 200.40166666666664,
+      "e": 201.42216666666664,
+      "cap": "It runs in the family.",
+      "wav": "vox/0ff68c6dde4e.wav",
+      "sounds": 16,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "CL",
+    "s": 202.12216666666663,
+    "e": 203.28912499999996,
+    "segs": [
+     {
+      "s": 202.12216666666663,
+      "e": 203.28912499999996,
+      "cap": "Another waffle?",
+      "wav": "vox/055096442ee4.wav",
+      "sounds": 10,
+      "words": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "card4",
+  "t0": 204.1,
+  "t1": 208.56666666666666,
+  "lines": [
+   {
+    "sp": "CL",
+    "s": 205.9,
+    "e": 207.76291666666668,
+    "segs": [
+     {
+      "s": 205.9,
+      "e": 207.76291666666668,
+      "cap": "Hard work. Oh! It's four o'clock!",
+      "wav": "vox/10a06dd77ac4.wav",
+      "sounds": 20,
+      "words": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "map5",
+  "t0": 208.56666666666666,
+  "t1": 212.16666666666666,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 208.96666666666667,
+    "e": 211.4631666666667,
+    "segs": [
+     {
+      "s": 208.96666666666667,
+      "e": 210.07041666666666,
+      "cap": "And finally, the Algarve!",
+      "wav": "vox/85a8a5c6706c.wav",
+      "sounds": 18,
+      "words": 4
+     },
+     {
+      "s": 210.17041666666668,
+      "e": 211.4631666666667,
+      "cap": "The sunny part of Switzerland.",
+      "wav": "vox/903438f6138c.wav",
+      "sounds": 22,
+      "words": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "kl_house",
+  "t0": 212.16666666666666,
+  "t1": 221.23333333333332,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 212.36666666666665,
+    "e": 217.1639583333333,
+    "segs": [
+     {
+      "s": 212.36666666666665,
+      "e": 214.9588333333333,
+      "cap": "This is Klaus. Klaus is a retired man from Zurich.",
+      "wav": "vox/6a9429c4b20f.wav",
+      "sounds": 38,
+      "words": 10
+     },
+     {
+      "s": 215.05883333333333,
+      "e": 217.1639583333333,
+      "cap": "He moved to Portugal because it's affordable.",
+      "wav": "vox/747aa36fa31f.wav",
+      "sounds": 34,
+      "words": 7
+     }
+    ]
+   },
+   {
+    "sp": "AH",
+    "s": 217.6139583333333,
+    "e": 220.64541666666662,
+    "segs": [
+     {
+      "s": 217.6139583333333,
+      "e": 220.64541666666662,
+      "cap": "This villa? In Zurich, I paid this for parking.",
+      "wav": "vox/128f7302f38d.wav",
+      "sounds": 33,
+      "words": 9
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "kl_locals",
+  "t0": 221.23333333333332,
+  "t1": 228.73333333333332,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 221.4333333333333,
+    "e": 223.3878333333333,
+    "segs": [
+     {
+      "s": 221.4333333333333,
+      "e": 223.3878333333333,
+      "cap": "For the locals, it's a little less affordable.",
+      "wav": "vox/ab3b4fe92c1d.wav",
+      "sounds": 32,
+      "words": 8
+     }
+    ]
+   },
+   {
+    "sp": "JO",
+    "s": 223.7878333333333,
+    "e": 225.92904166666665,
+    "segs": [
+     {
+      "s": 223.7878333333333,
+      "e": 225.92904166666665,
+      "cap": "Excuse me, how much is the small one?",
+      "wav": "vox/b832e6b05364.wav",
+      "sounds": 27,
+      "words": 8
+     }
+    ]
+   },
+   {
+    "sp": "AH",
+    "s": 226.42904166666665,
+    "e": 227.92575,
+    "segs": [
+     {
+      "s": 226.42904166666665,
+      "e": 227.92575,
+      "cap": "That one is for the dog.",
+      "wav": "vox/d86ac198814b.wav",
+      "sounds": 15,
+      "words": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "kl_town",
+  "t0": 228.73333333333332,
+  "t1": 238.3,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 228.9333333333333,
+    "e": 230.77412499999997,
+    "segs": [
+     {
+      "s": 228.9333333333333,
+      "e": 230.11558333333332,
+      "cap": "So the young people left.",
+      "wav": "vox/622d2c9ede77.wav",
+      "sounds": 17,
+      "words": 5
+     },
+     {
+      "s": 230.2155833333333,
+      "e": 230.77412499999997,
+      "cap": "All of them.",
+      "wav": "vox/98cb5f428bf0.wav",
+      "sounds": 7,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 231.17412499999998,
+    "e": 235.7212083333333,
+    "segs": [
+     {
+      "s": 231.17412499999998,
+      "e": 232.74670833333332,
+      "cap": "Now it's bingo, golf, pharmacy.",
+      "wav": "vox/48f62adcc13e.wav",
+      "sounds": 23,
+      "words": 5
+     },
+     {
+      "s": 232.8467083333333,
+      "e": 233.97854166666664,
+      "cap": "Pharmacy, golf, bingo.",
+      "wav": "vox/516f6d207f4f.wav",
+      "sounds": 17,
+      "words": 3
+     },
+     {
+      "s": 234.07854166666664,
+      "e": 235.7212083333333,
+      "cap": "Even the lifeguard is seventy five.",
+      "wav": "vox/c19505d52c44.wav",
+      "sounds": 27,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "AH",
+    "s": 236.1212083333333,
+    "e": 237.58862499999998,
+    "segs": [
+     {
+      "s": 236.1212083333333,
+      "e": 237.58862499999998,
+      "cap": "So quiet! So clean!",
+      "wav": "vox/fa7b0f398262.wav",
+      "sounds": 16,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "kl_waiter",
+  "t0": 238.3,
+  "t1": 246.36666666666667,
+  "lines": [
+   {
+    "sp": "AH",
+    "s": 238.70000000000002,
+    "e": 239.80016666666668,
+    "segs": [
+     {
+      "s": 238.70000000000002,
+      "e": 239.80016666666668,
+      "cap": "Hello? Waiter?",
+      "wav": "vox/ab22d45a7d40.wav",
+      "sounds": 10,
+      "words": 2
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 240.80016666666668,
+    "e": 241.773625,
+    "segs": [
+     {
+      "s": 240.80016666666668,
+      "e": 241.773625,
+      "cap": "The waiter is in Zurich.",
+      "wav": "vox/10482b3fcd68.wav",
+      "sounds": 18,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "JO",
+    "s": 242.273625,
+    "e": 243.37604166666668,
+    "segs": [
+     {
+      "s": 242.273625,
+      "e": 243.37604166666668,
+      "cap": "It's so cold here!",
+      "wav": "vox/4a0b603d9c8c.wav",
+      "sounds": 14,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "AH",
+    "s": 243.77604166666669,
+    "e": 245.45154166666669,
+    "segs": [
+     {
+      "s": 243.77604166666669,
+      "e": 245.45154166666669,
+      "cap": "I know! That's why I left!",
+      "wav": "vox/8be0b1f9d43e.wav",
+      "sounds": 18,
+      "words": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "card5",
+  "t0": 246.36666666666667,
+  "t1": 251.06666666666666,
+  "lines": [
+   {
+    "sp": "AH",
+    "s": 248.16666666666669,
+    "e": 250.26483333333334,
+    "segs": [
+     {
+      "s": 248.16666666666669,
+      "e": 250.26483333333334,
+      "cap": "Hard work. Where is that waiter?",
+      "wav": "vox/cdeb65ef7a96.wav",
+      "sounds": 20,
+      "words": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fi_arrive",
+  "t0": 251.06666666666666,
+  "t1": 261.6333333333333,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 251.36666666666667,
+    "e": 255.9776666666667,
+    "segs": [
+     {
+      "s": 251.36666666666667,
+      "e": 254.80925000000002,
+      "cap": "And every August, all five of them go on holiday to the same place.",
+      "wav": "vox/e2151da4ce54.wav",
+      "sounds": 48,
+      "words": 14
+     },
+     {
+      "s": 254.90925000000001,
+      "e": 255.9776666666667,
+      "cap": "Luigi's beach club!",
+      "wav": "vox/020398cef85f.wav",
+      "sounds": 15,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "PA",
+    "s": 256.3776666666667,
+    "e": 258.2747916666667,
+    "segs": [
+     {
+      "s": 256.3776666666667,
+      "e": 258.2747916666667,
+      "cap": "Welcome! The chairs are eighty euros!",
+      "wav": "vox/11e57986dc94.wav",
+      "sounds": 26,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "SU",
+    "s": 258.6747916666667,
+    "e": 259.7801666666667,
+    "segs": [
+     {
+      "s": 258.6747916666667,
+      "e": 259.7801666666667,
+      "cap": "Only eighty?",
+      "wav": "vox/ba015f0fe6ab.wav",
+      "sounds": 9,
+      "words": 2
+     }
+    ]
+   },
+   {
+    "sp": "PA",
+    "s": 260.18016666666665,
+    "e": 261.0457083333333,
+    "segs": [
+     {
+      "s": 260.18016666666665,
+      "e": 261.0457083333333,
+      "cap": "Per person!",
+      "wav": "vox/e9f699ce33b4.wav",
+      "sounds": 7,
+      "words": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fi_staff",
+  "t0": 261.6333333333333,
+  "t1": 270.3333333333333,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 261.8333333333333,
+    "e": 264.11025,
+    "segs": [
+     {
+      "s": 261.8333333333333,
+      "e": 263.01212499999997,
+      "cap": "The service is wonderful.",
+      "wav": "vox/93a0425c1cb5.wav",
+      "sounds": 17,
+      "words": 4
+     },
+     {
+      "s": 263.112125,
+      "e": 264.11025,
+      "cap": "So many young people!",
+      "wav": "vox/27f98ed07f90.wav",
+      "sounds": 15,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "LU",
+    "s": 264.51025,
+    "e": 265.6415,
+    "segs": [
+     {
+      "s": 264.51025,
+      "e": 265.6415,
+      "cap": "It's my second job.",
+      "wav": "vox/329dfdc4dad3.wav",
+      "sounds": 16,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "JO",
+    "s": 265.99150000000003,
+    "e": 266.7692083333334,
+    "segs": [
+     {
+      "s": 265.99150000000003,
+      "e": 266.7692083333334,
+      "cap": "I have four.",
+      "wav": "vox/bdaca97d93e9.wav",
+      "sounds": 8,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "AH",
+    "s": 267.2692083333334,
+    "e": 269.5422916666667,
+    "segs": [
+     {
+      "s": 267.2692083333334,
+      "e": 269.5422916666667,
+      "cap": "You see? There is work, if you want it!",
+      "wav": "vox/a0d7ca0d57b2.wav",
+      "sounds": 22,
+      "words": 9
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fi_toast",
+  "t0": 270.3333333333333,
+  "t1": 281.1,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 270.5333333333333,
+    "e": 273.6705833333333,
+    "segs": [
+     {
+      "s": 270.5333333333333,
+      "e": 271.3153333333333,
+      "cap": "So there they are.",
+      "wav": "vox/cc7988e6bca6.wav",
+      "sounds": 11,
+      "words": 4
+     },
+     {
+      "s": 271.4153333333333,
+      "e": 273.6705833333333,
+      "cap": "Five friends, one sunset, and eleven houses.",
+      "wav": "vox/2690a5756d39.wav",
+      "sounds": 34,
+      "words": 7
+     }
+    ]
+   },
+   {
+    "sp": "SU",
+    "s": 273.9705833333333,
+    "e": 275.70004166666666,
+    "segs": [
+     {
+      "s": 273.9705833333333,
+      "e": 275.70004166666666,
+      "cap": "We started with nothing!",
+      "wav": "vox/21bb675d8892.wav",
+      "sounds": 17,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "CA",
+    "s": 276.0500416666667,
+    "e": 277.33954166666666,
+    "segs": [
+     {
+      "s": 276.0500416666667,
+      "e": 277.33954166666666,
+      "cap": "And nobody helped us!",
+      "wav": "vox/2ca67c24a018.wav",
+      "sounds": 17,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "PA",
+    "s": 277.83954166666666,
+    "e": 278.8375833333333,
+    "segs": [
+     {
+      "s": 277.83954166666666,
+      "e": 278.8375833333333,
+      "cap": "To hard work!",
+      "wav": "vox/93ff5210bc56.wav",
+      "sounds": 9,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 280.2375833333333,
+    "e": 280.79837499999996,
+    "segs": [
+     {
+      "s": 280.2375833333333,
+      "e": 280.79837499999996,
+      "cap": "Ahhh...",
+      "wav": "vox/bfaaebcd824e.wav",
+      "sounds": 1,
+      "words": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "end",
+  "t0": 281.1,
+  "t1": 285.3,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 281.3,
+    "e": 282.11241666666666,
+    "segs": [
+     {
+      "s": 281.3,
+      "e": 282.11241666666666,
+      "cap": "La Boomer Vita!",
+      "wav": "vox/bbf948a92b14.wav",
+      "sounds": 10,
+      "words": 3
+     }
+    ]
+   }
+  ]
+ }
+]
