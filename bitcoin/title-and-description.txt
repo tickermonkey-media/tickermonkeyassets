@@ -1,0 +1,100 @@
+TITLE
+Can AI Really Break Bitcoin?
+
+DESCRIPTION
+In December 2026, Bitcoin fell from more than $60,000 to less than $41,000 in a few days. The trigger was a short warning about secret codes and artificial intelligence. Nobody had hacked a single coin.
+
+So can AI really break Bitcoin? In this video we open the lock and look inside. We compare AI with quantum computers, we look for the old coins that are most exposed, and we see how the network could change its lock. At the end, I show you one number: how far the machines really are today.
+
+CHAPTERS
+0:00 A warning and a crash
+1:17 The lock
+2:28 The machine
+4:13 What did AI find?
+6:06 The coins in danger
+7:30 Your bank has the same problem
+8:47 The new lock
+10:21 What still works
+11:21 So, can AI break it?
+
+Should the network freeze the old coins of Satoshi? Yes or no? Tell me in the comments.
+
+SOURCES
+NSA press release, December 2, 2026, and the joint statement with ONCD and CISA
+Google Quantum AI, March 2026 (resources needed to break the keys)
+Project Eleven, April 2026 (15 bit key prize)
+Bitcoin Improvement Proposal 361 and statements of Bitcoin developers, December 2026
+Cloudflare (share of quantum safe traffic, statement of Matthew Prince)
+Atom Computing and IBM (largest quantum machines)
+CNBC and Quartz (prices, December 2026)
+FBI and TechCrunch (Binance theft, October 2026)
+Figures are rounded.
+
+PHOTO CREDITS
+Wikimedia Commons:
+Quantum computer: OJB Quantum, CC BY 4.0
+Sycamore quantum chip: Google, CC BY 3.0
+Bitcoin coin: Satheesh Sankaran, CC BY 2.0
+Bitcoin on a keyboard: Satheesh Sankaran, CC BY 2.0
+Bitcoin mining farm: Marko Ahtisaari, CC BY 2.0
+NSA headquarters: public domain
+Photos were cropped and darkened, with licence plates and faces blurred.
+Licences: creativecommons.org/licenses/by/2.0, /3.0 and /4.0
+The thumbnail is an illustration. People are shown as drawings.
+
+This video is for education only and is not financial advice. The voiceover is AI generated. Voice made with Supertonic 3 by Supertone (OpenRAIL M licence). All logos and brand names belong to their owners and are used only to identify the companies discussed. This channel is not affiliated with them.
+
+#Bitcoin #AI #QuantumComputing
+
+TAGS
+Bitcoin, quantum computer, AI, artificial intelligence, NSA, Satoshi Nakamoto, crypto, encryption, Bitcoin crash 2026, quantum threat, blockchain, cybersecurity, explained, Ticker Monkey
+
+
+==============================
+SHORT 1
+
+TITLE
+Bitcoin Fell 30% and Nobody Hacked It
+
+DESCRIPTION
+A warning about secret codes, and one Bitcoin fell from $60,000 to less than $41,000. Can the lock of Bitcoin really be broken?
+
+Full story on the channel: Can AI Really Break Bitcoin?
+
+PHOTO CREDITS
+Wikimedia Commons:
+Quantum computer: OJB Quantum, CC BY 4.0
+Bitcoin coin: Satheesh Sankaran, CC BY 2.0
+Bitcoin on a keyboard: Satheesh Sankaran, CC BY 2.0
+NSA headquarters: public domain
+Photos were cropped and darkened, with licence plates and faces blurred.
+Licences: creativecommons.org/licenses/by/2.0, /3.0 and /4.0
+
+This video is for education only and is not financial advice. The voiceover is AI generated. Voice made with Supertonic 3 by Supertone (OpenRAIL M licence). All logos and brand names belong to their owners and are used only to identify the companies discussed. This channel is not affiliated with them.
+
+#Bitcoin #AI #QuantumComputing #Shorts
+
+
+==============================
+SHORT 2
+
+TITLE
+A Ghost Owns 50 Billion Dollars in Bitcoin
+
+DESCRIPTION
+Satoshi Nakamoto invented Bitcoin and disappeared. What happens if his coins ever move?
+
+Full story on the channel: Can AI Really Break Bitcoin?
+
+PHOTO CREDITS
+Wikimedia Commons:
+Quantum computer: OJB Quantum, CC BY 4.0
+Bitcoin coin: Satheesh Sankaran, CC BY 2.0
+Bitcoin on a keyboard: Satheesh Sankaran, CC BY 2.0
+NSA headquarters: public domain
+Photos were cropped and darkened, with licence plates and faces blurred.
+Licences: creativecommons.org/licenses/by/2.0, /3.0 and /4.0
+
+This video is for education only and is not financial advice. The voiceover is AI generated. Voice made with Supertonic 3 by Supertone (OpenRAIL M licence). All logos and brand names belong to their owners and are used only to identify the companies discussed. This channel is not affiliated with them.
+
+#Bitcoin #AI #QuantumComputing #Shorts

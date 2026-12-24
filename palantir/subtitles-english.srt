@@ -1,0 +1,903 @@
+1
+00:00:01,820 --> 00:00:04,910
+This company has about 4,400 employees.
+
+2
+00:00:04,910 --> 00:00:08,318
+That is fewer people than one big hospital.
+
+3
+00:00:08,318 --> 00:00:12,360
+And the stock market says it is worth $500 billion.
+
+4
+00:00:12,620 --> 00:00:14,938
+Its name is Palantir. Armies use it.
+
+5
+00:00:14,938 --> 00:00:16,935
+Spies use it. Hospitals use it.
+
+6
+00:00:16,935 --> 00:00:20,542
+And in England, people protest against it on the street.
+
+7
+00:00:20,802 --> 00:00:24,833
+One of the most famous investors in the world has just called its
+
+8
+00:00:24,833 --> 00:00:28,989
+price laughable. Other people say it is the most important software
+
+9
+00:00:28,989 --> 00:00:30,229
+company of our time.
+
+10
+00:00:30,489 --> 00:00:34,122
+But if you ask ten people what Palantir actually does, nine of them
+
+11
+00:00:34,122 --> 00:00:35,369
+will look at the floor.
+
+12
+00:00:35,953 --> 00:00:38,542
+The easy answer is, it is a spy company.
+
+13
+00:00:38,542 --> 00:00:41,520
+The other easy answer is, it is an AI company.
+
+14
+00:00:41,520 --> 00:00:45,403
+Both are a little bit true, and both explain almost nothing.
+
+15
+00:00:45,663 --> 00:00:49,300
+So today, we open the box. Where does it come from?
+
+16
+00:00:49,300 --> 00:00:52,793
+What does the software do? Why did sales explode?
+
+17
+00:00:52,793 --> 00:00:55,146
+Why are some people afraid of it?
+
+18
+00:00:55,146 --> 00:00:57,785
+And what do you get for $500 billion?
+
+19
+00:00:58,045 --> 00:01:00,582
+And at the end, I will show you one number.
+
+20
+00:01:00,582 --> 00:01:03,827
+It is the price tag of Palantir, translated into years.
+
+21
+00:01:04,087 --> 00:01:07,857
+This video is education, and nothing in it is financial advice.
+
+22
+00:01:08,683 --> 00:01:10,273
+Chapter one. The magic stone.
+
+23
+00:01:11,086 --> 00:01:13,887
+Our story starts with a different company.
+
+24
+00:01:13,887 --> 00:01:17,287
+PayPal. Around the year 2000, it had a big problem.
+
+25
+00:01:17,287 --> 00:01:22,555
+Criminals were stealing its money, faster than people could check the payments.
+
+26
+00:01:22,815 --> 00:01:24,799
+So the engineers built a system.
+
+27
+00:01:24,799 --> 00:01:28,767
+The computer looked through millions of payments, and showed the
+
+28
+00:01:28,767 --> 00:01:33,107
+strange ones to a human. The computer searched, and the human decided.
+
+29
+00:01:33,367 --> 00:01:37,521
+It worked. And one of the founders of PayPal, Peter Thiel, had an
+
+30
+00:01:37,521 --> 00:01:41,484
+idea. If this can catch thieves, can it also catch terrorists?
+
+31
+00:01:41,744 --> 00:01:44,099
+In 2003, he started a new company.
+
+32
+00:01:44,099 --> 00:01:47,148
+He took the name from The Lord of the Rings.
+
+33
+00:01:47,148 --> 00:01:51,859
+A palantir is a magic stone. If you look into it, you can see things
+
+34
+00:01:51,859 --> 00:01:53,107
+that are far away.
+
+35
+00:01:53,686 --> 00:01:55,811
+The new boss was an unusual choice.
+
+36
+00:01:55,811 --> 00:01:57,631
+Alex Karp was not an engineer.
+
+37
+00:01:57,631 --> 00:02:01,031
+He had a doctor's degree in social theory, from Germany.
+
+38
+00:02:01,291 --> 00:02:05,441
+And one of the first investors was the investment arm of the CIA.
+
+39
+00:02:05,441 --> 00:02:09,209
+For many years, spies and soldiers were the main customers.
+
+40
+00:02:09,469 --> 00:02:14,419
+And here is a surprise. For almost twenty years, this famous company
+
+41
+00:02:14,419 --> 00:02:17,112
+never made a profit in a single year.
+
+42
+00:02:17,112 --> 00:02:18,859
+In 2023, it finally did.
+
+43
+00:02:19,683 --> 00:02:21,297
+Chapter two. The messy house.
+
+44
+00:02:22,120 --> 00:02:25,652
+To understand the product, we need to understand the problem.
+
+45
+00:02:25,652 --> 00:02:27,678
+And you know it from your own home.
+
+46
+00:02:27,938 --> 00:02:31,971
+Imagine a big family. The mother writes appointments in a paper
+
+47
+00:02:31,971 --> 00:02:34,723
+calendar. The father has them in his phone.
+
+48
+00:02:34,723 --> 00:02:39,332
+One child uses the fridge. The grandmother keeps everything in her head.
+
+49
+00:02:39,592 --> 00:02:41,961
+Now somebody asks a simple question.
+
+50
+00:02:41,961 --> 00:02:45,382
+Can we all go on holiday in the second week of July?
+
+51
+00:02:45,382 --> 00:02:48,212
+Nobody knows. All the information is there.
+
+52
+00:02:48,212 --> 00:02:50,712
+But it lives in four different places.
+
+53
+00:02:50,972 --> 00:02:53,382
+A big company is exactly like that.
+
+54
+00:02:53,382 --> 00:02:57,994
+Only with 100,000 family members, and hundreds of computer systems,
+
+55
+00:02:57,994 --> 00:03:00,817
+that never learned to talk to each other.
+
+56
+00:03:01,077 --> 00:03:04,831
+The factory has one system. The warehouse has another one.
+
+57
+00:03:04,831 --> 00:03:07,356
+The sales team works with spreadsheets.
+
+58
+00:03:07,356 --> 00:03:11,757
+And somebody called Kevin has the most important file on his laptop.
+
+59
+00:03:12,583 --> 00:03:14,448
+Chapter three. So, what does it do?
+
+60
+00:03:15,253 --> 00:03:17,257
+Palantir does not sell the data.
+
+61
+00:03:17,257 --> 00:03:19,575
+That is the biggest misunderstanding.
+
+62
+00:03:19,575 --> 00:03:21,642
+The data stays with the customer.
+
+63
+00:03:21,642 --> 00:03:24,460
+Palantir sells the software that connects it.
+
+64
+00:03:24,720 --> 00:03:27,763
+You can think of it like the map on your phone.
+
+65
+00:03:27,763 --> 00:03:31,971
+Before, there were separate lists of streets, of restaurants, and
+
+66
+00:03:31,971 --> 00:03:35,791
+of traffic jams. The map puts all of them into one picture.
+
+67
+00:03:35,791 --> 00:03:38,704
+And suddenly, you can ask, how do I get home?
+
+68
+00:03:38,964 --> 00:03:42,183
+Palantir builds a map like that, but for a company.
+
+69
+00:03:42,183 --> 00:03:46,222
+Every truck, every machine, every patient, every order becomes a
+
+70
+00:03:46,222 --> 00:03:49,630
+point on it. And the lines show what belongs together.
+
+71
+00:03:49,890 --> 00:03:52,110
+They use a difficult word for this.
+
+72
+00:03:52,110 --> 00:03:56,423
+Ontology. Forget the word. Think, a living map of the whole company.
+
+73
+00:03:57,020 --> 00:03:59,567
+But the really important part comes now.
+
+74
+00:03:59,567 --> 00:04:01,477
+You can do things on this map.
+
+75
+00:04:01,477 --> 00:04:04,152
+Move a truck. Order a part. Change a plan.
+
+76
+00:04:04,152 --> 00:04:06,699
+And all the old systems get the message.
+
+77
+00:04:06,959 --> 00:04:11,353
+There are two main versions. Gotham is for armies, police and secret
+
+78
+00:04:11,353 --> 00:04:13,873
+services. Yes, like the city of Batman.
+
+79
+00:04:13,873 --> 00:04:15,747
+And Foundry is for companies.
+
+80
+00:04:16,007 --> 00:04:20,342
+Here is a real example. A hospital in Florida uses it to watch for
+
+81
+00:04:20,342 --> 00:04:24,612
+sepsis. That is a dangerous reaction of the body to an infection,
+
+82
+00:04:24,612 --> 00:04:26,057
+and every hour counts.
+
+83
+00:04:26,317 --> 00:04:30,628
+The software looks at blood pressure, laboratory results and notes,
+
+84
+00:04:30,628 --> 00:04:32,687
+all the time, for every patient.
+
+85
+00:04:32,687 --> 00:04:35,518
+When the pattern looks bad, it calls a team.
+
+86
+00:04:35,518 --> 00:04:37,642
+Doctors decide, not the computer.
+
+87
+00:04:37,902 --> 00:04:42,154
+The hospital says that the average stay of these patients is 30%
+
+88
+00:04:42,154 --> 00:04:47,070
+shorter. And it says that the system has helped to save hundreds of lives.
+
+89
+00:04:47,883 --> 00:04:49,999
+Chapter four. The people in the box.
+
+90
+00:04:50,820 --> 00:04:53,485
+Now, most software comes like a microwave.
+
+91
+00:04:53,485 --> 00:04:57,673
+You buy it, you plug it in, and you read the instructions. Or not.
+
+92
+00:04:57,933 --> 00:04:59,855
+Palantir was more like a kitchen.
+
+93
+00:04:59,855 --> 00:05:03,990
+Somebody has to come to your house, measure the walls, and build it in.
+
+94
+00:05:04,250 --> 00:05:07,711
+So the company sent its own engineers to the customer.
+
+95
+00:05:07,711 --> 00:05:11,300
+Into factories, into hospitals, and even into war zones.
+
+96
+00:05:11,300 --> 00:05:14,056
+They sat there for months, until it worked.
+
+97
+00:05:14,316 --> 00:05:18,663
+For years, critics said that this was not a real software company.
+
+98
+00:05:18,663 --> 00:05:21,956
+They said it was an army of expensive consultants.
+
+99
+00:05:21,956 --> 00:05:23,998
+And there was some truth in it.
+
+100
+00:05:23,998 --> 00:05:27,489
+A kitchen like that is hard to sell a thousand times.
+
+101
+00:05:27,749 --> 00:05:30,173
+But all these years had a hidden result.
+
+102
+00:05:30,173 --> 00:05:33,992
+With every kitchen, Palantir learned which parts are always the
+
+103
+00:05:33,992 --> 00:05:36,901
+same. And slowly, it turned them into a product.
+
+104
+00:05:37,716 --> 00:05:40,142
+Chapter five. And then came the chatbots.
+
+105
+00:05:40,953 --> 00:05:45,608
+At the end of 2022, the whole world discovered artificial intelligence
+
+106
+00:05:45,608 --> 00:05:49,864
+that can write. Every boss on the planet said the same sentence.
+
+107
+00:05:49,864 --> 00:05:50,995
+We need that too.
+
+108
+00:05:51,255 --> 00:05:53,173
+But then they noticed a problem.
+
+109
+00:05:53,173 --> 00:05:56,290
+A chatbot is like a genius on his first day at work.
+
+110
+00:05:56,290 --> 00:05:58,448
+He has read every book in the world.
+
+111
+00:05:58,448 --> 00:06:01,386
+But he does not know where the coffee machine is.
+
+112
+00:06:01,646 --> 00:06:05,600
+He does not know your customers, your prices, or your machines.
+
+113
+00:06:05,600 --> 00:06:08,864
+So what does he need? He needs a map of the company.
+
+114
+00:06:09,124 --> 00:06:12,817
+And there was one company that had been building such maps for twenty years.
+
+115
+00:06:13,077 --> 00:06:17,075
+In 2023, Palantir connected its map with the new AI models.
+
+116
+00:06:17,075 --> 00:06:20,597
+The genius finally had a map, and he also had rules.
+
+117
+00:06:20,597 --> 00:06:23,443
+He can see only what he is allowed to see.
+
+118
+00:06:23,443 --> 00:06:25,814
+And a human can check what he does.
+
+119
+00:06:26,386 --> 00:06:28,735
+And then it changed the way it sells.
+
+120
+00:06:28,735 --> 00:06:32,797
+In the past, a customer waited many months for the first result.
+
+121
+00:06:32,797 --> 00:06:35,083
+Now, Palantir invites him to a camp.
+
+122
+00:06:35,083 --> 00:06:38,066
+A few days, his own data, and one real problem.
+
+123
+00:06:38,326 --> 00:06:41,606
+It is like a test drive with your own family in the car.
+
+124
+00:06:41,606 --> 00:06:45,764
+And after a few days, many customers do not want to give the keys back.
+
+125
+00:06:46,024 --> 00:06:48,941
+Here is an example from the last quarter.
+
+126
+00:06:48,941 --> 00:06:53,635
+A big maker of home appliances started with a test for $1 million.
+
+127
+00:06:53,635 --> 00:06:57,903
+A few months later, it signed a deal for $15 million a year.
+
+128
+00:06:58,163 --> 00:07:02,535
+A construction company lets the software prepare its contracts.
+
+129
+00:07:02,535 --> 00:07:07,045
+The boss of Palantir's sales team says that this will save 30,000
+
+130
+00:07:07,045 --> 00:07:08,849
+hours of work, every year.
+
+131
+00:07:09,420 --> 00:07:12,337
+The result looks like a rocket.
+
+132
+00:07:12,337 --> 00:07:16,950
+In 2023, Palantir sold software for $2.2 billion.
+
+133
+00:07:16,950 --> 00:07:20,244
+In 2025, it was almost 4.5 billion.
+
+134
+00:07:20,244 --> 00:07:24,762
+For 2026, the company expects about 8.5 billion.
+
+135
+00:07:25,022 --> 00:07:29,201
+In the last quarter alone, sales grew by 96%.
+
+136
+00:07:29,201 --> 00:07:34,215
+And its business with American companies grew by 148%.
+
+137
+00:07:34,475 --> 00:07:38,839
+For the first time ever, American companies paid more than the American
+
+138
+00:07:38,839 --> 00:07:42,711
+government. The spy company has become a company for everybody.
+
+139
+00:07:42,971 --> 00:07:47,935
+And look at this. From every $100 of sales, 49 were left as profit
+
+140
+00:07:47,935 --> 00:07:52,447
+in that quarter. After almost twenty years without a profit.
+
+141
+00:07:53,250 --> 00:07:55,021
+Chapter six. Why are people afraid?
+
+142
+00:07:55,853 --> 00:07:59,643
+But a magic stone that sees everything is also a scary thing.
+
+143
+00:07:59,643 --> 00:08:03,185
+And we should talk about it, calmly, and from both sides.
+
+144
+00:08:03,445 --> 00:08:07,848
+The American army has an agreement with Palantir that can be worth
+
+145
+00:08:07,848 --> 00:08:10,116
+up to $10 billion, over ten years.
+
+146
+00:08:10,116 --> 00:08:13,451
+One of its systems helps soldiers to find targets.
+
+147
+00:08:13,711 --> 00:08:17,318
+The American immigration authority uses its software too.
+
+148
+00:08:17,318 --> 00:08:21,430
+Critics say, this makes the surveillance of people much too easy.
+
+149
+00:08:21,690 --> 00:08:25,628
+And in England, the public health service uses it to connect its
+
+150
+00:08:25,628 --> 00:08:29,628
+hospitals. Doctors and unions have protested, because they do not
+
+151
+00:08:29,628 --> 00:08:32,397
+trust this company with the data of patients.
+
+152
+00:08:32,657 --> 00:08:37,168
+In November 2026, the government decided that Palantir can stay
+
+153
+00:08:37,168 --> 00:08:41,393
+until 2029. But it will look for a new provider after that.
+
+154
+00:08:41,986 --> 00:08:45,951
+Palantir gives this answer. The data belongs to the customer.
+
+155
+00:08:45,951 --> 00:08:48,812
+We do not collect it, and we do not sell it.
+
+156
+00:08:48,812 --> 00:08:51,932
+And our software writes down who looked at what.
+
+157
+00:08:52,192 --> 00:08:54,297
+Critics answer, that may be true.
+
+158
+00:08:54,297 --> 00:08:57,360
+But a tool that connects everything is powerful.
+
+159
+00:08:57,360 --> 00:09:00,422
+And it is only as good as the people who use it.
+
+160
+00:09:00,682 --> 00:09:02,921
+Both sides describe the same thing.
+
+161
+00:09:02,921 --> 00:09:06,757
+A very sharp knife. In the hand of a doctor, it saves lives.
+
+162
+00:09:06,757 --> 00:09:09,443
+The question is always, who is holding it?
+
+163
+00:09:10,250 --> 00:09:12,238
+Chapter seven. What still works.
+
+164
+00:09:13,053 --> 00:09:15,951
+So, what is really strong about this business?
+
+165
+00:09:15,951 --> 00:09:20,045
+First, customers stay. Because once your whole company works with
+
+166
+00:09:20,045 --> 00:09:24,140
+this map, throwing it out is like changing the kitchen, while the
+
+167
+00:09:24,140 --> 00:09:25,274
+guests are eating.
+
+168
+00:09:25,534 --> 00:09:28,137
+Second, they buy more and more.
+
+169
+00:09:28,137 --> 00:09:33,596
+The twenty biggest customers now pay about $146 million each, per
+
+170
+00:09:33,596 --> 00:09:37,039
+year. That is 76% more than one year ago.
+
+171
+00:09:37,299 --> 00:09:39,904
+Third, it does not need giant factories.
+
+172
+00:09:39,904 --> 00:09:44,592
+The company has about $10 billion in cash and American government bonds.
+
+173
+00:09:44,852 --> 00:09:47,208
+But there are warning signs too.
+
+174
+00:09:47,208 --> 00:09:51,846
+The value of new contracts grew by only 6% in the last quarter.
+
+175
+00:09:51,846 --> 00:09:56,705
+And outside America, the business with companies grew by only 21%.
+
+176
+00:09:56,965 --> 00:10:00,323
+And the managers themselves have been selling.
+
+177
+00:10:00,323 --> 00:10:05,068
+Between November and the middle of December, insiders sold shares
+
+178
+00:10:05,068 --> 00:10:09,813
+for about $238 million. Such sales are often planned long before,
+
+179
+00:10:09,813 --> 00:10:12,002
+but many investors noticed it.
+
+180
+00:10:12,262 --> 00:10:14,593
+And others want to sell a map as well.
+
+181
+00:10:14,593 --> 00:10:17,967
+Microsoft, for example, and the big AI labs themselves.
+
+182
+00:10:18,783 --> 00:10:21,638
+Chapter eight. $500 billion, for what?
+
+183
+00:10:22,453 --> 00:10:24,136
+And now we come to the price.
+
+184
+00:10:24,136 --> 00:10:28,140
+Because a great company, and a great price, are two different things.
+
+185
+00:10:28,400 --> 00:10:31,792
+In 2022, one share cost six dollars.
+
+186
+00:10:31,792 --> 00:10:36,410
+Shortly before Christmas 2026, it cost about 208.
+
+187
+00:10:36,670 --> 00:10:39,833
+Let's compare it with a company that we know.
+
+188
+00:10:39,833 --> 00:10:43,348
+Nvidia is worth about nine times its yearly sales.
+
+189
+00:10:43,348 --> 00:10:45,387
+And Palantir? About 69 times.
+
+190
+00:10:45,647 --> 00:10:50,972
+Imagine an ice cream shop that sells ice cream for $100,000 a year.
+
+191
+00:10:50,972 --> 00:10:56,218
+For the price of Palantir, this shop would cost almost $7 million.
+
+192
+00:10:56,478 --> 00:10:59,227
+Of course, this shop is growing very fast.
+
+193
+00:10:59,227 --> 00:11:01,322
+It doubles its sales every year.
+
+194
+00:11:01,322 --> 00:11:04,398
+So the buyers do not pay for the shop of today.
+
+195
+00:11:04,398 --> 00:11:07,867
+They pay for a thousand shops, that do not exist yet.
+
+196
+00:11:08,453 --> 00:11:11,251
+Michael Burry does not believe in these shops.
+
+197
+00:11:11,251 --> 00:11:15,144
+He is the investor who predicted the American housing crash, and
+
+198
+00:11:15,144 --> 00:11:17,699
+became famous with the film The Big Short.
+
+199
+00:11:17,959 --> 00:11:20,465
+In December, he bet against Palantir again.
+
+200
+00:11:20,465 --> 00:11:22,213
+He called the price laughable.
+
+201
+00:11:22,473 --> 00:11:27,225
+The believers say, people have called it too expensive at $20, at
+
+202
+00:11:27,225 --> 00:11:32,050
+50, and at 100. And every time, the company grew into its clothes.
+
+203
+00:11:32,310 --> 00:11:34,610
+Who is right? Nobody knows it today.
+
+204
+00:11:34,610 --> 00:11:37,613
+But now you understand what the fight is about.
+
+205
+00:11:37,613 --> 00:11:40,169
+Almost nobody argues about the software.
+
+206
+00:11:40,169 --> 00:11:41,894
+They argue about the price.
+
+207
+00:11:42,486 --> 00:11:45,677
+And here is the number I promised you. 69 years.
+
+208
+00:11:45,937 --> 00:11:49,630
+Imagine you buy the whole company, for $500 billion.
+
+209
+00:11:49,630 --> 00:11:54,389
+And then, every single dollar that customers pay goes directly into
+
+210
+00:11:54,389 --> 00:11:57,514
+your pocket. No salaries. No rent. No taxes.
+
+211
+00:11:57,774 --> 00:12:01,507
+With the sales of the last twelve months, you would have to wait
+
+212
+00:12:01,507 --> 00:12:04,190
+about 69 years, until you get your money back.
+
+213
+00:12:04,450 --> 00:12:08,020
+Now, if sales double again and again, it goes much faster.
+
+214
+00:12:08,020 --> 00:12:11,468
+After three doublings, it would be less than nine years.
+
+215
+00:12:11,728 --> 00:12:14,249
+And that is the whole story of this share.
+
+216
+00:12:14,249 --> 00:12:18,750
+The price is only normal, if something very rare continues for a long time.
+
+217
+00:12:19,320 --> 00:12:21,568
+So, what does Palantir actually do?
+
+218
+00:12:21,568 --> 00:12:24,843
+It builds a living map of a company, or of an army.
+
+219
+00:12:24,843 --> 00:12:28,247
+And it lets people, and now also AI, act on that map.
+
+220
+00:12:28,507 --> 00:12:33,333
+And the lesson? You can love a product, and still ask what it costs.
+
+221
+00:12:33,333 --> 00:12:38,513
+A fantastic restaurant is no longer fantastic, if the pizza costs $1,000.
+
+222
+00:12:38,773 --> 00:12:42,987
+Now I want to hear from you. Would you trust this company with the
+
+223
+00:12:42,987 --> 00:12:45,158
+data of your hospital? Yes, or no?
+
+224
+00:12:45,158 --> 00:12:47,775
+Tell me in the comments, and tell me why.
+
+225
+00:12:48,035 --> 00:12:51,878
+And if you want to see how one man lost and won a trillion dollars,
+
+226
+00:12:51,878 --> 00:12:54,000
+watch this video next. See you there.

@@ -1,0 +1,891 @@
+1
+00:00:01,820 --> 00:00:06,317
+On November 23, 2026, one man got his old job back.
+
+2
+00:00:06,317 --> 00:00:11,607
+Within a few hours, his company was worth $950 billion more.
+
+3
+00:00:11,867 --> 00:00:16,032
+That is the biggest gain in one day, for any company, in the history
+
+4
+00:00:16,032 --> 00:00:19,952
+of the stock market. It is like adding two Coca Colas, and still
+
+5
+00:00:19,952 --> 00:00:21,974
+having money left, before dinner.
+
+6
+00:00:22,234 --> 00:00:26,096
+The company is Nvidia, the maker of the chips behind artificial
+
+7
+00:00:26,096 --> 00:00:30,511
+intelligence. And the man is Jensen Huang, its boss since the first day.
+
+8
+00:00:30,771 --> 00:00:34,434
+Eleven days earlier, his resignation had shocked the market.
+
+9
+00:00:34,434 --> 00:00:37,547
+And after that, the price fell, and fell, and fell.
+
+10
+00:00:37,807 --> 00:00:39,625
+So here is a strange question.
+
+11
+00:00:39,625 --> 00:00:42,230
+Is one man really worth a trillion dollars?
+
+12
+00:00:42,820 --> 00:00:46,165
+The easy answer is yes. He left, and the price crashed.
+
+13
+00:00:46,165 --> 00:00:49,084
+He came back, and the price jumped. Case closed.
+
+14
+00:00:49,344 --> 00:00:52,056
+But then something happened that does not fit.
+
+15
+00:00:52,056 --> 00:00:55,476
+Less than three weeks later, that trillion was gone again.
+
+16
+00:00:55,476 --> 00:00:57,186
+And the boss was still there.
+
+17
+00:00:57,446 --> 00:00:59,913
+In this video, we go through those days.
+
+18
+00:00:59,913 --> 00:01:03,798
+The goodbye, the best numbers ever, the comeback, and the crash
+
+19
+00:01:03,798 --> 00:01:07,746
+after the comeback. Then we look at what really protects Nvidia.
+
+20
+00:01:08,006 --> 00:01:10,738
+And at the end, I will show you one tiny number.
+
+21
+00:01:10,738 --> 00:01:13,243
+It tells you what was left of that trillion.
+
+22
+00:01:13,503 --> 00:01:17,886
+As always, this video is education, and nothing in it is financial advice.
+
+23
+00:01:18,683 --> 00:01:20,460
+Chapter one. Thirty three years.
+
+24
+00:01:21,286 --> 00:01:25,810
+In 1993, three engineers met in a simple restaurant in California,
+
+25
+00:01:25,810 --> 00:01:27,798
+again and again, over coffee.
+
+26
+00:01:27,798 --> 00:01:30,746
+They wanted to build chips for video games.
+
+27
+00:01:30,746 --> 00:01:33,968
+One of them was Jensen Huang, thirty years old.
+
+28
+00:01:34,228 --> 00:01:38,416
+Their first chip flopped. A few years later, the company was almost
+
+29
+00:01:38,416 --> 00:01:42,354
+out of money. For a long time, its unofficial motto was, we are
+
+30
+00:01:42,354 --> 00:01:44,792
+thirty days from going out of business.
+
+31
+00:01:45,052 --> 00:01:48,883
+But they survived. And gamers fell in love with their graphics cards.
+
+32
+00:01:49,453 --> 00:01:52,839
+Then, in 2006, Huang made a bet that looked crazy.
+
+33
+00:01:52,839 --> 00:01:57,241
+He opened his gaming chips for scientists, with a software called
+
+34
+00:01:57,241 --> 00:02:02,591
+CUDA. For years, it cost a lot of money, and Wall Street did not understand it.
+
+35
+00:02:02,851 --> 00:02:05,944
+A normal processor is like a brilliant professor.
+
+36
+00:02:05,944 --> 00:02:08,659
+He solves one hard problem after the other.
+
+37
+00:02:08,659 --> 00:02:12,447
+A graphics chip is like a school with thousands of children.
+
+38
+00:02:12,447 --> 00:02:16,172
+Each one solves a tiny, easy problem, all at the same time.
+
+39
+00:02:16,432 --> 00:02:20,686
+And then it turned out that artificial intelligence is exactly that.
+
+40
+00:02:20,686 --> 00:02:22,688
+Billions of tiny, easy problems.
+
+41
+00:02:22,948 --> 00:02:27,082
+The professor was too slow. Suddenly, the whole world wanted the school.
+
+42
+00:02:27,653 --> 00:02:33,725
+In its business year 2016, Nvidia had sales of about $5 billion.
+
+43
+00:02:33,725 --> 00:02:39,227
+In one single quarter of 2026, it was almost $116 billion.
+
+44
+00:02:39,487 --> 00:02:43,871
+In October 2026, the company was worth more than $5 trillion.
+
+45
+00:02:43,871 --> 00:02:48,470
+That is more than the whole economy of Japan produces in a year.
+
+46
+00:02:48,730 --> 00:02:52,425
+And at the top sat the same man, in the same black leather jacket.
+
+47
+00:02:52,425 --> 00:02:53,712
+For thirty three years.
+
+48
+00:02:54,516 --> 00:02:55,995
+Chapter two. The goodbye.
+
+49
+00:02:56,819 --> 00:03:00,914
+At the end of October, the first press reports appeared about the
+
+50
+00:03:00,914 --> 00:03:04,631
+private conduct of the boss. The details are not our topic.
+
+51
+00:03:04,631 --> 00:03:08,159
+We stay with the official filings, and with the numbers.
+
+52
+00:03:08,419 --> 00:03:12,536
+On November 12, Nvidia announced that Jensen Huang had resigned.
+
+53
+00:03:12,536 --> 00:03:14,595
+A later filing gives the reason.
+
+54
+00:03:14,595 --> 00:03:19,291
+He had violated the code of conduct, and the conflict of interest policy.
+
+55
+00:03:19,551 --> 00:03:24,396
+By leaving, he gave up shares worth about $189 million.
+
+56
+00:03:24,656 --> 00:03:26,517
+And then came the big surprise.
+
+57
+00:03:26,517 --> 00:03:30,540
+There was no successor. The finance chief, Colette Kress, took over
+
+58
+00:03:30,540 --> 00:03:33,423
+for the moment, and the board started to search.
+
+59
+00:03:34,020 --> 00:03:38,138
+Imagine a famous restaurant. The chef knows every recipe by heart.
+
+60
+00:03:38,138 --> 00:03:42,256
+One evening, he walks out. The owners open the kitchen drawer, and
+
+61
+00:03:42,256 --> 00:03:43,754
+there is no recipe book.
+
+62
+00:03:44,014 --> 00:03:46,009
+Is the food still good tomorrow?
+
+63
+00:03:46,009 --> 00:03:48,191
+Probably. But what about next year?
+
+64
+00:03:48,191 --> 00:03:53,240
+Nobody knows. And investors hate nothing more than these two words. Nobody knows.
+
+65
+00:03:53,820 --> 00:03:59,432
+So the price fell. On October 28, before the first reports, Nvidia
+
+66
+00:03:59,432 --> 00:04:01,983
+was worth about $5.2 trillion.
+
+67
+00:04:01,983 --> 00:04:05,470
+On November 20, it was about $3 trillion.
+
+68
+00:04:05,730 --> 00:04:09,830
+More than $2 trillion were gone, in a little over three weeks.
+
+69
+00:04:09,830 --> 00:04:14,658
+That is almost as much as the whole economy of Canada produces in a year.
+
+70
+00:04:14,918 --> 00:04:18,187
+But careful. The boss was only a part of the reason.
+
+71
+00:04:18,187 --> 00:04:22,273
+In the same weeks, investors got nervous about the whole AI boom,
+
+72
+00:04:22,273 --> 00:04:24,976
+and almost all chip companies were falling.
+
+73
+00:04:25,783 --> 00:04:27,768
+Chapter three. The best numbers ever.
+
+74
+00:04:28,586 --> 00:04:31,820
+Now comes the strangest day of the whole story.
+
+75
+00:04:31,820 --> 00:04:33,884
+November 17. The boss is gone.
+
+76
+00:04:33,884 --> 00:04:36,843
+And Nvidia publishes its quarterly results.
+
+77
+00:04:37,103 --> 00:04:43,095
+Revenue, $115.8 billion. That is 103% more than one year before.
+
+78
+00:04:43,095 --> 00:04:48,432
+No quarter in the history of the company was ever bigger.
+
+79
+00:04:48,692 --> 00:04:52,677
+The profit of these three months was $65 billion.
+
+80
+00:04:52,677 --> 00:04:56,092
+That is about $8,000, every single second.
+
+81
+00:04:56,352 --> 00:05:00,123
+And the newest computer, called Vera Rubin, was already on its way
+
+82
+00:05:00,123 --> 00:05:01,094
+to the customers.
+
+83
+00:05:01,354 --> 00:05:05,447
+So what did the price do? Three days later, it closed at its lowest
+
+84
+00:05:05,447 --> 00:05:06,974
+point of the year so far.
+
+85
+00:05:07,553 --> 00:05:10,524
+Think of a train that is running at full speed.
+
+86
+00:05:10,524 --> 00:05:13,116
+Somebody shouts that the driver has left.
+
+87
+00:05:13,116 --> 00:05:15,582
+The passengers jump out of the windows.
+
+88
+00:05:15,582 --> 00:05:19,502
+But the train is still on the rails, and it is getting faster.
+
+89
+00:05:19,762 --> 00:05:22,707
+The chips of that quarter had been ordered long before.
+
+90
+00:05:22,707 --> 00:05:25,491
+They did not care who was sitting in the big office.
+
+91
+00:05:25,751 --> 00:05:27,893
+But a stock price is something else.
+
+92
+00:05:27,893 --> 00:05:29,917
+It is a bet on the next ten years.
+
+93
+00:05:29,917 --> 00:05:32,713
+And for the next ten years, the driver matters.
+
+94
+00:05:33,516 --> 00:05:35,106
+Chapter four. The comeback.
+
+95
+00:05:35,920 --> 00:05:40,593
+Monday, November 23. In the morning, Nvidia sends out a short message.
+
+96
+00:05:40,593 --> 00:05:45,266
+Jensen Huang is back. The board has voted, and the vote was unanimous.
+
+97
+00:05:45,526 --> 00:05:49,761
+Senior people from the American government had given their input
+
+98
+00:05:49,761 --> 00:05:54,922
+too. And a petition for his return had collected more than 200,000 signatures.
+
+99
+00:05:55,182 --> 00:05:58,605
+The price jumped by 31.5%, in one day.
+
+100
+00:05:58,605 --> 00:06:04,912
+The value of Nvidia went from about $3 trillion, to about $4 trillion.
+
+101
+00:06:05,172 --> 00:06:09,265
+And because Nvidia is so big, it pulled up the whole market.
+
+102
+00:06:09,265 --> 00:06:13,494
+The Nasdaq, the big technology index, gained 6.5% on that day.
+
+103
+00:06:13,494 --> 00:06:17,792
+Even people who never bought a single Nvidia share could see it
+
+104
+00:06:17,792 --> 00:06:19,292
+in their pension fund.
+
+105
+00:06:19,552 --> 00:06:23,237
+It may be the highest price tag that Wall Street has ever put on
+
+106
+00:06:23,237 --> 00:06:24,158
+one human being.
+
+107
+00:06:24,753 --> 00:06:27,418
+The comeback had a price, also for him.
+
+108
+00:06:27,418 --> 00:06:31,382
+From now on, he only gets a salary of one dollar per year.
+
+109
+00:06:31,382 --> 00:06:36,028
+And there is no cash bonus, until the end of the business year 2028.
+
+110
+00:06:36,288 --> 00:06:40,633
+And the finance chief? For her short time as the boss, she received
+
+111
+00:06:40,633 --> 00:06:43,485
+a package of shares worth about $20 million.
+
+112
+00:06:44,283 --> 00:06:47,088
+Chapter five. How can a trillion appear in one day?
+
+113
+00:06:47,920 --> 00:06:50,055
+Let's stop the movie for a moment.
+
+114
+00:06:50,055 --> 00:06:54,390
+Because a trillion dollars that appears in one day sounds like magic.
+
+115
+00:06:54,390 --> 00:06:57,907
+Did somebody carry all that money into the building? No.
+
+116
+00:06:58,167 --> 00:07:01,675
+The value of a company is a very simple calculation.
+
+117
+00:07:01,675 --> 00:07:06,128
+You take the price of one share, and you multiply it by the number
+
+118
+00:07:06,128 --> 00:07:09,500
+of all shares. Nvidia has about 24 billion shares.
+
+119
+00:07:09,760 --> 00:07:14,334
+So if the price goes up by just one dollar, the whole company is
+
+120
+00:07:14,334 --> 00:07:18,907
+worth $24 billion more. On that Monday, it went up by almost 40.
+
+121
+00:07:19,167 --> 00:07:22,203
+It is like a street with a hundred equal houses.
+
+122
+00:07:22,203 --> 00:07:24,543
+One house is sold for a higher price.
+
+123
+00:07:24,543 --> 00:07:27,136
+Suddenly, all hundred owners feel richer.
+
+124
+00:07:27,136 --> 00:07:29,350
+But only one house was really sold.
+
+125
+00:07:29,920 --> 00:07:33,032
+And what do people pay for, when they buy a share?
+
+126
+00:07:33,032 --> 00:07:36,083
+Only a small part is for the profit of this year.
+
+127
+00:07:36,083 --> 00:07:39,383
+The big part is for the profits that will come later.
+
+128
+00:07:39,643 --> 00:07:41,526
+It is like buying an apple tree.
+
+129
+00:07:41,526 --> 00:07:44,940
+You do not pay for the three apples that hang there today.
+
+130
+00:07:44,940 --> 00:07:48,000
+You pay for all the apples of the next twenty years.
+
+131
+00:07:48,260 --> 00:07:50,856
+Now imagine that the gardener disappears.
+
+132
+00:07:50,856 --> 00:07:53,135
+The apples of today are still there.
+
+133
+00:07:53,135 --> 00:07:54,971
+But will the tree still grow?
+
+134
+00:07:54,971 --> 00:07:59,023
+The price of the tree falls, before one single apple is missing.
+
+135
+00:07:59,850 --> 00:08:02,405
+Chapter six. The crash after the comeback.
+
+136
+00:08:03,220 --> 00:08:05,687
+If this were a movie, it would end here.
+
+137
+00:08:05,687 --> 00:08:08,032
+The hero is back, and the music plays.
+
+138
+00:08:08,032 --> 00:08:10,870
+But the stock market does not read the script.
+
+139
+00:08:11,130 --> 00:08:13,981
+The very next day, Nvidia lost almost 6%.
+
+140
+00:08:13,981 --> 00:08:17,110
+And in the weeks after that, it kept sliding.
+
+141
+00:08:17,370 --> 00:08:21,385
+On December 10, one share cost almost exactly the same as before
+
+142
+00:08:21,385 --> 00:08:24,709
+he came back. And four days later, it cost even less.
+
+143
+00:08:25,286 --> 00:08:29,178
+Why? Because the biggest worries had never been about one man.
+
+144
+00:08:29,178 --> 00:08:33,132
+The first one is politics. New rules limit where the best chips
+
+145
+00:08:33,132 --> 00:08:37,965
+can go. And in December, a filing of the company warned about possible fines.
+
+146
+00:08:38,225 --> 00:08:42,673
+The second one is money. Some of Nvidia's customers are young companies
+
+147
+00:08:42,673 --> 00:08:46,119
+that rent out computers. They grow with borrowed money.
+
+148
+00:08:46,119 --> 00:08:49,439
+And when loans get expensive, they have to slow down.
+
+149
+00:08:49,699 --> 00:08:53,285
+And the third one is the big question of the whole AI boom.
+
+150
+00:08:53,285 --> 00:08:56,141
+The giants spend hundreds of billions on chips.
+
+151
+00:08:56,141 --> 00:08:58,208
+When do they earn that money back?
+
+152
+00:08:58,468 --> 00:09:01,212
+No boss in the world can answer that question alone.
+
+153
+00:09:01,472 --> 00:09:05,423
+In December, the rating agency Standard and Poor's even cut the
+
+154
+00:09:05,423 --> 00:09:07,681
+credit grade of Nvidia, by one step.
+
+155
+00:09:07,681 --> 00:09:10,315
+The reason was failures in the management.
+
+156
+00:09:11,116 --> 00:09:12,899
+Chapter seven. The bus question.
+
+157
+00:09:13,720 --> 00:09:16,646
+Every big company has to answer an ugly question.
+
+158
+00:09:16,646 --> 00:09:19,274
+What happens, if the boss gets hit by a bus?
+
+159
+00:09:19,534 --> 00:09:21,504
+Huang himself used this picture.
+
+160
+00:09:21,504 --> 00:09:26,059
+In a podcast just before Christmas, he said, recently, it felt like I was.
+
+161
+00:09:26,319 --> 00:09:28,936
+About sixty people report directly to him.
+
+162
+00:09:28,936 --> 00:09:31,180
+In most companies, it is around ten.
+
+163
+00:09:31,440 --> 00:09:33,905
+And he still has not named one successor.
+
+164
+00:09:33,905 --> 00:09:36,611
+But now, there is at least an emergency team.
+
+165
+00:09:36,611 --> 00:09:41,421
+The heads of sales, finance and the supply chain would run the company together.
+
+166
+00:09:41,986 --> 00:09:44,240
+Other companies know this problem.
+
+167
+00:09:44,240 --> 00:09:47,025
+In 2011, Steve Jobs left the top of Apple.
+
+168
+00:09:47,025 --> 00:09:49,942
+Many people thought that the magic was over.
+
+169
+00:09:49,942 --> 00:09:53,256
+Today, Apple is worth more than ten times as much.
+
+170
+00:09:53,516 --> 00:09:56,921
+Because his successor, Tim Cook, had been prepared for years.
+
+171
+00:09:57,181 --> 00:10:00,738
+And in 2023, OpenAI threw out its boss, Sam Altman.
+
+172
+00:10:00,738 --> 00:10:02,761
+Five days later, he was back.
+
+173
+00:10:02,761 --> 00:10:07,364
+So Nvidia was not even the first AI company with a week like this.
+
+174
+00:10:07,624 --> 00:10:09,708
+The difference is the recipe book.
+
+175
+00:10:09,708 --> 00:10:12,097
+If it is written down, the chef can go.
+
+176
+00:10:12,097 --> 00:10:15,712
+If it lives only in his head, the restaurant has a problem.
+
+177
+00:10:16,516 --> 00:10:18,236
+Chapter eight. What still works.
+
+178
+00:10:19,053 --> 00:10:23,760
+Now let's be fair. Because below all this noise, there is an incredible machine.
+
+179
+00:10:24,020 --> 00:10:28,397
+First, the software. For almost twenty years, programmers have learned
+
+180
+00:10:28,397 --> 00:10:32,523
+to work with CUDA. Changing to another chip is like asking a whole
+
+181
+00:10:32,523 --> 00:10:35,461
+country to drive on the other side of the road.
+
+182
+00:10:35,721 --> 00:10:41,045
+Second, the profit. From every $100 of sales, about $75 are left,
+
+183
+00:10:41,045 --> 00:10:43,912
+after the cost of making the chips.
+
+184
+00:10:44,172 --> 00:10:49,088
+Third, the orders. For the three months until the end of January,
+
+185
+00:10:49,088 --> 00:10:52,341
+Nvidia expects sales of about $130 billion.
+
+186
+00:10:52,341 --> 00:10:54,610
+That would be the next record.
+
+187
+00:10:54,870 --> 00:10:58,144
+And the price has recovered a little.
+
+188
+00:10:58,144 --> 00:11:01,861
+On December 21, one share cost about $141.
+
+189
+00:11:02,683 --> 00:11:04,870
+Chapter nine. So, what is one man worth?
+
+190
+00:11:05,686 --> 00:11:07,780
+Let's measure it in three ways.
+
+191
+00:11:07,780 --> 00:11:10,751
+The first way is the market, on November 23.
+
+192
+00:11:10,751 --> 00:11:13,182
+It says, about one trillion dollars.
+
+193
+00:11:13,442 --> 00:11:15,364
+The second way is the business.
+
+194
+00:11:15,364 --> 00:11:19,332
+The boss was gone for eleven days, and the machine kept running.
+
+195
+00:11:19,332 --> 00:11:22,741
+The trucks left, the chips arrived, the customers paid.
+
+196
+00:11:22,741 --> 00:11:25,345
+It says, in the short run, almost nothing.
+
+197
+00:11:25,605 --> 00:11:29,594
+The third way is trust. A founder is like the captain of a ship.
+
+198
+00:11:29,594 --> 00:11:31,775
+On a calm day, you hardly need him.
+
+199
+00:11:31,775 --> 00:11:34,268
+In a storm, everybody looks at his face.
+
+200
+00:11:34,528 --> 00:11:36,773
+And this is why the question is so hard.
+
+201
+00:11:36,773 --> 00:11:39,971
+You pay a captain for the storm that has not arrived yet.
+
+202
+00:11:40,231 --> 00:11:42,494
+The real mistake was made years before.
+
+203
+00:11:42,494 --> 00:11:45,627
+Nobody had written down what happens on the day after.
+
+204
+00:11:46,220 --> 00:11:49,865
+And now, here is the tiny number I promised you. 4 cents.
+
+205
+00:11:50,125 --> 00:11:57,324
+On November 20, the last trading day without him, one Nvidia share
+
+206
+00:11:57,324 --> 00:12:05,176
+cost $125.53. On December 10, with him back at the top, it cost $125.57.
+
+207
+00:12:05,436 --> 00:12:09,649
+So on the first day, the comeback was worth $950 billion.
+
+208
+00:12:09,649 --> 00:12:14,601
+And less than three weeks later, it was worth four cents per share.
+
+209
+00:12:14,861 --> 00:12:17,396
+Does that mean the boss is worth nothing?
+
+210
+00:12:17,396 --> 00:12:21,475
+No. The world had changed in the meantime, and nobody can separate
+
+211
+00:12:21,475 --> 00:12:23,577
+one man from the storm around him.
+
+212
+00:12:23,837 --> 00:12:27,286
+But it shows you what a price tag on a person really is.
+
+213
+00:12:27,286 --> 00:12:30,858
+A feeling. And feelings change much faster than factories.
+
+214
+00:12:31,453 --> 00:12:35,278
+So, what is one man worth? On the best day, almost a trillion.
+
+215
+00:12:35,278 --> 00:12:37,623
+Three weeks later, four cents a share.
+
+216
+00:12:37,623 --> 00:12:41,386
+The truth is somewhere in between, and nobody can measure it.
+
+217
+00:12:41,646 --> 00:12:43,885
+And the lesson is bigger than Nvidia.
+
+218
+00:12:43,885 --> 00:12:47,515
+A company that depends on one person has a hole in the roof.
+
+219
+00:12:47,515 --> 00:12:49,511
+You only notice it when it rains.
+
+220
+00:12:49,771 --> 00:12:53,891
+Now I want to hear from you. Should Nvidia name a successor today?
+
+221
+00:12:53,891 --> 00:12:57,200
+Yes, or no? Tell me in the comments, and tell me why.
+
+222
+00:12:57,460 --> 00:13:01,017
+And if you want to see another company with one very famous man
+
+223
+00:13:01,017 --> 00:13:03,783
+at the top, watch this video next. See you there.

@@ -1,0 +1,923 @@
+1
+00:00:01,820 --> 00:00:06,546
+When Greece borrows money for ten years, it pays about 4% interest.
+
+2
+00:00:06,546 --> 00:00:10,425
+When the United States does the same, it pays about 5%.
+
+3
+00:00:10,685 --> 00:00:12,617
+Yes, you heard that right. Greece.
+
+4
+00:00:12,617 --> 00:00:16,025
+The country that could not pay its bills fourteen years ago.
+
+5
+00:00:16,285 --> 00:00:20,614
+In 2012, investors were running away from Greece like from a burning
+
+6
+00:00:20,614 --> 00:00:24,689
+house. Today, they lend it money for less than the most powerful
+
+7
+00:00:24,689 --> 00:00:26,026
+country in the world.
+
+8
+00:00:26,286 --> 00:00:29,546
+So what happened here? Did Greece become a superhero?
+
+9
+00:00:29,546 --> 00:00:31,084
+Or is America in trouble?
+
+10
+00:00:31,653 --> 00:00:34,525
+The easy answer is, America has too much debt.
+
+11
+00:00:34,525 --> 00:00:38,584
+That is true. But Greece has even more, compared with the size of
+
+12
+00:00:38,584 --> 00:00:41,518
+its economy. So this cannot be the whole story.
+
+13
+00:00:41,778 --> 00:00:44,446
+Today, we solve this puzzle, step by step.
+
+14
+00:00:44,446 --> 00:00:48,637
+What is a government bond? How did Greece come back from the dead?
+
+15
+00:00:48,637 --> 00:00:50,733
+Where does the American money go?
+
+16
+00:00:50,733 --> 00:00:54,099
+And why does this decide what you pay for your house?
+
+17
+00:00:54,359 --> 00:00:58,598
+And at the end, I will show you one number that runs in the background,
+
+18
+00:00:58,598 --> 00:01:00,628
+while you are watching this video.
+
+19
+00:01:00,628 --> 00:01:01,643
+Second by second.
+
+20
+00:01:01,903 --> 00:01:05,505
+This video is education, and nothing in it is financial advice.
+
+21
+00:01:06,316 --> 00:01:09,142
+Chapter one. The most boring paper in the world.
+
+22
+00:01:09,953 --> 00:01:13,514
+Let's start with the most boring, and the most powerful piece of
+
+23
+00:01:13,514 --> 00:01:15,740
+paper in the world. The government bond.
+
+24
+00:01:16,000 --> 00:01:18,615
+Imagine your cousin needs $1,000.
+
+25
+00:01:18,615 --> 00:01:23,845
+He writes on a napkin, I will pay you back in ten years, and every
+
+26
+00:01:23,845 --> 00:01:27,331
+year, I give you $50. That napkin is a bond.
+
+27
+00:01:27,331 --> 00:01:29,946
+And the $50 are the interest, 5%.
+
+28
+00:01:30,206 --> 00:01:34,337
+Now you have two cousins. One has a good job, and pays every bill
+
+29
+00:01:34,337 --> 00:01:37,959
+on time. The other one owes money to half of the village.
+
+30
+00:01:37,959 --> 00:01:40,183
+Who has to offer you more interest?
+
+31
+00:01:40,443 --> 00:01:44,150
+The second one, of course. So the interest rate is like a trust
+
+32
+00:01:44,150 --> 00:01:47,621
+meter. The less you trust somebody, the more he has to pay.
+
+33
+00:01:47,881 --> 00:01:51,890
+But trust is only one part. The other part is inflation.
+
+34
+00:01:51,890 --> 00:01:56,400
+If prices go up by 4% every year, and your cousin gives you 3%,
+
+35
+00:01:56,400 --> 00:01:58,977
+you are losing. So you ask for more.
+
+36
+00:01:59,237 --> 00:02:02,390
+And you can sell the napkin to somebody else.
+
+37
+00:02:02,390 --> 00:02:06,945
+But if new napkins pay $50 a year, nobody wants your old one that
+
+38
+00:02:06,945 --> 00:02:10,169
+pays only $20. So you have to sell it cheaper.
+
+39
+00:02:10,429 --> 00:02:14,440
+It works like a seesaw. When interest rates go up, the price of
+
+40
+00:02:14,440 --> 00:02:19,023
+old bonds goes down. Remember this seesaw, because half of the financial
+
+41
+00:02:19,023 --> 00:02:20,488
+world is sitting on it.
+
+42
+00:02:21,283 --> 00:02:23,940
+Chapter two. When Greece fell off the cliff.
+
+43
+00:02:24,753 --> 00:02:29,135
+In 2009, a new Greek government opened the drawers, and found a
+
+44
+00:02:29,135 --> 00:02:33,100
+shock. The country owed much more than everybody thought.
+
+45
+00:02:33,360 --> 00:02:37,750
+Investors panicked. Nobody wanted the Greek napkin anymore.
+
+46
+00:02:37,750 --> 00:02:40,801
+And the interest went up, and up, and up.
+
+47
+00:02:40,801 --> 00:02:43,480
+In early 2012, it was more than 35%.
+
+48
+00:02:43,740 --> 00:02:46,591
+Would you buy a house with a loan at 35%?
+
+49
+00:02:46,591 --> 00:02:49,304
+A country cannot live with that either.
+
+50
+00:02:49,564 --> 00:02:53,879
+So Greece did something that rich countries almost never do.
+
+51
+00:02:53,879 --> 00:02:58,049
+It told its lenders, you will not get all your money back.
+
+52
+00:02:58,049 --> 00:03:01,214
+Around €200 billion of bonds were exchanged.
+
+53
+00:03:01,214 --> 00:03:04,450
+For every €100, investors got less than half.
+
+54
+00:03:04,710 --> 00:03:08,091
+It was the biggest operation of this kind in history.
+
+55
+00:03:08,091 --> 00:03:10,835
+And the price for normal people was brutal.
+
+56
+00:03:10,835 --> 00:03:12,877
+Pensions were cut. Shops closed.
+
+57
+00:03:12,877 --> 00:03:16,769
+At the worst point, more than one in four workers had no job.
+
+58
+00:03:17,583 --> 00:03:19,256
+Chapter three. The comeback.
+
+59
+00:03:20,086 --> 00:03:24,246
+And now fast forward. Because what happened next is one of the biggest
+
+60
+00:03:24,246 --> 00:03:26,445
+comebacks in modern economic history.
+
+61
+00:03:26,705 --> 00:03:29,870
+Greece started to spend less than it earns.
+
+62
+00:03:29,870 --> 00:03:34,949
+Before interest payments, it had a surplus of about 5% of its economy
+
+63
+00:03:34,949 --> 00:03:38,777
+in 2025. That was one of the best results in Europe.
+
+64
+00:03:39,037 --> 00:03:41,812
+And the state learned to collect its taxes.
+
+65
+00:03:41,812 --> 00:03:45,878
+Cash registers and card machines were connected directly to the
+
+66
+00:03:45,878 --> 00:03:49,944
+tax office. So less and less money disappeared under the table.
+
+67
+00:03:50,204 --> 00:03:54,602
+In 2020, Greek debt was 209% of the economy.
+
+68
+00:03:54,602 --> 00:04:00,899
+Now it is about 136%. No other rich country has cut it so fast.
+
+69
+00:04:01,159 --> 00:04:04,519
+It has even paid back some of its rescue loans early.
+
+70
+00:04:04,519 --> 00:04:09,718
+Imagine that. A country that calls the bank and says, we would like to pay sooner.
+
+71
+00:04:09,978 --> 00:04:14,011
+And let's be honest. The people of Greece paid a high price for
+
+72
+00:04:14,011 --> 00:04:18,235
+this. Many salaries are still low, and many young people have left
+
+73
+00:04:18,235 --> 00:04:22,524
+the country. A good grade for the state is not automatically a good
+
+74
+00:04:22,524 --> 00:04:23,804
+life for the family.
+
+75
+00:04:24,064 --> 00:04:26,102
+But the lenders look at the state.
+
+76
+00:04:26,102 --> 00:04:29,879
+And that is why Greece now borrows more cheaply than Italy, and
+
+77
+00:04:29,879 --> 00:04:31,678
+even more cheaply than France.
+
+78
+00:04:32,483 --> 00:04:34,815
+Chapter four. The American credit card.
+
+79
+00:04:35,620 --> 00:04:37,406
+And now we fly over the ocean.
+
+80
+00:04:37,406 --> 00:04:40,027
+America is the richest country in the world.
+
+81
+00:04:40,027 --> 00:04:41,754
+But look at its bank account.
+
+82
+00:04:42,014 --> 00:04:44,332
+The numbers are too big for our brain.
+
+83
+00:04:44,332 --> 00:04:48,664
+So let's take away eight zeros, and imagine that America is one family.
+
+84
+00:04:48,924 --> 00:04:52,187
+This family earns $54,000 a year.
+
+85
+00:04:52,187 --> 00:04:55,747
+That is good. But it spends $74,000.
+
+86
+00:04:56,007 --> 00:05:00,660
+So every year, it puts $20,000 on the credit card.
+
+87
+00:05:00,660 --> 00:05:05,406
+And on that card, there are already about $408,000.
+
+88
+00:05:05,666 --> 00:05:10,549
+In real numbers, that is a deficit of $2 trillion in the last budget
+
+89
+00:05:10,549 --> 00:05:13,637
+year. And a debt of more than $40 trillion.
+
+90
+00:05:13,897 --> 00:05:16,095
+And this did not happen in a crisis.
+
+91
+00:05:16,095 --> 00:05:18,660
+It happened while the economy was growing.
+
+92
+00:05:18,660 --> 00:05:22,629
+It is like putting your groceries on the credit card, in the best
+
+93
+00:05:22,629 --> 00:05:23,850
+year of your career.
+
+94
+00:05:24,420 --> 00:05:27,375
+And here is a detail that almost nobody knows.
+
+95
+00:05:27,375 --> 00:05:31,295
+A country does not pay back its debt like you pay back a car.
+
+96
+00:05:31,295 --> 00:05:32,259
+It replaces it.
+
+97
+00:05:32,519 --> 00:05:35,726
+Every week, the American government holds auctions.
+
+98
+00:05:35,726 --> 00:05:38,870
+Old napkins come to an end, and new ones are sold.
+
+99
+00:05:38,870 --> 00:05:40,945
+Trillions of dollars, every year.
+
+100
+00:05:41,205 --> 00:05:45,429
+The old napkins were written when money was cheap.
+
+101
+00:05:45,429 --> 00:05:48,133
+Some of them pay only 1%, or 2%.
+
+102
+00:05:48,133 --> 00:05:50,329
+The new ones pay 4% or 5%.
+
+103
+00:05:50,589 --> 00:05:54,567
+So the bill grows slowly, year after year, even if America does
+
+104
+00:05:54,567 --> 00:05:56,714
+not borrow one single dollar more.
+
+105
+00:05:56,714 --> 00:06:00,944
+It is like a rent contract that ends, and the new one costs double.
+
+106
+00:06:01,750 --> 00:06:03,673
+Chapter five. The interest monster.
+
+107
+00:06:04,486 --> 00:06:06,402
+For a long time, nobody cared.
+
+108
+00:06:06,402 --> 00:06:08,510
+Because interest was almost zero.
+
+109
+00:06:08,510 --> 00:06:12,854
+A big debt with no interest is like a big dog that is always asleep.
+
+110
+00:06:13,114 --> 00:06:14,889
+But then inflation came back.
+
+111
+00:06:14,889 --> 00:06:17,889
+And the central bank had to raise interest rates.
+
+112
+00:06:17,889 --> 00:06:20,031
+The dog woke up. And it was hungry.
+
+113
+00:06:20,291 --> 00:06:24,630
+In the last budget year, America paid about $1.14 trillion, only
+
+114
+00:06:24,630 --> 00:06:29,037
+for interest. That is more than the whole public health insurance
+
+115
+00:06:29,037 --> 00:06:30,596
+for older people costs.
+
+116
+00:06:30,856 --> 00:06:36,059
+That is about $225 billion more than it spent on its whole military.
+
+117
+00:06:36,059 --> 00:06:39,732
+All the soldiers, all the ships, all the planes.
+
+118
+00:06:39,992 --> 00:06:45,358
+Or think of it like this. From every $100 that the American government
+
+119
+00:06:45,358 --> 00:06:47,887
+spends, about $15 go to interest.
+
+120
+00:06:47,887 --> 00:06:50,570
+Only the public pensions cost more.
+
+121
+00:06:50,830 --> 00:06:54,910
+And with this money, America does not build one single school, and
+
+122
+00:06:54,910 --> 00:06:57,939
+not one single road. It is the price of the past.
+
+123
+00:06:58,199 --> 00:07:02,311
+And here comes the trap. To pay the interest, it has to borrow more.
+
+124
+00:07:02,311 --> 00:07:04,548
+And the new debt also costs interest.
+
+125
+00:07:04,548 --> 00:07:07,269
+The dog gets bigger, with everything he eats.
+
+126
+00:07:07,853 --> 00:07:12,479
+And 2026 made it worse. In January, the ten year interest rate was
+
+127
+00:07:12,479 --> 00:07:18,085
+a little above 4%. Then energy prices jumped in spring, and inflation came back.
+
+128
+00:07:18,345 --> 00:07:23,262
+In November, prices in America were 3.8% higher than one year before,
+
+129
+00:07:23,262 --> 00:07:26,682
+on the measure that the central bank likes most.
+
+130
+00:07:26,682 --> 00:07:27,894
+The target is 2%.
+
+131
+00:07:28,154 --> 00:07:32,558
+So the central bank raised its interest rate, two times in this
+
+132
+00:07:32,558 --> 00:07:37,032
+year. And in early October, the ten year rate even touched 5.3%.
+
+133
+00:07:37,292 --> 00:07:39,439
+Remember the cousin and the napkin.
+
+134
+00:07:39,439 --> 00:07:42,752
+If lenders are afraid of inflation, they ask for more.
+
+135
+00:07:42,752 --> 00:07:45,451
+And there are a lot of lenders to calm down.
+
+136
+00:07:46,250 --> 00:07:49,039
+Chapter six. But careful. It is not so simple.
+
+137
+00:07:49,853 --> 00:07:53,745
+Now, a fair warning. If you read, America is worse than Greece,
+
+138
+00:07:53,745 --> 00:07:56,525
+do not believe it. The comparison has a hole.
+
+139
+00:07:56,785 --> 00:08:00,078
+Greece borrows in euros. America borrows in dollars.
+
+140
+00:08:00,078 --> 00:08:04,194
+That is like comparing the temperature in Celsius and Fahrenheit.
+
+141
+00:08:04,454 --> 00:08:08,742
+The European Central Bank has set its main rate at 2.75%.
+
+142
+00:08:08,742 --> 00:08:11,601
+The American one is a little above 4%.
+
+143
+00:08:11,601 --> 00:08:15,363
+So everything in dollars starts at a higher floor.
+
+144
+00:08:15,623 --> 00:08:19,781
+And there is one more thing. The euro countries have built a safety
+
+145
+00:08:19,781 --> 00:08:23,876
+net together. If a country follows the rules, the central bank can
+
+146
+00:08:23,876 --> 00:08:26,917
+help. Investors know that, and they sleep better.
+
+147
+00:08:27,177 --> 00:08:30,599
+And America has a superpower that Greece does not have.
+
+148
+00:08:30,599 --> 00:08:34,519
+It prints its own money. It can always pay its debt in dollars.
+
+149
+00:08:34,519 --> 00:08:37,878
+The question is only what these dollars will be worth.
+
+150
+00:08:38,138 --> 00:08:42,678
+And look at Germany. It also borrows in euros, and it pays only
+
+151
+00:08:42,678 --> 00:08:48,010
+about 3.2%. So in the euro family, Greece is still not the favorite child.
+
+152
+00:08:48,586 --> 00:08:51,984
+And America is not alone in this club.
+
+153
+00:08:51,984 --> 00:08:55,650
+Britain also pays about 5% for ten years.
+
+154
+00:08:55,650 --> 00:08:59,674
+France pays about 4.7%, and Italy about 4.4%.
+
+155
+00:08:59,934 --> 00:09:03,912
+For ten years after the great financial crisis, money was almost
+
+156
+00:09:03,912 --> 00:09:07,951
+free. Governments got used to it, like a teenager with the credit
+
+157
+00:09:07,951 --> 00:09:11,556
+card of his parents. Now the parents have called the bank.
+
+158
+00:09:11,816 --> 00:09:14,575
+So this is a problem of many rich countries.
+
+159
+00:09:14,575 --> 00:09:18,024
+America is just the biggest one, with the biggest card.
+
+160
+00:09:18,850 --> 00:09:20,621
+Chapter seven. Why should you care?
+
+161
+00:09:21,453 --> 00:09:23,882
+You may say, I am not a government.
+
+162
+00:09:23,882 --> 00:09:26,103
+Why should I care about this 5%?
+
+163
+00:09:26,103 --> 00:09:29,365
+Because it is the mother of all interest rates.
+
+164
+00:09:29,625 --> 00:09:32,411
+Everybody else is measured against it.
+
+165
+00:09:32,411 --> 00:09:37,324
+If even the American government has to pay 5%, a bank will not give
+
+166
+00:09:37,324 --> 00:09:38,644
+you a loan for 4%.
+
+167
+00:09:38,904 --> 00:09:45,063
+In December 2025, an American family paid about 6.2% for a normal
+
+168
+00:09:45,063 --> 00:09:48,948
+house loan. One year later, it was 7.15%.
+
+169
+00:09:49,208 --> 00:09:54,781
+For a loan of $400,000, that is about $250 more, every month.
+
+170
+00:09:54,781 --> 00:09:58,619
+For the same house. With the same kitchen.
+
+171
+00:09:58,879 --> 00:10:03,293
+Companies feel it too. When safe paper pays 5%, investors ask, why
+
+172
+00:10:03,293 --> 00:10:07,640
+should I take a risk? So shares, start ups, and even Bitcoin have
+
+173
+00:10:07,640 --> 00:10:09,446
+to work harder to be loved.
+
+174
+00:10:10,250 --> 00:10:11,849
+Chapter eight. What still works.
+
+175
+00:10:12,653 --> 00:10:16,289
+So, is America finished? No. And it is important to say why.
+
+176
+00:10:16,549 --> 00:10:18,861
+First, the economy is strong.
+
+177
+00:10:18,861 --> 00:10:23,964
+In the third quarter of 2026, it grew at a yearly speed of 4.3%.
+
+178
+00:10:23,964 --> 00:10:26,515
+The fastest pace in three years.
+
+179
+00:10:26,775 --> 00:10:30,031
+Second, the dollar is still the money of the world.
+
+180
+00:10:30,031 --> 00:10:34,117
+More than half of all currency reserves of the central banks are
+
+181
+00:10:34,117 --> 00:10:38,395
+in dollars. It was more in the past, but nobody else is even close.
+
+182
+00:10:38,655 --> 00:10:40,879
+Third, there are still many buyers.
+
+183
+00:10:40,879 --> 00:10:45,201
+About two thirds of the public debt belongs to Americans themselves.
+
+184
+00:10:45,201 --> 00:10:48,188
+To their banks, their funds and their pensions.
+
+185
+00:10:48,188 --> 00:10:51,430
+The biggest foreign lender is Japan, and not China.
+
+186
+00:10:51,690 --> 00:10:55,661
+And if a country prints the most wanted money in the world, it gets
+
+187
+00:10:55,661 --> 00:10:57,676
+more patience than everybody else.
+
+188
+00:10:57,676 --> 00:11:00,047
+But patience is not the same as forever.
+
+189
+00:11:00,620 --> 00:11:03,446
+And there is a comforting story from the past.
+
+190
+00:11:03,446 --> 00:11:07,439
+After the second world war, the American debt was bigger than the
+
+191
+00:11:07,439 --> 00:11:09,221
+whole economy of the country.
+
+192
+00:11:09,221 --> 00:11:10,695
+A little bit like today.
+
+193
+00:11:10,955 --> 00:11:15,402
+Thirty years later, it had shrunk to about one quarter of the economy.
+
+194
+00:11:15,402 --> 00:11:18,388
+How? The country grew fast, and prices went up.
+
+195
+00:11:18,388 --> 00:11:20,358
+The mountain did not disappear.
+
+196
+00:11:20,358 --> 00:11:23,217
+But the country around it became much bigger.
+
+197
+00:11:23,477 --> 00:11:26,784
+The difference is, at that time, America stopped digging.
+
+198
+00:11:26,784 --> 00:11:29,163
+After the war, the big spending was over.
+
+199
+00:11:29,983 --> 00:11:31,647
+Chapter nine. The four doors.
+
+200
+00:11:32,453 --> 00:11:35,655
+So how can a country get out of such a mountain of debt?
+
+201
+00:11:35,655 --> 00:11:37,142
+There are only four doors.
+
+202
+00:11:37,402 --> 00:11:41,330
+Door number one, you grow. If your salary doubles, the old debt
+
+203
+00:11:41,330 --> 00:11:43,886
+feels smaller. Everybody loves this door.
+
+204
+00:11:44,146 --> 00:11:46,966
+Door number two, you save, or you raise taxes.
+
+205
+00:11:46,966 --> 00:11:49,847
+That is the Greek door. It works, but it hurts.
+
+206
+00:11:50,107 --> 00:11:52,058
+Door number three is inflation.
+
+207
+00:11:52,058 --> 00:11:55,960
+Prices rise, and the old debt melts like ice cream in the sun.
+
+208
+00:11:55,960 --> 00:11:57,596
+But your savings melt too.
+
+209
+00:11:57,856 --> 00:12:00,198
+And door number four, you do not pay.
+
+210
+00:12:00,198 --> 00:12:04,058
+For America, that would be an earthquake for the whole world.
+
+211
+00:12:04,058 --> 00:12:05,829
+So almost nobody expects it.
+
+212
+00:12:06,420 --> 00:12:11,258
+And now, the number that was running in the background. $36,000.
+
+213
+00:12:11,518 --> 00:12:13,988
+That is what America pays for interest.
+
+214
+00:12:13,988 --> 00:12:15,888
+Not every day. Not every hour.
+
+215
+00:12:15,888 --> 00:12:17,155
+Every single second.
+
+216
+00:12:17,415 --> 00:12:21,994
+So since you started this video, America has paid more than $25
+
+217
+00:12:21,994 --> 00:12:25,192
+million. For nothing new. Only for the past.
+
+218
+00:12:25,452 --> 00:12:29,199
+And just while I said this last sentence, it was enough money for
+
+219
+00:12:29,199 --> 00:12:30,294
+two very nice cars.
+
+220
+00:12:30,886 --> 00:12:33,518
+So why does America pay more than Greece?
+
+221
+00:12:33,518 --> 00:12:36,600
+Because it borrows in a more expensive currency.
+
+222
+00:12:36,600 --> 00:12:40,644
+Because prices are rising. And because Greece has shown that it
+
+223
+00:12:40,644 --> 00:12:43,405
+can stop, and America has not shown it yet.
+
+224
+00:12:43,665 --> 00:12:46,935
+And the lesson works for countries, and for families.
+
+225
+00:12:46,935 --> 00:12:49,896
+It does not matter so much how deep the hole is.
+
+226
+00:12:49,896 --> 00:12:52,302
+What matters is, are you still digging?
+
+227
+00:12:52,562 --> 00:12:56,158
+Now I want to hear from you. Which door will America take?
+
+228
+00:12:56,158 --> 00:12:58,019
+Will it save money, yes or no?
+
+229
+00:12:58,019 --> 00:12:59,507
+Tell me in the comments.
+
+230
+00:12:59,767 --> 00:13:03,593
+And if you want to see what expensive money does to a famous company,
+
+231
+00:13:03,593 --> 00:13:05,644
+watch this video next. See you there.
