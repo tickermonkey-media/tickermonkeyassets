@@ -1,0 +1,1948 @@
+[
+ {
+  "name": "title",
+  "t0": 0,
+  "t1": 4.8,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 0.15,
+    "e": 1.1893749999999998,
+    "segs": [
+     {
+      "s": 0.15,
+      "e": 1.1893749999999998,
+      "cap": "Ahh... the Eurocrats.",
+      "wav": "vox/be9990575d9e.wav",
+      "sounds": 13,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 1.5393749999999997,
+    "e": 3.285708333333333,
+    "segs": [
+     {
+      "s": 1.5393749999999997,
+      "e": 3.285708333333333,
+      "cap": "The GENIUSES shaping Europe's future.",
+      "wav": "vox/c89c3aef8351.wav",
+      "sounds": 30,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 3.635708333333333,
+    "e": 4.359666666666667,
+    "segs": [
+     {
+      "s": 3.635708333333333,
+      "e": 4.359666666666667,
+      "cap": "Let's meet them.",
+      "wav": "vox/16976a4f3953.wav",
+      "sounds": 10,
+      "words": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "map1",
+  "t0": 4.8,
+  "t1": 6.5,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 5.2,
+    "e": 6.147083333333334,
+    "segs": [
+     {
+      "s": 5.2,
+      "e": 6.147083333333334,
+      "cap": "We start in France!",
+      "wav": "vox/278b27132cfa.wav",
+      "sounds": 14,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "jc_ai",
+  "t0": 6.5,
+  "t1": 15.666666666666666,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 6.7,
+    "e": 11.032041666666668,
+    "segs": [
+     {
+      "s": 6.7,
+      "e": 7.694541666666667,
+      "cap": "This is Jean Claude.",
+      "wav": "vox/671af97e9052.wav",
+      "sounds": 13,
+      "words": 4
+     },
+     {
+      "s": 7.794541666666667,
+      "e": 11.032041666666668,
+      "cap": "He is eighty six, and he's in charge of artificial intelligence.",
+      "wav": "vox/8de342bdc8af.wav",
+      "sounds": 48,
+      "words": 11
+     }
+    ]
+   },
+   {
+    "sp": "LU",
+    "s": 11.482041666666667,
+    "e": 12.625458333333334,
+    "segs": [
+     {
+      "s": 11.482041666666667,
+      "e": 12.625458333333334,
+      "cap": "Sir, this is the AI.",
+      "wav": "vox/9e45c7144ad1.wav",
+      "sounds": 13,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "FR",
+    "s": 13.225458333333334,
+    "e": 14.973125000000001,
+    "segs": [
+     {
+      "s": 13.225458333333334,
+      "e": 14.973125000000001,
+      "cap": "Where does the paper go in?",
+      "wav": "vox/236e023decdd.wav",
+      "sounds": 18,
+      "words": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "jc_boom",
+  "t0": 15.666666666666666,
+  "t1": 27.0,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 15.866666666666665,
+    "e": 21.406291666666664,
+    "segs": [
+     {
+      "s": 15.866666666666665,
+      "e": 18.0075,
+      "cap": "In the seventies, Jean Claude ran a company.",
+      "wav": "vox/266d94726fd5.wav",
+      "sounds": 31,
+      "words": 8
+     },
+     {
+      "s": 18.107499999999998,
+      "e": 21.406291666666664,
+      "cap": "It was the biggest boom of the century! Everybody was making money!",
+      "wav": "vox/f920ac94a82f.wav",
+      "sounds": 49,
+      "words": 12
+     }
+    ]
+   },
+   {
+    "sp": "FR",
+    "s": 22.106291666666664,
+    "e": 23.453624999999995,
+    "segs": [
+     {
+      "s": 22.106291666666664,
+      "e": 23.453624999999995,
+      "cap": "We went bankrupt.",
+      "wav": "vox/808c0cec7979.wav",
+      "sounds": 14,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "BO",
+    "s": 23.953624999999995,
+    "e": 24.46808333333333,
+    "segs": [
+     {
+      "s": 23.953624999999995,
+      "e": 24.46808333333333,
+      "cap": "How?",
+      "wav": "vox/c74f0a6995fb.wav",
+      "sounds": 3,
+      "words": 1
+     }
+    ]
+   },
+   {
+    "sp": "FR",
+    "s": 25.06808333333333,
+    "e": 26.39920833333333,
+    "segs": [
+     {
+      "s": 25.06808333333333,
+      "e": 26.39920833333333,
+      "cap": "It was not easy.",
+      "wav": "vox/52ad4d3d548d.wav",
+      "sounds": 11,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "jc_calling",
+  "t0": 27.0,
+  "t1": 36.03333333333333,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 27.2,
+    "e": 30.504749999999998,
+    "segs": [
+     {
+      "s": 27.2,
+      "e": 28.840458333333334,
+      "cap": "And that's when he found his true calling.",
+      "wav": "vox/ae56073e794d.wav",
+      "sounds": 28,
+      "words": 8
+     },
+     {
+      "s": 28.940458333333332,
+      "e": 30.504749999999998,
+      "cap": "Telling other companies what to do.",
+      "wav": "vox/322bab4281b8.wav",
+      "sounds": 23,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 30.85475,
+    "e": 33.871625,
+    "segs": [
+     {
+      "s": 30.85475,
+      "e": 32.25633333333333,
+      "cap": "He ran for mayor four times.",
+      "wav": "vox/794c46f21038.wav",
+      "sounds": 20,
+      "words": 6
+     },
+     {
+      "s": 32.35633333333333,
+      "e": 33.871625,
+      "cap": "His wife voted for the other guy.",
+      "wav": "vox/a23cefe0e49a.wav",
+      "sounds": 23,
+      "words": 7
+     }
+    ]
+   },
+   {
+    "sp": "CA",
+    "s": 34.371625,
+    "e": 35.41804166666667,
+    "segs": [
+     {
+      "s": 34.371625,
+      "e": 35.41804166666667,
+      "cap": "He was very good.",
+      "wav": "vox/6e671ec5e91f.wav",
+      "sounds": 12,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "jc_office",
+  "t0": 36.03333333333333,
+  "t1": 48.13333333333333,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 36.233333333333334,
+    "e": 42.521125,
+    "segs": [
+     {
+      "s": 36.233333333333334,
+      "e": 38.858916666666666,
+      "cap": "Then he got lucky, and got a cozy job in Brussels.",
+      "wav": "vox/90d669e54f19.wav",
+      "sounds": 37,
+      "words": 11
+     },
+     {
+      "s": 38.95891666666667,
+      "e": 42.521125,
+      "cap": "First, he regulated American tech. Now, he regulates AI.",
+      "wav": "vox/2ac3b00f4279.wav",
+      "sounds": 47,
+      "words": 9
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 42.921124999999996,
+    "e": 44.342,
+    "segs": [
+     {
+      "s": 42.921124999999996,
+      "e": 44.342,
+      "cap": "He has never used a computer.",
+      "wav": "vox/82489c0e00d2.wav",
+      "sounds": 22,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "LU",
+    "s": 44.742,
+    "e": 45.77804166666667,
+    "segs": [
+     {
+      "s": 44.742,
+      "e": 45.77804166666667,
+      "cap": "Sir, you have an email.",
+      "wav": "vox/62a2fff4d5a1.wav",
+      "sounds": 14,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "FR",
+    "s": 46.27804166666667,
+    "e": 47.54116666666667,
+    "segs": [
+     {
+      "s": 46.27804166666667,
+      "e": 47.54116666666667,
+      "cap": "Put it on the pile.",
+      "wav": "vox/db32fc9b9b5e.wav",
+      "sounds": 13,
+      "words": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "jc_future",
+  "t0": 48.13333333333333,
+  "t1": 55.56666666666667,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 48.333333333333336,
+    "e": 51.938833333333335,
+    "segs": [
+     {
+      "s": 48.333333333333336,
+      "e": 50.80820833333333,
+      "cap": "Right now, he is designing Europe's next fifty years.",
+      "wav": "vox/172724a6c82c.wav",
+      "sounds": 40,
+      "words": 9
+     },
+     {
+      "s": 50.908208333333334,
+      "e": 51.938833333333335,
+      "cap": "He can't wait to see them.",
+      "wav": "vox/49972023f60e.wav",
+      "sounds": 17,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "FR",
+    "s": 52.73883333333333,
+    "e": 54.881625,
+    "segs": [
+     {
+      "s": 52.73883333333333,
+      "e": 54.881625,
+      "cap": "I will be 136.",
+      "wav": "vox/a3858da97098.wav",
+      "sounds": 25,
+      "words": 7
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "card1",
+  "t0": 55.56666666666667,
+  "t1": 59.266666666666666,
+  "lines": [
+   {
+    "sp": "FR",
+    "s": 57.36666666666667,
+    "e": 58.47145833333333,
+    "segs": [
+     {
+      "s": 57.36666666666667,
+      "e": 58.47145833333333,
+      "cap": "You're welcome.",
+      "wav": "vox/8c34782ce1ea.wav",
+      "sounds": 9,
+      "words": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "map2",
+  "t0": 59.266666666666666,
+  "t1": 60.96666666666667,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 59.666666666666664,
+    "e": 60.62445833333333,
+    "segs": [
+     {
+      "s": 59.666666666666664,
+      "e": 60.62445833333333,
+      "cap": "Up to the Netherlands!",
+      "wav": "vox/51249ef0ee4f.wav",
+      "sounds": 15,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ca_imf",
+  "t0": 60.96666666666667,
+  "t1": 74.83333333333333,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 61.16666666666667,
+    "e": 64.64200000000001,
+    "segs": [
+     {
+      "s": 61.16666666666667,
+      "e": 63.53658333333334,
+      "cap": "This is Catherine. Catherine is very good with money.",
+      "wav": "vox/67f961c11482.wav",
+      "sounds": 33,
+      "words": 9
+     },
+     {
+      "s": 63.63658333333334,
+      "e": 64.64200000000001,
+      "cap": "Other people's money.",
+      "wav": "vox/fcac7a129114.wav",
+      "sounds": 13,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 64.992,
+    "e": 69.49629166666668,
+    "segs": [
+     {
+      "s": 64.992,
+      "e": 69.49629166666668,
+      "cap": "After fifteen years at a big bank, she joined the IMF, and rescued fifteen countries.",
+      "wav": "vox/8e10adc2d375.wav",
+      "sounds": 63,
+      "words": 15
+     }
+    ]
+   },
+   {
+    "sp": "PA",
+    "s": 69.89629166666668,
+    "e": 71.23100000000002,
+    "segs": [
+     {
+      "s": 69.89629166666668,
+      "e": 71.23100000000002,
+      "cap": "Madam! We are bankrupt!",
+      "wav": "vox/1215a6e9915f.wav",
+      "sounds": 17,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "CL",
+    "s": 71.73100000000002,
+    "e": 72.70850000000003,
+    "segs": [
+     {
+      "s": 71.73100000000002,
+      "e": 72.70850000000003,
+      "cap": "You're welcome!",
+      "wav": "vox/fc10e1e037a1.wav",
+      "sounds": 9,
+      "words": 2
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 73.30850000000002,
+    "e": 74.22062500000003,
+    "segs": [
+     {
+      "s": 73.30850000000002,
+      "e": 74.22062500000003,
+      "cap": "All fifteen of them.",
+      "wav": "vox/9eaadef66478.wav",
+      "sounds": 13,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ca_ngo",
+  "t0": 74.83333333333333,
+  "t1": 85.76666666666667,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 75.03333333333333,
+    "e": 78.65312499999999,
+    "segs": [
+     {
+      "s": 75.03333333333333,
+      "e": 76.23945833333333,
+      "cap": "So they gave her a charity.",
+      "wav": "vox/a7efa4430c77.wav",
+      "sounds": 21,
+      "words": 6
+     },
+     {
+      "s": 76.33945833333333,
+      "e": 78.65312499999999,
+      "cap": "With billions of taxpayers' money, for Africa.",
+      "wav": "vox/9649ac8273a7.wav",
+      "sounds": 34,
+      "words": 7
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 79.00312499999998,
+    "e": 82.73012499999999,
+    "segs": [
+     {
+      "s": 79.00312499999998,
+      "e": 81.20937499999998,
+      "cap": "And did the money reach Africa? Of course it did!",
+      "wav": "vox/edef56b6b7e4.wav",
+      "sounds": 33,
+      "words": 10
+     },
+     {
+      "s": 81.30937499999999,
+      "e": 82.73012499999999,
+      "cap": "Just look at those Land Rovers!",
+      "wav": "vox/018b3dc4d38e.wav",
+      "sounds": 24,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "KI",
+    "s": 83.23012499999999,
+    "e": 83.88666666666666,
+    "segs": [
+     {
+      "s": 83.23012499999999,
+      "e": 83.88666666666666,
+      "cap": "And the well?",
+      "wav": "vox/cccf6e1b5735.wav",
+      "sounds": 8,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "RE",
+    "s": 84.38666666666666,
+    "e": 85.15208333333332,
+    "segs": [
+     {
+      "s": 84.38666666666666,
+      "e": 85.15208333333332,
+      "cap": "What well?",
+      "wav": "vox/0e0b29c69a26.wav",
+      "sounds": 6,
+      "words": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ca_bank",
+  "t0": 85.76666666666667,
+  "t1": 96.7,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 85.96666666666667,
+    "e": 90.70612500000001,
+    "segs": [
+     {
+      "s": 85.96666666666667,
+      "e": 87.92808333333333,
+      "cap": "So, naturally, they gave her the central bank.",
+      "wav": "vox/6accdd74e8d6.wav",
+      "sounds": 34,
+      "words": 8
+     },
+     {
+      "s": 88.02808333333334,
+      "e": 90.70612500000001,
+      "cap": "The job is one number. Inflation, at two percent.",
+      "wav": "vox/0e0b2998b224.wav",
+      "sounds": 35,
+      "words": 9
+     }
+    ]
+   },
+   {
+    "sp": "CL",
+    "s": 91.30612500000001,
+    "e": 92.55433333333335,
+    "segs": [
+     {
+      "s": 91.30612500000001,
+      "e": 92.55433333333335,
+      "cap": "Is ten close?",
+      "wav": "vox/2197e570f731.wav",
+      "sounds": 10,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 93.00433333333335,
+    "e": 96.09295833333334,
+    "segs": [
+     {
+      "s": 93.00433333333335,
+      "e": 94.10145833333335,
+      "cap": "She tried for four years.",
+      "wav": "vox/70b03e00b853.wav",
+      "sounds": 17,
+      "words": 5
+     },
+     {
+      "s": 94.20145833333335,
+      "e": 96.09295833333334,
+      "cap": "She never hit it. Not even by accident.",
+      "wav": "vox/3a195e4871a2.wav",
+      "sounds": 29,
+      "words": 8
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ca_exit",
+  "t0": 96.7,
+  "t1": 104.06666666666666,
+  "lines": [
+   {
+    "sp": "LU",
+    "s": 97.0,
+    "e": 98.61270833333333,
+    "segs": [
+     {
+      "s": 97.0,
+      "e": 98.61270833333333,
+      "cap": "Madam! There is a new crisis!",
+      "wav": "vox/514e256bac08.wav",
+      "sounds": 20,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "CL",
+    "s": 99.01270833333334,
+    "e": 100.48833333333333,
+    "segs": [
+     {
+      "s": 99.01270833333334,
+      "e": 100.48833333333333,
+      "cap": "Oh no! When does it start?",
+      "wav": "vox/33777d53d3c4.wav",
+      "sounds": 18,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "LU",
+    "s": 100.83833333333332,
+    "e": 101.40912499999999,
+    "segs": [
+     {
+      "s": 100.83833333333332,
+      "e": 101.40912499999999,
+      "cap": "Tomorrow!",
+      "wav": "vox/4597b7f43ddb.wav",
+      "sounds": 7,
+      "words": 1
+     }
+    ]
+   },
+   {
+    "sp": "CL",
+    "s": 102.00912499999998,
+    "e": 103.27962499999998,
+    "segs": [
+     {
+      "s": 102.00912499999998,
+      "e": 103.27962499999998,
+      "cap": "I quit yesterday.",
+      "wav": "vox/7f69b9148396.wav",
+      "sounds": 14,
+      "words": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "card2",
+  "t0": 104.06666666666666,
+  "t1": 108.06666666666666,
+  "lines": [
+   {
+    "sp": "CL",
+    "s": 105.86666666666666,
+    "e": 107.27995833333333,
+    "segs": [
+     {
+      "s": 105.86666666666666,
+      "e": 107.27995833333333,
+      "cap": "You are very welcome!",
+      "wav": "vox/8f947329c4c4.wav",
+      "sounds": 14,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "map3",
+  "t0": 108.06666666666666,
+  "t1": 111.1,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 108.46666666666667,
+    "e": 110.7115,
+    "segs": [
+     {
+      "s": 108.46666666666667,
+      "e": 109.28875000000001,
+      "cap": "Down to Athens!",
+      "wav": "vox/a170e94a62b3.wav",
+      "sounds": 11,
+      "words": 3
+     },
+     {
+      "s": 109.38875,
+      "e": 110.7115,
+      "cap": "Where somebody is very angry.",
+      "wav": "vox/dbec224d7073.wav",
+      "sounds": 21,
+      "words": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "al_protest",
+  "t0": 111.1,
+  "t1": 121.0,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 111.3,
+    "e": 116.56479166666666,
+    "segs": [
+     {
+      "s": 111.3,
+      "e": 113.18295833333333,
+      "cap": "This is Alexandros. He was a cashier.",
+      "wav": "vox/ab7704ea8640.wav",
+      "sounds": 28,
+      "words": 7
+     },
+     {
+      "s": 113.28295833333333,
+      "e": 116.56479166666666,
+      "cap": "Then the crisis came, and he lost his job. So he went to protest.",
+      "wav": "vox/449dbd1ccbdc.wav",
+      "sounds": 50,
+      "words": 14
+     }
+    ]
+   },
+   {
+    "sp": "KI",
+    "s": 116.91479166666666,
+    "e": 117.73724999999999,
+    "segs": [
+     {
+      "s": 116.91479166666666,
+      "e": 117.73724999999999,
+      "cap": "What do we want?",
+      "wav": "vox/5e6fa1e99cd1.wav",
+      "sounds": 11,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "PD",
+    "s": 118.03724999999999,
+    "e": 118.45495833333332,
+    "segs": [
+     {
+      "s": 118.03724999999999,
+      "e": 118.45495833333332,
+      "cap": "NO!",
+      "wav": "vox/902050d897de.wav",
+      "sounds": 3,
+      "words": 1
+     }
+    ]
+   },
+   {
+    "sp": "KI",
+    "s": 118.75495833333332,
+    "e": 119.67941666666665,
+    "segs": [
+     {
+      "s": 118.75495833333332,
+      "e": 119.67941666666665,
+      "cap": "When do we want it?",
+      "wav": "vox/5633dc21dbee.wav",
+      "sounds": 13,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "PD",
+    "s": 119.97941666666665,
+    "e": 120.39712499999999,
+    "segs": [
+     {
+      "s": 119.97941666666665,
+      "e": 120.39712499999999,
+      "cap": "NO!",
+      "wav": "vox/902050d897de.wav",
+      "sounds": 3,
+      "words": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "al_council",
+  "t0": 121.0,
+  "t1": 129.86666666666667,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 121.2,
+    "e": 125.26066666666667,
+    "segs": [
+     {
+      "s": 121.2,
+      "e": 124.375375,
+      "cap": "A new party loved his energy, and put him on the city council.",
+      "wav": "vox/62ca588ca836.wav",
+      "sounds": 45,
+      "words": 13
+     },
+     {
+      "s": 124.475375,
+      "e": 125.26066666666667,
+      "cap": "For one meeting.",
+      "wav": "vox/da11298bed12.wav",
+      "sounds": 11,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "MU",
+    "s": 125.61066666666666,
+    "e": 127.53658333333333,
+    "segs": [
+     {
+      "s": 125.61066666666666,
+      "e": 127.53658333333333,
+      "cap": "Alexandros, what do you think of the budget?",
+      "wav": "vox/98d6ba66275b.wav",
+      "sounds": 33,
+      "words": 8
+     }
+    ]
+   },
+   {
+    "sp": "PD",
+    "s": 128.23658333333333,
+    "e": 129.16833333333332,
+    "segs": [
+     {
+      "s": 128.23658333333333,
+      "e": 129.16833333333332,
+      "cap": "Beautiful bird.",
+      "wav": "vox/7f38699a098e.wav",
+      "sounds": 11,
+      "words": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "al_park",
+  "t0": 129.86666666666667,
+  "t1": 141.76666666666668,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 130.06666666666666,
+    "e": 135.272875,
+    "segs": [
+     {
+      "s": 130.06666666666666,
+      "e": 133.13095833333333,
+      "cap": "He was too useless for the city. But you can't fire a colleague.",
+      "wav": "vox/4d926ba81b50.wav",
+      "sounds": 41,
+      "words": 13
+     },
+     {
+      "s": 133.23095833333332,
+      "e": 135.272875,
+      "cap": "So they parked him, in the European Parliament.",
+      "wav": "vox/0d30aa54dc61.wav",
+      "sounds": 36,
+      "words": 8
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 135.672875,
+    "e": 138.31545833333334,
+    "segs": [
+     {
+      "s": 135.672875,
+      "e": 136.98516666666666,
+      "cap": "Now he votes on your future.",
+      "wav": "vox/5695f8c4d931.wav",
+      "sounds": 21,
+      "words": 6
+     },
+     {
+      "s": 137.08516666666668,
+      "e": 138.31545833333334,
+      "cap": "Forty times before lunch.",
+      "wav": "vox/2b60a0005946.wav",
+      "sounds": 20,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "CA",
+    "s": 138.71545833333334,
+    "e": 139.77991666666668,
+    "segs": [
+     {
+      "s": 138.71545833333334,
+      "e": 139.77991666666668,
+      "cap": "Did you read it?",
+      "wav": "vox/639329bddfc8.wav",
+      "sounds": 10,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "PD",
+    "s": 140.27991666666668,
+    "e": 141.17520833333336,
+    "segs": [
+     {
+      "s": 140.27991666666668,
+      "e": 141.17520833333336,
+      "cap": "You can read it?",
+      "wav": "vox/64b0baba489d.wav",
+      "sounds": 10,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "al_beach",
+  "t0": 141.76666666666668,
+  "t1": 154.36666666666667,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 141.96666666666667,
+    "e": 146.58158333333333,
+    "segs": [
+     {
+      "s": 141.96666666666667,
+      "e": 144.90066666666667,
+      "cap": "There's just one problem. The weather in Brussels is terrible.",
+      "wav": "vox/26e3746a2065.wav",
+      "sounds": 44,
+      "words": 10
+     },
+     {
+      "s": 145.00066666666666,
+      "e": 146.58158333333333,
+      "cap": "So Alexandros goes home a lot.",
+      "wav": "vox/7d99094550d3.wav",
+      "sounds": 27,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 146.98158333333333,
+    "e": 148.81820833333333,
+    "segs": [
+     {
+      "s": 146.98158333333333,
+      "e": 148.81820833333333,
+      "cap": "The flights are free. You're paying for them.",
+      "wav": "vox/3b87042dcffe.wav",
+      "sounds": 27,
+      "words": 8
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 149.21820833333334,
+    "e": 151.285,
+    "segs": [
+     {
+      "s": 149.21820833333334,
+      "e": 151.285,
+      "cap": "And look! Even here, he never stops voting.",
+      "wav": "vox/2f56134c368b.wav",
+      "sounds": 30,
+      "words": 8
+     }
+    ]
+   },
+   {
+    "sp": "PB",
+    "s": 151.785,
+    "e": 152.58566666666667,
+    "segs": [
+     {
+      "s": 151.785,
+      "e": 152.58566666666667,
+      "cap": "Another beer?",
+      "wav": "vox/87a2d141acc2.wav",
+      "sounds": 8,
+      "words": 2
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 153.08566666666667,
+    "e": 153.68045833333335,
+    "segs": [
+     {
+      "s": 153.08566666666667,
+      "e": 153.68045833333335,
+      "cap": "Approved!",
+      "wav": "vox/f49133c4c09a.wav",
+      "sounds": 6,
+      "words": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "card3",
+  "t0": 154.36666666666667,
+  "t1": 157.73333333333332,
+  "lines": [
+   {
+    "sp": "PD",
+    "s": 156.16666666666669,
+    "e": 156.93241666666668,
+    "segs": [
+     {
+      "s": 156.16666666666669,
+      "e": 156.93241666666668,
+      "cap": "You're welcome!",
+      "wav": "vox/6b8b88671e2c.wav",
+      "sounds": 9,
+      "words": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "map4",
+  "t0": 157.73333333333332,
+  "t1": 159.63333333333333,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 158.13333333333333,
+    "e": 159.27754166666665,
+    "segs": [
+     {
+      "s": 158.13333333333333,
+      "e": 159.27754166666665,
+      "cap": "Across the sea, to Rome!",
+      "wav": "vox/f6d99649dd1b.wav",
+      "sounds": 15,
+      "words": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "au_family",
+  "t0": 159.63333333333333,
+  "t1": 173.8,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 159.83333333333331,
+    "e": 163.1630833333333,
+    "segs": [
+     {
+      "s": 159.83333333333331,
+      "e": 160.74766666666665,
+      "cap": "This is Augusto.",
+      "wav": "vox/a0f3e394196d.wav",
+      "sounds": 13,
+      "words": 3
+     },
+     {
+      "s": 160.84766666666664,
+      "e": 163.1630833333333,
+      "cap": "Augusto comes from a very patriotic family.",
+      "wav": "vox/60478e5782e8.wav",
+      "sounds": 37,
+      "words": 7
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 163.5130833333333,
+    "e": 164.9542083333333,
+    "segs": [
+     {
+      "s": 163.5130833333333,
+      "e": 164.9542083333333,
+      "cap": "So what did they do in the thirties?",
+      "wav": "vox/2fd674920af0.wav",
+      "sounds": 23,
+      "words": 8
+     }
+    ]
+   },
+   {
+    "sp": "BO",
+    "s": 165.5542083333333,
+    "e": 166.3088333333333,
+    "segs": [
+     {
+      "s": 165.5542083333333,
+      "e": 166.3088333333333,
+      "cap": "Trains.",
+      "wav": "vox/b0ccdaea12a4.wav",
+      "sounds": 6,
+      "words": 1
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 166.7088333333333,
+    "e": 167.90962499999998,
+    "segs": [
+     {
+      "s": 166.7088333333333,
+      "e": 167.90962499999998,
+      "cap": "And in 1943?",
+      "wav": "vox/171a1ba2921f.wav",
+      "sounds": 20,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "BO",
+    "s": 168.50962499999997,
+    "e": 170.1594583333333,
+    "segs": [
+     {
+      "s": 168.50962499999997,
+      "e": 170.1594583333333,
+      "cap": "We moved to the countryside.",
+      "wav": "vox/ee7e23bb945c.wav",
+      "sounds": 20,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 170.5094583333333,
+    "e": 171.1527083333333,
+    "segs": [
+     {
+      "s": 170.5094583333333,
+      "e": 171.1527083333333,
+      "cap": "For how long?",
+      "wav": "vox/5b6ea03390c3.wav",
+      "sounds": 9,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "BO",
+    "s": 171.9527083333333,
+    "e": 173.09062499999996,
+    "segs": [
+     {
+      "s": 171.9527083333333,
+      "e": 173.09062499999996,
+      "cap": "Is it safe now?",
+      "wav": "vox/3297606a3cec.wav",
+      "sounds": 11,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "au_party",
+  "t0": 173.8,
+  "t1": 179.9,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 174.0,
+    "e": 177.778125,
+    "segs": [
+     {
+      "s": 174.0,
+      "e": 176.73216666666667,
+      "cap": "A few years ago, Augusto started a brand new party.",
+      "wav": "vox/7bf91b210e06.wav",
+      "sounds": 40,
+      "words": 10
+     },
+     {
+      "s": 176.83216666666667,
+      "e": 177.778125,
+      "cap": "New name! New logo!",
+      "wav": "vox/4d368f440388.wav",
+      "sounds": 14,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 178.37812499999998,
+    "e": 179.20874999999998,
+    "segs": [
+     {
+      "s": 178.37812499999998,
+      "e": 179.20874999999998,
+      "cap": "Same balcony.",
+      "wav": "vox/3b22b36746e5.wav",
+      "sounds": 11,
+      "words": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "au_speech",
+  "t0": 179.9,
+  "t1": 191.06666666666666,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 180.1,
+    "e": 184.6712083333333,
+    "segs": [
+     {
+      "s": 180.1,
+      "e": 183.266125,
+      "cap": "Now he's in the European Parliament, with a big plan for peace.",
+      "wav": "vox/7b1e03626402.wav",
+      "sounds": 45,
+      "words": 12
+     },
+     {
+      "s": 183.36612499999998,
+      "e": 184.6712083333333,
+      "cap": "Give Russia whatever it wants.",
+      "wav": "vox/9d1c325f152e.wav",
+      "sounds": 21,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "BO",
+    "s": 185.07120833333332,
+    "e": 186.69025,
+    "segs": [
+     {
+      "s": 185.07120833333332,
+      "e": 186.69025,
+      "cap": "I wrote this speech myself!",
+      "wav": "vox/faa666c69d92.wav",
+      "sounds": 21,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "CA",
+    "s": 187.14024999999998,
+    "e": 188.32683333333333,
+    "segs": [
+     {
+      "s": 187.14024999999998,
+      "e": 188.32683333333333,
+      "cap": "Why is it in Russian?",
+      "wav": "vox/47372535340d.wav",
+      "sounds": 14,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "BO",
+    "s": 188.92683333333332,
+    "e": 190.38016666666667,
+    "segs": [
+     {
+      "s": 188.92683333333332,
+      "e": 190.38016666666667,
+      "cap": "It is my handwriting.",
+      "wav": "vox/3e21445bb45c.wav",
+      "sounds": 17,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "au_phone",
+  "t0": 191.06666666666666,
+  "t1": 196.73333333333332,
+  "lines": [
+   {
+    "sp": "BO",
+    "s": 191.66666666666666,
+    "e": 192.46420833333332,
+    "segs": [
+     {
+      "s": 191.66666666666666,
+      "e": 192.46420833333332,
+      "cap": "Da, da!",
+      "wav": "vox/c1264de7cd83.wav",
+      "sounds": 4,
+      "words": 2
+     }
+    ]
+   },
+   {
+    "sp": "BO",
+    "s": 193.1642083333333,
+    "e": 194.38237499999997,
+    "segs": [
+     {
+      "s": 193.1642083333333,
+      "e": 194.38237499999997,
+      "cap": "I mean... pronto?",
+      "wav": "vox/2eb9ca233d31.wav",
+      "sounds": 12,
+      "words": 3
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 194.98237499999996,
+    "e": 196.14941666666664,
+    "segs": [
+     {
+      "s": 194.98237499999996,
+      "e": 196.14941666666664,
+      "cap": "Probably a coincidence.",
+      "wav": "vox/bc15f234717e.wav",
+      "sounds": 20,
+      "words": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "card4",
+  "t0": 196.73333333333332,
+  "t1": 201.13333333333333,
+  "lines": [
+   {
+    "sp": "BO",
+    "s": 198.53333333333333,
+    "e": 200.33095833333334,
+    "segs": [
+     {
+      "s": 198.53333333333333,
+      "e": 200.33095833333334,
+      "cap": "You're welcome! Did I say it well?",
+      "wav": "vox/0bbc473ca6ed.wav",
+      "sounds": 22,
+      "words": 7
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "map5",
+  "t0": 201.13333333333333,
+  "t1": 204.46666666666667,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 201.53333333333333,
+    "e": 204.066125,
+    "segs": [
+     {
+      "s": 201.53333333333333,
+      "e": 202.52541666666667,
+      "cap": "And finally, Lisbon!",
+      "wav": "vox/cd060a6fbf5b.wav",
+      "sounds": 16,
+      "words": 3
+     },
+     {
+      "s": 202.62541666666667,
+      "e": 204.066125,
+      "cap": "Where we meet the next generation.",
+      "wav": "vox/2f0315137d52.wav",
+      "sounds": 26,
+      "words": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fa_jobs",
+  "t0": 204.46666666666667,
+  "t1": 214.93333333333334,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 204.66666666666666,
+    "e": 208.39008333333334,
+    "segs": [
+     {
+      "s": 204.66666666666666,
+      "e": 208.39008333333334,
+      "cap": "This is Fausto. He is twenty, he's smart, and he has two career options.",
+      "wav": "vox/340c94e3be08.wav",
+      "sounds": 51,
+      "words": 14
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 208.74008333333333,
+    "e": 212.03833333333336,
+    "segs": [
+     {
+      "s": 208.74008333333333,
+      "e": 210.30670833333332,
+      "cap": "He can serve breakfast to tourists.",
+      "wav": "vox/4e920bf9e0d4.wav",
+      "sounds": 26,
+      "words": 6
+     },
+     {
+      "s": 210.40670833333334,
+      "e": 212.03833333333336,
+      "cap": "Or he can clean the tourists' apartment.",
+      "wav": "vox/69191f33f206.wav",
+      "sounds": 30,
+      "words": 7
+     }
+    ]
+   },
+   {
+    "sp": "JO",
+    "s": 212.53833333333336,
+    "e": 214.34375000000003,
+    "segs": [
+     {
+      "s": 212.53833333333336,
+      "e": 214.34375000000003,
+      "cap": "I do both. It's the same tourist.",
+      "wav": "vox/45377af6fc5f.wav",
+      "sounds": 24,
+      "words": 7
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fa_home",
+  "t0": 214.93333333333334,
+  "t1": 222.9,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 215.13333333333333,
+    "e": 218.51658333333333,
+    "segs": [
+     {
+      "s": 215.13333333333333,
+      "e": 216.94020833333332,
+      "cap": "Could he rent a place of his own? No.",
+      "wav": "vox/a318843bbcd3.wav",
+      "sounds": 26,
+      "words": 9
+     },
+     {
+      "s": 217.04020833333334,
+      "e": 218.51658333333333,
+      "cap": "Could he stay in his old bedroom?",
+      "wav": "vox/b98b3bf5f02e.wav",
+      "sounds": 24,
+      "words": 7
+     }
+    ]
+   },
+   {
+    "sp": "SU",
+    "s": 219.11658333333332,
+    "e": 221.21949999999998,
+    "segs": [
+     {
+      "s": 219.11658333333332,
+      "e": 221.21949999999998,
+      "cap": "Excuse me! We booked until Sunday!",
+      "wav": "vox/3cdccc86b13a.wav",
+      "sounds": 26,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 221.6195,
+    "e": 222.30137499999998,
+    "segs": [
+     {
+      "s": 221.6195,
+      "e": 222.30137499999998,
+      "cap": "Also no.",
+      "wav": "vox/65fee648d68a.wav",
+      "sounds": 8,
+      "words": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fa_dream",
+  "t0": 222.9,
+  "t1": 239.4,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 223.1,
+    "e": 227.97395833333331,
+    "segs": [
+     {
+      "s": 223.1,
+      "e": 224.24745833333333,
+      "cap": "But Fausto has a dream.",
+      "wav": "vox/a348373adff1.wav",
+      "sounds": 18,
+      "words": 5
+     },
+     {
+      "s": 224.34745833333332,
+      "e": 227.97395833333331,
+      "cap": "Some kids want to be football players. Fausto wants to be a public clerk.",
+      "wav": "vox/0a072460fb28.wav",
+      "sounds": 54,
+      "words": 14
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 228.37395833333332,
+    "e": 233.58554166666667,
+    "segs": [
+     {
+      "s": 228.37395833333332,
+      "e": 231.24791666666664,
+      "cap": "33,000 people work at the European Commission.",
+      "wav": "vox/43be57fcadad.wav",
+      "sounds": 42,
+      "words": 9
+     },
+     {
+      "s": 231.34791666666666,
+      "e": 233.58554166666667,
+      "cap": "He wants to be number 33,001.",
+      "wav": "vox/426365fc2f12.wav",
+      "sounds": 36,
+      "words": 10
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 233.98554166666668,
+    "e": 236.848125,
+    "segs": [
+     {
+      "s": 233.98554166666668,
+      "e": 236.848125,
+      "cap": "Last time, a hundred and seventy thousand people applied.",
+      "wav": "vox/4eeafbef8f7f.wav",
+      "sounds": 44,
+      "words": 9
+     }
+    ]
+   },
+   {
+    "sp": "JO",
+    "s": 237.448125,
+    "e": 238.70575,
+    "segs": [
+     {
+      "s": 237.448125,
+      "e": 238.70575,
+      "cap": "I brought my own pen.",
+      "wav": "vox/d5fb198b9ba9.wav",
+      "sounds": 15,
+      "words": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fi_panel",
+  "t0": 239.4,
+  "t1": 255.3,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 239.70000000000002,
+    "e": 241.19420833333336,
+    "segs": [
+     {
+      "s": 239.70000000000002,
+      "e": 241.19420833333336,
+      "cap": "And one day, he gets the interview!",
+      "wav": "vox/e9b66468db9d.wav",
+      "sounds": 24,
+      "words": 7
+     }
+    ]
+   },
+   {
+    "sp": "JO",
+    "s": 241.59420833333337,
+    "e": 245.3277916666667,
+    "segs": [
+     {
+      "s": 241.59420833333337,
+      "e": 245.3277916666667,
+      "cap": "I speak five languages. I work very hard. And I can use a computer!",
+      "wav": "vox/735a6cc01096.wav",
+      "sounds": 53,
+      "words": 14
+     }
+    ]
+   },
+   {
+    "sp": "FR",
+    "s": 246.0277916666667,
+    "e": 246.88020833333337,
+    "segs": [
+     {
+      "s": 246.0277916666667,
+      "e": 246.88020833333337,
+      "cap": "A what?",
+      "wav": "vox/70e5c9f25b43.wav",
+      "sounds": 4,
+      "words": 2
+     }
+    ]
+   },
+   {
+    "sp": "CL",
+    "s": 247.38020833333337,
+    "e": 249.48145833333336,
+    "segs": [
+     {
+      "s": 247.38020833333337,
+      "e": 249.48145833333336,
+      "cap": "But have you ever bankrupted anything?",
+      "wav": "vox/d2fc17d83124.wav",
+      "sounds": 27,
+      "words": 6
+     }
+    ]
+   },
+   {
+    "sp": "JO",
+    "s": 249.88145833333337,
+    "e": 250.40808333333337,
+    "segs": [
+     {
+      "s": 249.88145833333337,
+      "e": 250.40808333333337,
+      "cap": "Never!",
+      "wav": "vox/a31e55465135.wav",
+      "sounds": 4,
+      "words": 1
+     }
+    ]
+   },
+   {
+    "sp": "PD",
+    "s": 251.00808333333336,
+    "e": 252.2242916666667,
+    "segs": [
+     {
+      "s": 251.00808333333336,
+      "e": 252.2242916666667,
+      "cap": "Not even a small one?",
+      "wav": "vox/fa6abcfd6254.wav",
+      "sounds": 15,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "BO",
+    "s": 252.82429166666668,
+    "e": 254.59883333333335,
+    "segs": [
+     {
+      "s": 252.82429166666668,
+      "e": 254.59883333333335,
+      "cap": "Come back when you have experience.",
+      "wav": "vox/c0280a54ff01.wav",
+      "sounds": 25,
+      "words": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fi_cafe",
+  "t0": 255.3,
+  "t1": 262.56666666666666,
+  "lines": [
+   {
+    "sp": "N",
+    "s": 255.60000000000002,
+    "e": 260.2196666666667,
+    "segs": [
+     {
+      "s": 255.60000000000002,
+      "e": 257.76616666666666,
+      "cap": "So Fausto went home, and opened a little cafe.",
+      "wav": "vox/a86a2e7b0dd2.wav",
+      "sounds": 38,
+      "words": 9
+     },
+     {
+      "s": 257.8661666666667,
+      "e": 260.2196666666667,
+      "cap": "He paid every tax. He filled in every form.",
+      "wav": "vox/9913958a713c.wav",
+      "sounds": 30,
+      "words": 9
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 260.91966666666667,
+    "e": 261.97704166666665,
+    "segs": [
+     {
+      "s": 260.91966666666667,
+      "e": 261.97704166666665,
+      "cap": "It lasted three weeks.",
+      "wav": "vox/be343b97c660.wav",
+      "sounds": 15,
+      "words": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "fi_call",
+  "t0": 262.56666666666666,
+  "t1": 270.6,
+  "lines": [
+   {
+    "sp": "JO",
+    "s": 262.96666666666664,
+    "e": 264.90483333333333,
+    "segs": [
+     {
+      "s": 262.96666666666664,
+      "e": 264.90483333333333,
+      "cap": "Hello? Brussels? I have experience!",
+      "wav": "vox/4f5cdb7b24f9.wav",
+      "sounds": 28,
+      "words": 5
+     }
+    ]
+   },
+   {
+    "sp": "FR",
+    "s": 265.50483333333335,
+    "e": 266.89858333333336,
+    "segs": [
+     {
+      "s": 265.50483333333335,
+      "e": 266.89858333333336,
+      "cap": "Welcome to the team!",
+      "wav": "vox/bcf8351b8f11.wav",
+      "sounds": 13,
+      "words": 4
+     }
+    ]
+   },
+   {
+    "sp": "N",
+    "s": 267.79858333333334,
+    "e": 269.8969166666667,
+    "segs": [
+     {
+      "s": 267.79858333333334,
+      "e": 269.8969166666667,
+      "cap": "Ahhh... the future of Europe is in good hands.",
+      "wav": "vox/24b0427f8843.wav",
+      "sounds": 30,
+      "words": 9
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "end",
+  "t0": 270.6,
+  "t1": 274.3,
+  "lines": [
+   {
+    "sp": "JO",
+    "s": 270.90000000000003,
+    "e": 271.69870833333334,
+    "segs": [
+     {
+      "s": 270.90000000000003,
+      "e": 271.69870833333334,
+      "cap": "You're welcome!",
+      "wav": "vox/7465cb2577cb.wav",
+      "sounds": 9,
+      "words": 2
+     }
+    ]
+   }
+  ]
+ }
+]
